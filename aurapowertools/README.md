@@ -7,7 +7,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?logo=windows)]()
 
 - **다운로드**: [AuraPowerTools & AuraTools Suite v0.8.0](https://github.com/gurupia/AuraSuite/releases/tag/aurapowertools-v0.8.0)
-- **웹 소개 & 매뉴얼**: [제품 소개 페이지](https://gurupia.github.io/AuraSuite/aurapowertools.html) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurapowertools-manual.html)
+- **웹 소개 & 매뉴얼**: [제품 소개 페이지](https://gurupia.github.io/AuraSuite/aurapowertools/) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurapowertools/manual/)
 - **사용자 매뉴얼 (Markdown)**: [USER_MANUAL.md](USER_MANUAL.md) · **변경 이력**: [CHANGELOG.md](CHANGELOG.md)
 
 ---

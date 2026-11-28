@@ -1,6 +1,6 @@
 # AuraSearch v3.4.0 사용자 매뉴얼
 
-> 전체 인터랙티브 웹 매뉴얼은 **[AuraSearch 웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch-manual.html)**에서도 바로 열람할 수 있습니다.
+> 전체 인터랙티브 웹 매뉴얼은 **[AuraSearch 웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch/manual/)**에서도 바로 열람할 수 있습니다.
 
 ## 1. 설치 및 실행 모드
 - **설치본 (`AuraSearch_3.4.0_Setup.exe`)**: 일반 설치 실행 시 `%APPDATA%\com.gurupia.aurasearch\`에 설정과 인덱스를 저장합니다.

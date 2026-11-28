@@ -8,7 +8,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green)](#)
 
 - **다운로드**: [AuraSearch v3.4.0 (Setup / Portable / SHA256SUMS.txt)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.4.0)
-- **상세 웹 매뉴얼**: [AuraSearch 인터랙티브 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch-manual.html)
+- **웹 소개 & 매뉴얼**: [제품 소개 페이지](https://gurupia.github.io/AuraSuite/aurasearch/) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch/manual/)
 - **사용자 매뉴얼 (Markdown)**: [USER_MANUAL.md](USER_MANUAL.md) · **변경 이력**: [CHANGELOG.md](CHANGELOG.md)
 
 ---

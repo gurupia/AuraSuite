@@ -307,3 +307,34 @@ tr:last-child td { border-bottom: 0; }
   a { color: #111; }
   .doc-main p, .doc-main li { color: #222; }
 }
+
+/* ---------- hub compatibility (cards / panel / footer.wrap) ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+.panel {
+  background: linear-gradient(180deg, rgba(19, 29, 51, 0.92), rgba(15, 23, 42, 0.92));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--shadow);
+}
+.panel pre { margin: 12px 0 0; }
+.site-footer > .wrap {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 24px 20px 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  align-items: center;
+  color: var(--dim);
+  font-size: 13px;
+}
+.site-footer > .wrap a { color: var(--muted); }
+.site-footer > .wrap a:hover { color: var(--accent); }
+@media (max-width: 640px) {
+  .site-footer > .wrap { padding: 20px 16px 26px; }
+}
