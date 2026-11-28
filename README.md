@@ -1,26 +1,36 @@
-# Gurupia AuraSuite
+# 🌟 Gurupia AuraSuite
 
-**Windows용 초경량 · 초고속 네이티브 유틸리티 스위트 (`AuraSearch` · `AuraZip` · `AuraPowerTools` · `AuraTools Suite 14종`)**
+> **Windows 10/11 x64용 초경량 · 초고속 네이티브 Rust 유틸리티 스위트**  
+> **AuraSearch** (10ms 파일 검색) · **AuraZip** (자가치유 차세대 압축) · **AuraPowerTools** (시스템 최적화 & 14종 진단 도구)
 
-[![Portal](https://img.shields.io/badge/Portal-GitHub%20Pages-0284c7.svg)](https://gurupia.github.io/AuraSuite/)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-1e293b.svg)](#제품군-및-다운로드)
-
-`Gurupia AuraSuite`는 무거운 런타임 의존성 없이 **Rust + Win32/Slint/Tauri 네이티브**로 설계된 Windows 생산성 유틸리티 제품군입니다.
-
----
-
-## 제품군 및 다운로드
-
-| 제품 | 최신 버전 | 핵심 기능 | 매뉴얼 · 변경이력 | 다운로드 태그 |
-| :--- | :---: | :--- | :--- | :--- |
-| **AuraSearch** | `v3.4.0` | NTFS MFT/USN `10ms` 실시간 파일 검색, 한글 초성, 웹 컴패니언, OCR/내용 검색 | [매뉴얼](aurasearch/USER_MANUAL.md) · [변경이력](aurasearch/CHANGELOG.md) | [`aurasearch-v3.4.0`](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.4.0) |
-| **AuraZip** | `v1.14.0` | Zstd/7z/AuraZ 자가치유 압축, 38종 포맷, `.avif`/`.heic`·EXIF 3대 뷰어, F9 Diff 패치 | [매뉴얼](https://github.com/gurupia/AuraSuite/blob/main/aurazip/USER_MANUAL.md) · [변경이력](https://github.com/gurupia/AuraSuite/blob/main/aurazip/CHANGELOG.md) | [`aurazip-v1.14.0`](https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.14.0) |
-| **AuraPowerTools & AuraTools Suite** | `v0.8.0` | Slint 네이티브 시스템 트윅·롤백, K-보안 점검 + **14종 독립 Win32 진단 도구** | [매뉴얼](aurapowertools/USER_MANUAL.md) · [변경이력](aurapowertools/CHANGELOG.md) | [`aurapowertools-v0.8.0`](https://github.com/gurupia/AuraSuite/releases/tag/aurapowertools-v0.8.0) |
+🌐 **공식 소개 포털**: https://gurupia.github.io/AuraSuite/  
+📖 **AuraSearch 인터랙티브 웹 매뉴얼**: https://gurupia.github.io/AuraSuite/aurasearch-manual.html
 
 ---
 
-## 무결성 검증 및 지원
+## 📦 제품군 라인업 & 최신 릴리스
 
-- 모든 릴리스에는 `SHA256SUMS.txt`가 첨부됩니다. 실행 전 `Get-FileHash <파일명> -Algorithm SHA256`으로 해시를 확인하세요.
-- **[보안 · 서명 안내 (SECURITY.md)](SECURITY.md)**
-- **[버그 제보 · 기능 제안 (Issues)](https://github.com/gurupia/AuraSuite/issues)**
+| 제품 | 최신 버전 | 핵심 특징 | 다운로드 · 문서 |
+| :--- | :---: | :--- | :--- |
+| **⚡ AuraSearch** | **v3.4.0** | NTFS MFT/USN 10ms 검색, 한글 초성/오타, 7대 AI 프리셋 & DPAPI 키 볼트, QuickDiff/QuickEditor, WinRT OCR, TLS 웹 컴패니언, 100% 포터블(`.\UserData\`) | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.4.0) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch-manual.html) · [사용자 매뉴얼](aurasearch/USER_MANUAL.md) · [변경이력](aurasearch/CHANGELOG.md) |
+| **🗜️ AuraZip** | **v1.14.0** | 7z/ZIP/Zstd/AuraZ(RS-ECC 자가치유), Direct D&D 0MB 스트리밍 추출, `.avif`/`.heic`·EXIF 3대 뷰어(`R`/`Shift+R`/`I`), F9 Diff/패치, 모던 SFX | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.14.0) · [사용자 매뉴얼](aurazip/USER_MANUAL.md) · [변경이력](aurazip/CHANGELOG.md) |
+| **🛠️ AuraPowerTools** | **v0.8.0** | Slint 네이티브 트레이 허브(~22MB RAM), 원자적 롤백 원장, Windows 보호 가드 + **14종 독립 Win32 진단 도구**(`AuraTools Suite`) | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurapowertools-v0.8.0) · [사용자 매뉴얼](aurapowertools/USER_MANUAL.md) · [변경이력](aurapowertools/CHANGELOG.md) |
+
+---
+
+## 🔒 무결성 검증 & SmartScreen 안내
+
+모든 공식 바이너리는 각 릴리스에 포함된 `SHA256SUMS.txt`로 무결성을 검증할 수 있습니다.
+
+```powershell
+Get-FileHash .\다운로드파일 -Algorithm SHA256
+Get-Content .\SHA256SUMS.txt
+```
+
+- 자체 서명(`Self-Signed`) 또는 미서명 빌드는 첫 실행 시 Windows SmartScreen 경고가 표시될 수 있으며, 해시 검증 후 `추가 정보 -> 실행`으로 실행할 수 있습니다.
+- 보안 정책 및 취약점 제보: [SECURITY.md](SECURITY.md) · [AuraZip 제3자 라이선스 고지](aurazip/THIRD-PARTY-NOTICES.md)
+
+## 🐞 버그 제보 & 기능 제안
+
+- [버그 리포트 작성](.github/ISSUE_TEMPLATE/bug_report.md)
+- [기능 제안 작성](.github/ISSUE_TEMPLATE/feature_request.md)
