@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AuraPowerTools &amp; AuraTools Suite 웹 매뉴얼 (v0.8.0) | Gurupia AuraSuite</title>
+<meta name="description" content="AuraPowerTools v0.8.0 사용 매뉴얼: 설치와 첫 실행, 허브 사용법, 시스템 트윅과 원자적 롤백, 시스템 진단, 14종 독립 도구 사용법, CSV 내보내기, 보안·복원 정책, 문제 해결과 제거." />
+<meta name="keywords" content="AuraPowerTools 매뉴얼, AuraTools Suite 사용법, 시스템 트윅, 롤백 원장, 진단 도구, CSV 내보내기, Windows 유틸리티" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://gurupia.github.io/AuraSuite/aurapowertools/manual/" />
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="../../assets/site.css" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Gurupia AuraSuite" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="AuraPowerTools &amp; AuraTools Suite 웹 매뉴얼 (v0.8.0)" />
+<meta property="og:description" content="설치, 허브 사용법, 트윅 롤백, 진단 기능, 14종 도구, CSV 내보내기, 보안 정책과 제거까지 정리한 공식 매뉴얼." />
+<meta property="og:url" content="https://gurupia.github.io/AuraSuite/aurapowertools/manual/" />
+<meta property="og:image" content="https://gurupia.github.io/AuraSuite/assets/og-aurasuite.png" />
+<meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">A</span><span>Gurupia AuraSuite<br /><small>Windows Native Utilities</small></span></a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../../aurasearch/">AuraSearch</a>
+      <a href="../../aurazip/">AuraZip</a>
+      <a href="../../aurapowertools/" aria-current="page">AuraPowerTools</a>
+      <a href="../../#docs">문서</a>
+      <a href="https://github.com/gurupia/AuraSuite" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc-layout">
+  <aside class="doc-sidebar">
+    <p class="toc-title">목차</p>
+    <ol>
+      <li><a href="#overview">개요/구성</a></li>
+      <li><a href="#requirements">요구사항과 권한</a></li>
+      <li><a href="#install">설치와 첫 실행</a></li>
+      <li><a href="#hub">AuraPowerTools 허브 사용법</a></li>
+      <li><a href="#tweaks-and-rollback">시스템 트윅과 원자적 롤백</a></li>
+      <li><a href="#diagnostics">시스템 진단 기능</a></li>
+      <li><a href="#tools">14종 독립 도구 사용법</a></li>
+      <li><a href="#csv-export">CSV 내보내기와 활용</a></li>
+      <li><a href="#safety">보안·복원 정책</a></li>
+      <li><a href="#shortcuts-tray">단축키·트레이 동작</a></li>
+      <li><a href="#troubleshooting">문제 해결</a></li>
+      <li><a href="#uninstall">제거</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ol>
+  </aside>
+
+  <div class="doc-main">
+    <p class="breadcrumb"><a href="../../">AuraSuite</a><span>/</span><a href="../">AuraPowerTools</a><span>/</span>매뉴얼</p>
+    <h1>AuraPowerTools &amp; AuraTools Suite 웹 매뉴얼</h1>
+    <p class="doc-meta">v0.8.0 · Windows 10/11 x64 · 포터블 배포 기준</p>
+    <p class="doc-lead">
+      기능 소개보다 “어떤 화면에서 무엇을 누르고, 무엇이 바뀌며, 어떻게 되돌리는가”를 순서대로 정리한 문서입니다.
+    </p>
+
+    <h2 id="overview">개요/구성</h2>
+    <p>배포본은 두 가지입니다. <strong>통합 허브</strong>는 <code>AuraPowerTools.exe</code> 하나로, <strong>스위트</strong>는 같은 허브에 14종 도구를 <code>Tools\</code> 폴더로 함께 담습니다. 둘 다 설치 과정이 없습니다.</p>
+    <ul>
+      <li><strong>허브</strong>: Slint 기반 네이티브 UI. 트윅, DeepCleaner, 파워 유틸리티, 롤백 원장, 설정을 좌측 사이드바로 오갑니다.</li>
+      <li><strong>14종 도구</strong>: 각각 단독 실행되는 Win32 네이티브 유틸리티입니다.</li>
+      <li><strong>데이터</strong>: 롤백 원장, HOSTS·PATH 백업, 진단 리포트는 <code>%APPDATA%\AuraSuite</code>에 저장됩니다.</li>
+    </ul>
+
+    <h2 id="requirements">요구사항과 권한</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>항목</th><th>내용</th></tr></thead>
+        <tbody>
+          <tr><td>운영체제</td><td>Windows 10 / 11 x64</td></tr>
+          <tr><td>런타임</td><td>없음. WebView2·.NET 미사용 네이티브 실행 파일</td></tr>
+          <tr><td>권한</td><td>일반 사용자로 시작, 쓰기 작업만 UAC 승격</td></tr>
+          <tr><td>관리자 필요</td><td>대기 메모리 회수, 서비스 제어, Hosts 저장, 덤프·이벤트 심층 진단</td></tr>
+          <tr><td>용량</td><td>허브 약 6.0MB, 스위트 약 8.5MB (압축 기준)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>허브는 현재 권한 상태를 상단 배너로 알리고, 관리자로 다시 실행을 선택하면 표준 UAC 창을 거쳐 새 인스턴스를 띄운 뒤 이전 창을 닫습니다. 권한이 부족해도 조회 기능은 그대로 동작합니다.</p>
+
+    <h2 id="install">설치와 첫 실행</h2>
+    <ol>
+      <li>릴리스에서 ZIP을 받고 <code>SHA256SUMS.txt</code>와 <code>Get-FileHash</code> 결과를 대조합니다.</li>
+      <li>압축을 풀고 <code>AuraPowerTools.exe</code>를 실행합니다. 스위트는 <code>Tools\</code> 폴더가 함께 있어야 합니다.</li>
+      <li>창을 닫으면 종료 대신 트레이로 숨습니다. 완전 종료는 트레이 메뉴의 종료 항목입니다.</li>
+      <li>실행 중에 다시 실행하면 새 창 대신 기존 창이 앞으로 나옵니다. 트레이로 숨겨 둔 상태에서도 같은 방식으로 창이 깨어납니다.</li>
+    </ol>
+    <div class="callout callout-info">
+      <strong>데이터 위치.</strong> 원장·백업·리포트는 실행 폴더가 아니라 <code>%APPDATA%\AuraSuite</code>에 저장되므로, 압축을 푼 위치를 옮겨도 기록은 유지됩니다.
+    </div>
+
+    <h2 id="hub">AuraPowerTools 허브 사용법</h2>
+    <p>좌측 사이드바는 대시보드, 시스템 트윅, DeepCleaner, 파워 유틸리티, 롤백 원장, 설정, 정보의 7개 탭입니다. 대시보드는 OS·설치일·가동 시간·CPU·RAM·보드·BIOS·GPU·스토리지를 요약하고 활성 어댑터와 DNS 상태를 배지로 보여 줍니다.</p>
+    <p>파워 유틸리티 탭은 목록이 긴 도구를 별도 창 대신 서브뷰로 엽니다. 포트, 파일 잠금, 시작 프로그램, HOSTS, PATH, 서비스, 복구 센터, 쉘 확장, 보안 모듈 점검, 하드웨어 인스펙터가 여기에 속합니다.</p>
+    <pre><code>AuraPowerTools.exe --tab power
+AuraPowerTools.exe --tool ports
+AuraPowerTools.exe --unlock "D:\작업\잠긴폴더"
+AuraPowerTools.exe --minimized</code></pre>
+    <p><code>--tab</code>은 탭을, <code>--tool</code>은 서브뷰를 바로 엽니다. <code>--unlock</code>은 경로를 파일 잠금 화면으로 넘기고, <code>--minimized</code>는 트레이 상태로 시작합니다. 대시보드 카드는 같은 폴더나 <code>Tools\</code> 하위에서 실행 파일을 찾고, 없으면 경로 안내를 표시합니다.</p>
+
+    <h2 id="tweaks-and-rollback">시스템 트윅과 원자적 롤백</h2>
+    <p>시스템 트윅 탭은 카테고리 필터와 게이밍·개발자·프라이버시 프리셋을 제공합니다. 프리셋도 항목별 적용과 같은 경로를 지나므로 각각 원장에 기록됩니다. 대표 항목은 클래식 우클릭 메뉴, 메뉴·호버 지연, 전원 계획, Edge 백그라운드 상주, 작업 표시줄 위젯, 텔레메트리 최소화, Recall 차단입니다.</p>
+    <p>적용 직전의 원본 값, 적용 시각, 카테고리, 활성 여부가 <code>%APPDATA%\AuraSuite\aurapowertools_tweaks.json</code>에 기록됩니다. 롤백 원장 탭에서 기록을 확인하고 일괄 복원을 실행하면 활성 트윅을 역순으로 되돌립니다. 탐색기가 읽는 설정은 적용 후 탐색기 재시작이 필요할 수 있습니다.</p>
+    <div class="callout callout-warn">
+      <strong>원장은 백업 파일입니다.</strong> 암호화되지 않은 JSON이므로 트윅 값에 비밀번호나 토큰을 넣지 마세요.
+    </div>
+
+    <h2 id="diagnostics">시스템 진단 기능</h2>
+    <p>진단은 세 층입니다. 대시보드 요약은 시스템 개요·GPU·스토리지 미니 탭으로 나뉘고, 여유가 부족하거나 드라이버가 오래되면 해당 탭에 경고가 붙습니다. 하드웨어 인스펙터는 커널 드라이버 없이 CPUID와 SMBIOS를 읽어 캐시·명령어 세트·메모리 슬롯·볼륨 버스 타입을 보여 줍니다. 통합 리포트는 하드웨어·네트워크·트윅 상태를 한 문서로 묶고 사용자 경로를 가립니다.</p>
+    <p>DeepCleaner는 Windows Update 캐시, 메모리 덤프, 오류 보고서, CBS 로그, 임시 파일을 분석해 회수하며 점유 중인 파일은 건너뜁니다. 복구 센터는 네트워크 스택, 아이콘 캐시, 업데이트 캐시, 스풀러, 시스템 파일 검사를 Dry-Run으로 먼저 확인한 뒤 실행합니다.</p>
+
+    <h2 id="tools">14종 독립 도구 사용법</h2>
+    <p>모든 도구는 상단 메뉴바(파일·편집·보기·도구·도움말), 검색창, 목록, 상태 표시줄 순서로 배치됩니다. 표준 인자로 필터·포커스·CSV 경로를 넘길 수 있습니다.</p>
+
+    <h3>AuraProcessView</h3>
+    <p>프로세스별 CPU·메모리·핸들·명령줄을 2초 간격으로 갱신합니다. 빌드가 끝났는데 CPU가 높을 때 남은 프로세스를 찾습니다.</p>
+
+    <h3>AuraNetView</h3>
+    <p>TCP/UDP 연결과 원격 주소, 점유 프로세스를 함께 봅니다. 개발 서버 포트가 이미 사용 중일 때 범인을 찾습니다.</p>
+
+    <h3>AuraDeviceView</h3>
+    <p>장치 관리자 모드와 커널 드라이버 모드를 전환하며 오류 코드를 감사합니다. 장치에 오류 코드가 붙을 때 드라이버 문제인지 장치 문제인지 구분합니다.</p>
+
+    <h3>AuraUSBView</h3>
+    <p>USB·USBSTOR 저장장치의 현재 연결과 과거 이력을 VID/PID와 함께 조회합니다. 임시로 꽂았던 장치의 연결 시점을 확인합니다.</p>
+
+    <h3>AuraServiceView</h3>
+    <p>서비스 상태·시작 유형·종속성을 보고 시작·중지·재시작합니다. 인쇄 스풀러가 멈췄을 때 종속 서비스까지 확인합니다.</p>
+
+    <h3>AuraHealthMonitor</h3>
+    <p>메모리·스토리지·장치·네트워크·서비스 점수를 0~100으로 요약하고, 낮은 항목에서 전문 도구로 이동합니다.</p>
+
+    <h3>AuraAutoruns</h3>
+    <p>로그온 항목, 시작프로그램, 서비스, 작업 스케줄러, 쉘 확장을 모읍니다. 부팅 후 조용히 뜨는 프로그램을 찾습니다.</p>
+
+    <h3>AuraDiskInspector</h3>
+    <p>드라이브별 폴더·파일 용량을 집계해 큰 항목부터 보여 줍니다. 여유가 급할 때 상위 폴더를 찾아 휴지통으로 보냅니다.</p>
+
+    <h3>AuraPrivacyInspector</h3>
+    <p>광고 ID, 진단 데이터, 활동 기록, 검색·Copilot 설정을 점검합니다. 항목 적용과 원복은 롤백 원장을 거칩니다.</p>
+
+    <h3>AuraEventView</h3>
+    <p>System·Application 채널을 오류·경고 위주로 필터링합니다. 원인 모를 재부팅의 시간대를 좁혀 봅니다.</p>
+
+    <h3>AuraTweaksAdvisor</h3>
+    <p>시스템 상태를 근거로 최적화 항목을 우선순위로 제안합니다. 미적용 항목만 보고 필요한 것만 적용합니다.</p>
+
+    <h3>AuraStartupAnalyzer</h3>
+    <p>부팅 성능 이벤트와 시작프로그램 승인 상태를 결합해 부팅을 느리게 하는 항목을 추립니다.</p>
+
+    <h3>AuraCrashView</h3>
+    <p>Minidump 헤더와 예외 스트림을 읽고 이벤트 기록의 정지 코드와 대조해 원인 드라이버 후보를 좁힙니다.</p>
+
+    <h3>AuraUpdateInspector</h3>
+    <p>업데이트 이력, 실패 코드, 관련 서비스 상태, 재부팅 보류 플래그를 함께 진단합니다. 반복 실패 지점을 찾습니다.</p>
+
+    <h2 id="csv-export">CSV 내보내기와 활용</h2>
+    <p><kbd>Ctrl</kbd>+<kbd>S</kbd> 또는 파일 메뉴로 현재 목록을 저장합니다. 모든 CSV는 UTF-8 BOM을 포함해 Excel에서 한글이 깨지지 않고, <code>=</code>, <code>+</code>, <code>-</code>, <code>@</code>로 시작하는 셀은 앞에 작은따옴표를 붙여 수식 인젝션을 막습니다.</p>
+    <p><code>--export-csv</code>에 경로를 넘기면 창 없이 리포트만 만들고 종료합니다. 정기 점검에서 같은 형식으로 목록을 쌓아 두고 두 시점을 비교하면 변화만 추릴 수 있습니다.</p>
+
+    <h2 id="safety">보안·복원 정책</h2>
+    <ul>
+      <li><strong>서비스 보호</strong>: RPC·방어 기능처럼 OS 동작에 필수인 서비스는 중지 요청이 거부되고 보호 배지가 표시됩니다.</li>
+      <li><strong>환경변수 보호</strong>: PATH·SystemRoot 등 필수 변수는 삭제가 차단되고, 편집 전 <code>Path.aurabak</code> 백업이 만들어집니다.</li>
+      <li><strong>프로세스 보호</strong>: 시스템 핵심 프로세스는 종료 대상에서 제외되고, 일반 프로세스도 확인 대화상자를 거칩니다.</li>
+      <li><strong>삭제 보호</strong>: 드라이브 루트와 Windows 폴더는 삭제가 거부되며, 디스크 정리는 휴지통 이동만 수행합니다.</li>
+      <li><strong>실행 보안</strong>: 도구는 허용된 실행 파일 이름만 직접 호출하고 명령 해석기를 경유하지 않으며, 외부 링크는 HTTPS만 엽니다.</li>
+    </ul>
+    <p>이 정책은 기본값입니다. 보호 목록에 없는 서드파티 서비스나 드라이버는 사용자가 판단해야 합니다.</p>
+
+    <h2 id="shortcuts-tray">단축키·트레이 동작</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>키</th><th>동작 (14종 도구 공통)</th></tr></thead>
+        <tbody>
+          <tr><td><kbd>F5</kbd></td><td>목록 새로고침</td></tr>
+          <tr><td><kbd>Ctrl</kbd>+<kbd>F</kbd></td><td>검색 입력으로 포커스 이동</td></tr>
+          <tr><td><kbd>Ctrl</kbd>+<kbd>S</kbd></td><td>현재 목록을 CSV로 저장</td></tr>
+          <tr><td><kbd>Esc</kbd></td><td>검색 초기화 또는 창 닫기</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>허브는 창을 닫아도 트레이로 숨고 이때 작업 집합 메모리를 OS에 반환합니다. 트레이 메뉴에서 절전 방지, 대기 메모리 회수, 임시 파일 정리, 탐색기 재시작, 완전 종료를 실행합니다. 아이콘 툴팁에는 RAM 점유율과 절전 방지 상태가 나옵니다. 설정에서 시작 시 트레이 자동 실행을 켤 수 있습니다.</p>
+    <p class="small muted">허브 화면 자체의 키보드 단축키 목록은 공개 문서에 없습니다. 화면 조작은 사이드바와 카드 클릭 기준으로 안내합니다.</p>
+
+    <h2 id="troubleshooting">문제 해결</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>증상</th><th>확인할 점</th></tr></thead>
+        <tbody>
+          <tr><td>도구 카드가 실행되지 않음</td><td><code>Tools\</code> 폴더와 실행 파일명을 확인하고, 스위트 ZIP을 쓰거나 도구를 같은 폴더에 둡니다.</td></tr>
+          <tr><td>대기 메모리 회수 실패</td><td>NT 커널 특권이 필요합니다. 배너에서 관리자로 다시 실행한 뒤 재시도합니다.</td></tr>
+          <tr><td>보안 모듈이 종료되지 않음</td><td>드라이버 자체 보호가 걸린 모듈입니다. 프로그램 제거 또는 시작 프로그램 비활성화로 처리합니다.</td></tr>
+          <tr><td>창을 닫아도 프로세스가 남음</td><td>트레이 상주가 정상 동작입니다. 트레이 메뉴의 종료로 끝냅니다.</td></tr>
+          <tr><td>다시 실행해도 창이 하나</td><td>단일 인스턴스 정책이며 기존 창이 앞으로 나옵니다.</td></tr>
+          <tr><td>CSV 한글이 깨짐</td><td>도구 출력은 UTF-8 BOM입니다. 외부 편집기에서 인코딩이 바뀌지 않았는지 봅니다.</td></tr>
+          <tr><td>트윅 적용 후 탐색기 이상</td><td>롤백 원장에서 되돌리고 탐색기를 재시작합니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>반복되는 문제는 정보 탭의 진단 리포트로 기록해 두세요. 사용자 경로는 자동으로 가려집니다.</p>
+
+    <h2 id="uninstall">제거</h2>
+    <ol>
+      <li>롤백 원장에서 일괄 복원을 실행합니다.</li>
+      <li>설정에서 자동 실행과 탐색기 우클릭 메뉴 항목을 끕니다.</li>
+      <li>트레이 메뉴의 종료로 프로세스를 끝내고 실행 중인 도구도 닫습니다.</li>
+      <li>압축을 푼 폴더를 삭제합니다.</li>
+      <li>기록까지 지우려면 <code>%APPDATA%\AuraSuite</code>를 삭제합니다. 남기면 재설치 후에도 원장과 백업이 유지됩니다.</li>
+    </ol>
+
+    <h2 id="faq">FAQ</h2>
+    <div class="faq">
+      <details><summary>허브와 스위트 중 무엇을 받나요?</summary><p>트윅·정리·파워 유틸리티만 필요하면 허브로 충분합니다. 프로세스·네트워크·이벤트 같은 전문 진단이 필요하면 14종 도구가 든 스위트를 받으세요. 허브는 두 배포본에서 동일합니다.</p></details>
+      <details><summary>설치형은 없나요?</summary><p>v0.8.0 공개 배포는 포터블 ZIP 두 종류입니다. 데이터는 <code>%APPDATA%\AuraSuite</code>에 저장됩니다.</p></details>
+      <details><summary>트윅 적용에 재부팅이 필요한가요?</summary><p>대부분 즉시 반영되지만 탐색기가 읽는 설정은 탐색기 재시작이, 서비스·커널 관련 항목은 재부팅이 필요합니다.</p></details>
+      <details><summary>보호된 서비스를 꼭 중지해야 한다면요?</summary><p>보호 가드를 우회하는 기능은 제공하지 않습니다. Windows 기능 관리나 공식 제거 절차를 사용하세요.</p></details>
+      <details><summary>원장을 다른 PC로 복사해도 되나요?</summary><p>권장하지 않습니다. 원장은 해당 PC 상태를 기록한 파일이라 다른 PC에 없는 값이 섞일 수 있습니다.</p></details>
+    </div>
+
+    <nav class="doc-nav" aria-label="문서 이동">
+      <a href="../">← AuraPowerTools 소개</a>
+      <a href="https://github.com/gurupia/AuraSuite/blob/main/aurapowertools/CHANGELOG.md" target="_blank" rel="noopener">변경 이력 →</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <span>© 2026 Gurupia · AuraSuite</span>
+    <div class="links">
+      <a href="https://github.com/gurupia/AuraSuite" target="_blank" rel="noopener">저장소</a>
+      <a href="https://github.com/gurupia/AuraSuite/releases" target="_blank" rel="noopener">릴리스</a>
+      <a href="https://github.com/gurupia/AuraSuite/blob/main/SECURITY.md" target="_blank" rel="noopener">보안</a>
+      <a href="https://github.com/gurupia/AuraSuite/issues" target="_blank" rel="noopener">이슈</a>
+      <a href="https://github.com/gurupia/AuraSuite/blob/main/LICENSE" target="_blank" rel="noopener">라이선스</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

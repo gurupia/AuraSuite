@@ -4,7 +4,7 @@
 > **AuraSearch** (10ms 파일 검색) · **AuraZip** (자가치유 차세대 압축) · **AuraPowerTools** (시스템 최적화 & 14종 진단 도구)
 
 🌐 **공식 소개 포털**: https://gurupia.github.io/AuraSuite/  
-📖 **AuraSearch 인터랙티브 웹 매뉴얼**: https://gurupia.github.io/AuraSuite/aurasearch-manual.html
+📖 **웹 매뉴얼**: [AuraSearch](https://gurupia.github.io/AuraSuite/aurasearch/manual/) · [AuraZip](https://gurupia.github.io/AuraSuite/aurazip/manual/) · [AuraPowerTools](https://gurupia.github.io/AuraSuite/aurapowertools/manual/)
 
 ---
 
@@ -12,9 +12,9 @@
 
 | 제품 | 최신 버전 | 핵심 특징 | 다운로드 · 문서 |
 | :--- | :---: | :--- | :--- |
-| **⚡ AuraSearch** | **v3.4.0** | NTFS MFT/USN 10ms 검색, 한글 초성/오타, 7대 AI 프리셋 & DPAPI 키 볼트, QuickDiff/QuickEditor, WinRT OCR, TLS 웹 컴패니언, 100% 포터블(`.\UserData\`) | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.4.0) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch-manual.html) · [사용자 매뉴얼](aurasearch/USER_MANUAL.md) · [변경이력](aurasearch/CHANGELOG.md) |
-| **🗜️ AuraZip** | **v1.14.0** | 7z/ZIP/Zstd/AuraZ(RS-ECC 자가치유), Direct D&D 0MB 스트리밍 추출, `.avif`/`.heic`·EXIF 3대 뷰어(`R`/`Shift+R`/`I`), F9 Diff/패치, 모던 SFX | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.14.0) · [사용자 매뉴얼](aurazip/USER_MANUAL.md) · [변경이력](aurazip/CHANGELOG.md) |
-| **🛠️ AuraPowerTools** | **v0.8.0** | Slint 네이티브 트레이 허브(~22MB RAM), 원자적 롤백 원장, Windows 보호 가드 + **14종 독립 Win32 진단 도구**(`AuraTools Suite`) | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurapowertools-v0.8.0) · [사용자 매뉴얼](aurapowertools/USER_MANUAL.md) · [변경이력](aurapowertools/CHANGELOG.md) |
+| **⚡ AuraSearch** | **v3.4.0** | NTFS MFT/USN 10ms 검색, 한글 초성/오타, 7대 AI 프리셋 & DPAPI 키 볼트, QuickDiff/QuickEditor, WinRT OCR, TLS 웹 컴패니언, 100% 포터블(`.\UserData\`) | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.4.0) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch/manual/) · [사용자 매뉴얼](aurasearch/USER_MANUAL.md) · [변경이력](aurasearch/CHANGELOG.md) |
+| **🗜️ AuraZip** | **v1.14.0** | 7z/ZIP/Zstd/AuraZ(RS-ECC 자가치유), Direct D&D 0MB 스트리밍 추출, `.avif`/`.heic`·EXIF 3대 뷰어(`R`/`Shift+R`/`I`), F9 Diff/패치, 모던 SFX | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.14.0) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurazip/manual/) · [사용자 매뉴얼](aurazip/USER_MANUAL.md) · [변경이력](aurazip/CHANGELOG.md) |
+| **🛠️ AuraPowerTools** | **v0.8.0** | Slint 네이티브 트레이 허브(~22MB RAM), 원자적 롤백 원장, Windows 보호 가드 + **14종 독립 Win32 진단 도구**(`AuraTools Suite`) | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurapowertools-v0.8.0) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurapowertools/manual/) · [사용자 매뉴얼](aurapowertools/USER_MANUAL.md) · [변경이력](aurapowertools/CHANGELOG.md) |
 
 ---
 
@@ -34,3 +34,9 @@ Get-Content .\SHA256SUMS.txt
 
 - [버그 리포트 작성](.github/ISSUE_TEMPLATE/bug_report.md)
 - [기능 제안 작성](.github/ISSUE_TEMPLATE/feature_request.md)
+
+## ⚖️ 라이선스
+
+- 프로젝트 기본 라이선스: **MIT** — [LICENSE](LICENSE)
+- AuraZip은 이중 라이선스(**MIT OR Apache-2.0**)이며, 본 배포에서는 MIT를 적용합니다.
+- 서드파티 구성요소 고지: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)

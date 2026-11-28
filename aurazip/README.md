@@ -2,7 +2,8 @@
 
 **Windows용 초고속 Rust · Zstd · AuraZ 자가치유 차세대 압축 유틸리티**
 
-[![Latest Release](https://img.shields.io/badge/release-v1.14.0-0284c7.svg)](https://github.com/gurupia/AuraZip/releases/latest)
+[![Latest Release](https://img.shields.io/badge/release-v1.14.0-0284c7.svg)](https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.14.0)
+[![Web Manual](https://img.shields.io/badge/docs-web%20manual-0ea5e9.svg)](https://gurupia.github.io/AuraSuite/aurazip/manual/)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-1e293b.svg)](#다운로드)
 
 AuraZip은 대용량 아카이브를 빠르게 탐색·압축·복구하면서도, **별도 프로그램 없이 압축 내부의 이미지(`.avif`/`.heic`/EXIF 자동·수동 회전)·PDF·미디어·실행 파일(PE)을 즉시 미리보기**할 수 있는 경량 데스크톱 압축 유틸리티입니다.
@@ -21,7 +22,7 @@ AuraZip은 대용량 아카이브를 빠르게 탐색·압축·복구하면서�
 
 ## 다운로드
 
-- **[최신 릴리스 바로가기 (v1.14.0)](https://github.com/gurupia/AuraZip/releases/latest)**
+- **[최신 릴리스 바로가기 (v1.14.0)](https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.14.0)**
   - `AuraZip-1.14.0-Setup.exe` — Windows 설치형 (탐색기 셸 확장·파일 연결 포함)
   - `AuraZip-1.14.0-Portable.zip` — 무설치 포터블 (`AuraZip.exe`, `azc.exe`)
   - `SHA256SUMS.txt` — 무결성 검증용 해시 목록
@@ -40,5 +41,6 @@ Get-FileHash .\AuraZip-1.14.0-Portable.zip -Algorithm SHA256
 - **[사용자 매뉴얼](USER_MANUAL.md)** — 설치, 단축키, 자가치유(.auraz), 분할 비교/패치, CLI 사용법
 - **[변경 이력](CHANGELOG.md)** — 버전별 주요 기능 및 개선 사항
 - **[보안 · 서명 안내](SECURITY.md)** — 해시 검증 및 취약점 제보
-- **[오픈소스 고지](https://github.com/gurupia/AuraZip/blob/main/THIRD-PARTY-NOTICES.md)** — 서드파티 라이선스 고지
-- **[버그 제보 · 기능 제안](https://github.com/gurupia/AuraZip/issues)**
+- **[오픈소스 고지](https://github.com/gurupia/AuraSuite/blob/main/aurazip/THIRD-PARTY-NOTICES.md)** — 서드파티 라이선스 고지
+- **[웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurazip/manual/)** — 브라우저에서 바로 보는 사용 설명서
+- **[버그 제보 · 기능 제안](https://github.com/gurupia/AuraSuite/issues)** — 제목에 `[AuraZip]`을 표기해 주세요
