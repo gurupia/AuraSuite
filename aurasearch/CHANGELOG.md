@@ -1,5 +1,10 @@
 # AuraSearch 변경 이력 (Public Release Notes)
 
+## [3.5.0]
+- 프로덕션 크래시 경로 제거: 락 독성(poison) 시에도 배치 이름변경·롤백이 패닉하지 않도록 복구 처리, 스레드 스폰 실패는 로그 후 기능만 비활성
+- 대시보드 훅 4종 분리(`useDashboardNetworkTools`·`useDashboardTuning`·`useDashboardStartup`·`useIndexMaintenance`)와 모듈 예산 하향(`AuraSearch.tsx` ≤ 4,620줄, `SystemDashboardModal.tsx` ≤ 1,450줄)
+- 스크립트 24종 BOM 보강(PowerShell 5.1 한글 깨짐 방지), 하네스에 Poison-safe lock 계약 추가
+- About 화면 링크를 공개 포털과 오픈소스 고지로 정렬
 ## [3.4.0]
 - 대용량 인덱스 메모리 예산 최적화(CompactFileEntry + HybridStringArena MMap)
 - 유휴 EcoQoS 및 WebView2 메모리 안정화, 정상 종료 USN 드레인 강화
