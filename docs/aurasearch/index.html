@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AuraSearch — NTFS MFT/USN 10ms 실시간 파일 검색 | Gurupia AuraSuite</title>
-<meta name="description" content="AuraSearch v3.6.0: NTFS MFT/USN 직접 파싱 기반 실시간 파일 검색, 한글 초성, 미리보기·WinRT OCR, 웹 컴패니언, DPAPI 키 볼트, 100% 포터블 데이터. 설치형·포터블·SHA-256 검증 제공." />
+<meta name="description" content="AuraSearch v3.6.1: NTFS MFT/USN 직접 파싱 기반 실시간 파일 검색, 한글 초성, 미리보기·WinRT OCR, 웹 컴패니언, DPAPI 키 볼트, 100% 포터블 데이터. 설치형·포터블·SHA-256 검증 제공." />
 <meta name="keywords" content="AuraSearch, 파일 검색기, NTFS MFT, USN, 한글 초성 검색, Everything 대체, Windows 검색, OCR" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://gurupia.github.io/AuraSuite/aurasearch/" />
@@ -37,14 +37,14 @@
 <main id="main" class="wrap">
   <p class="breadcrumb"><a href="../">AuraSuite</a><span>/</span>AuraSearch</p>
   <section class="hero" style="padding-top:8px">
-    <div class="hero-badge">v3.6.0 · Windows 10/11 x64</div>
+    <div class="hero-badge">v3.6.1 · Windows 10/11 x64</div>
     <h1>AuraSearch</h1>
     <p class="lead">
       NTFS의 MFT와 USN 저널을 직접 읽어, 색인 갱신 지연 없이 <strong>10ms 단위</strong>로 파일을 찾습니다.
       한글 초성·복합 필터·정규식을 지원하고, 미리보기·OCR·웹 컴패니언까지 한 앱에 담았습니다.
     </p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.6.0">v3.6.0 다운로드</a>
+      <a class="btn btn-primary" href="https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.6.1">v3.6.1 다운로드</a>
       <a class="btn" href="manual/">웹 매뉴얼</a>
       <a class="btn btn-ghost" href="https://github.com/gurupia/AuraSuite/blob/main/aurasearch/CHANGELOG.md" target="_blank" rel="noopener">변경 이력</a>
     </div>
@@ -73,8 +73,8 @@
   <section class="section" id="download">
     <div class="section-head"><h2>다운로드</h2><p>설치형과 포터블 중 하나를 선택하세요. 두 배포본 모두 동일 기능입니다.</p></div>
     <ul class="download-list">
-      <li><b>설치형</b><code>AuraSearch_3.6.0_Setup.exe</code><span class="muted">약 8.44MB · 시작 메뉴/제거 항목 등록</span></li>
-      <li><b>포터블</b><code>AuraSearch_3.6.0_portable.zip</code><span class="muted">약 9.05MB · 압축 해제 후 실행, <code>.\UserData\</code>에 설정 저장</span></li>
+      <li><b>설치형</b><code>AuraSearch_3.6.1_Setup.exe</code><span class="muted">약 8.45MB · 시작 메뉴/제거 항목 등록</span></li>
+      <li><b>포터블</b><code>AuraSearch_3.6.1_portable.zip</code><span class="muted">약 9.07MB · 압축 해제 후 실행, <code>.\UserData\</code>에 설정 저장</span></li>
       <li><b>무결성</b><code>SHA256SUMS.txt</code><span class="muted">릴리스에 함께 첨부 · <code>Get-FileHash</code>로 대조</span></li>
     </ul>
     <div class="callout callout-info">
@@ -117,18 +117,17 @@
       </div>
     </div>
     <div class="callout callout-warn">
-      <strong>문서 버전 고지.</strong> 웹 매뉴얼 본문 일부 화면 설명은 2.x 시점 기준입니다(v3.6.0 코어 동작은 동일).
-      3.6.0 변경점은 아래 요약을 먼저 확인하세요.
+      <strong>문서 버전 고지.</strong> 웹 매뉴얼 본문 일부 화면 설명은 2.x 시점 기준입니다(v3.6.1 코어 동작은 동일).
+      3.6.1 변경점은 아래 요약을 먼저 확인하세요.
     </div>
   </section>
 
   <section class="section" id="whatsnew">
-    <div class="section-head"><h2>v3.6.0 변경점</h2><p>릴리스 노트 요약</p></div>
+    <div class="section-head"><h2>v3.6.1 변경점</h2><p>릴리스 노트 요약</p></div>
     <ul>
-      <li><b>크래시 경로 제거.</b> 다른 스레드 패닉으로 락이 오염돼도 배치 이름변경·롤백이 패닉하지 않고, 백그라운드 스레드 생성 실패 시에도 앱이 종료되지 않고 기능만 비활성화됩니다.</li>
-      <li><b>대시보드 모듈화.</b> 네트워크·튜닝·시작프로그램·인덱스 유지보수 로직을 훅으로 분리해 화면 코드 크기를 줄였습니다(자동 예산 검사 유지).</li>
-      <li><b>스크립트 위생.</b> PowerShell 5.1에서 한글이 깨지지 않도록 스크립트 24종에 인코딩 표식을 보강했습니다.</li>
-      <li><b>링크 정리.</b> About 화면의 저장소 링크를 공개 포털과 오픈소스 고지로 맞췄습니다.</li>
+      <li><b>증분 재구축 정확성 수정.</b> 인덱스가 저장하던 MFT <b>레코드 번호</b>에 누락된 <b>시퀀스</b>를 복원해 실제 경로를 얻습니다. 3.6.0에서 항상 실패하던 부분 재스캔이 이제 작동합니다(실패 시 기존 전체 재구축으로 안전 폴백).</li>
+      <li><b>현장 증거.</b> 고아 감지 순간의 표본(FRN·경로·해석 결과)을 로그 폴더에 남겨, 재구축이 증거를 지우던 문제를 해결했습니다.</li>
+      <li><b>안전 가드.</b> 복원된 파일 ID가 원래 레코드와 다르면 폴백하고, 재스캔 루트는 실제 디렉터리임을 확인한 뒤에만 사용합니다.</li>
     </ul>
   </section>
 
