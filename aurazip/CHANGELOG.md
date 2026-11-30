@@ -1,5 +1,7 @@
 # AuraZip 변경 이력 (Public Release Notes)
 
+## [1.21.2]
+- 검증 토스트 14곳을 warn 레벨로 확대(누적 16곳) — error 지표는 실제 장애만
 ## [1.21.1]
 - 로그 레벨 정책: 사용자 입력 검증 실패는 warn, 실제 장애만 error
 - `extract.done` 이벤트로 압축 해제 결과(status/partial/missing/failed/elapsed) 기록
