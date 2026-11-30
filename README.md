@@ -12,7 +12,7 @@
 
 | 제품 | 최신 버전 | 핵심 특징 | 다운로드 · 문서 |
 | :--- | :---: | :--- | :--- |
-| **⚡ AuraSearch** | **v3.6.4** | NTFS MFT/USN 10ms 검색, 한글 초성/오타, 7대 AI 프리셋 & DPAPI 키 볼트, QuickDiff/QuickEditor, WinRT OCR, TLS 웹 컴패니언, 100% 포터블(`.\UserData\`) | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.6.4) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch/manual/) · [사용자 매뉴얼](aurasearch/USER_MANUAL.md) · [변경이력](aurasearch/CHANGELOG.md) |
+| **⚡ AuraSearch** | **v3.6.5** | NTFS MFT/USN 10ms 검색, 한글 초성/오타, 7대 AI 프리셋 & DPAPI 키 볼트, QuickDiff/QuickEditor, WinRT OCR, TLS 웹 컴패니언, 100% 포터블(`.\UserData\`) | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.6.5) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch/manual/) · [사용자 매뉴얼](aurasearch/USER_MANUAL.md) · [변경이력](aurasearch/CHANGELOG.md) |
 | **🗜️ AuraZip** | **v1.21.3** | 7z/ZIP/Zstd/AuraZ(RS-ECC 자가치유), Direct D&D 0MB 스트리밍 추출, `.avif`/`.heic`·EXIF 3대 뷰어(`R`/`Shift+R`/`I`), F9 Diff/패치, 모던 SFX | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.21.3) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurazip/manual/) · [사용자 매뉴얼](aurazip/USER_MANUAL.md) · [변경이력](aurazip/CHANGELOG.md) |
 | **🛠️ AuraPowerTools** | **v0.10.0** | Slint 네이티브 트레이 허브(~22MB RAM), 원자적 롤백 원장, Windows 보호 가드 + **14종 독립 Win32 진단 도구**(`AuraTools Suite`) | [릴리스](https://github.com/gurupia/AuraSuite/releases/tag/aurapowertools-v0.10.0) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurapowertools/manual/) · [사용자 매뉴얼](aurapowertools/USER_MANUAL.md) · [변경이력](aurapowertools/CHANGELOG.md) |
 
