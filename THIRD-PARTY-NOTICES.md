@@ -729,8 +729,8 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `zlib-rs` | `0.6.8` | `Zlib` | https://github.com/trifectatechfoundation/zlib-rs |
 | `zmij` | `1.0.23` | `MIT` | https://github.com/dtolnay/zmij |
 | `zopfli` | `0.8.3` | `Apache-2.0` | https://github.com/zopfli-rs/zopfli |
-| `zstd` | `0.13.5` | `BSD-3-Clause` | https://github.com/gyscos/zstd-rs |
-| `zstd-safe` | `7.4.1` | `BSD-3-Clause` | https://github.com/gyscos/zstd-rs |
+| `zstd` | `0.13.6` | `BSD-3-Clause` | https://github.com/gyscos/zstd-rs |
+| `zstd-safe` | `7.4.2` | `BSD-3-Clause` | https://github.com/gyscos/zstd-rs |
 | `zstd-sys` | `2.2.0+zstd.1.6.0` | `BSD-3-Clause AND BSD-2-Clause` | https://github.com/gyscos/zstd-rs |
 | `zune-core` | `0.5.3` | `MIT OR Apache-2.0 OR Zlib` | https://github.com/etemesi254/zune-image |
 | `zune-jpeg` | `0.5.15` | `MIT OR Apache-2.0 OR Zlib` | https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg |
