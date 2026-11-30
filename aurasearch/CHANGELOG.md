@@ -1,5 +1,8 @@
 # AuraSearch 변경 이력 (Public Release Notes)
 
+## [3.5.1]
+- USN 저널이 없는 볼륨(비NTFS·네트워크·이동식)의 조회 실패 경고를 **볼륨당 1회**만 남기고 이후 조용히 처리 — 로그 노이즈 144건 → 4건
+- 인덱스 자동 재구축 로그에 **소요 시간(ms)과 항목 수**를 기록해 재구축 비용을 측정 가능하게 함
 ## [3.5.0]
 - 프로덕션 크래시 경로 제거: 락 독성(poison) 시에도 배치 이름변경·롤백이 패닉하지 않도록 복구 처리, 스레드 스폰 실패는 로그 후 기능만 비활성
 - 대시보드 훅 4종 분리(`useDashboardNetworkTools`·`useDashboardTuning`·`useDashboardStartup`·`useIndexMaintenance`)와 모듈 예산 하향(`AuraSearch.tsx` ≤ 4,620줄, `SystemDashboardModal.tsx` ≤ 1,450줄)
