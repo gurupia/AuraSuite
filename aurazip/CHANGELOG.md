@@ -1,5 +1,7 @@
 # AuraZip 변경 이력 (Public Release Notes)
 
+## [1.21.3]
+- zstd 래퍼 0.13.6 반영(C 라이브러리는 이미 1.6.0), `libzstd.dll` FFI 미채택 결정 문서화
 ## [1.21.2]
 - 검증 토스트 14곳을 warn 레벨로 확대(누적 16곳) — error 지표는 실제 장애만
 ## [1.21.1]
