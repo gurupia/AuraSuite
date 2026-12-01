@@ -2,7 +2,7 @@
 
 **Windows용 초고속 Rust · Zstd · AuraZ 자가치유 차세대 압축 유틸리티**
 
-[![Latest Release](https://img.shields.io/badge/release-v1.21.3-0284c7.svg)](https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.21.3)
+[![Latest Release](https://img.shields.io/badge/release-v1.21.4-0284c7.svg)](https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.21.4)
 [![Web Manual](https://img.shields.io/badge/docs-web%20manual-0ea5e9.svg)](https://gurupia.github.io/AuraSuite/aurazip/manual/)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-1e293b.svg)](#다운로드)
 
@@ -22,15 +22,15 @@ AuraZip은 대용량 아카이브를 빠르게 탐색·압축·복구하면서�
 
 ## 다운로드
 
-- **[최신 릴리스 바로가기 (v1.21.3)](https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.21.3)**
-  - `AuraZip-1.21.3-Setup.exe` — Windows 설치형 (탐색기 셸 확장·파일 연결 포함)
-  - `AuraZip-1.21.3-Portable.zip` — 무설치 포터블 (`AuraZip.exe`, `azc.exe`)
+- **[최신 릴리스 바로가기 (v1.21.4)](https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.21.4)**
+  - `AuraZip-1.21.4-Setup.exe` — Windows 설치형 (탐색기 셸 확장·파일 연결 포함)
+  - `AuraZip-1.21.4-Portable.zip` — 무설치 포터블 (`AuraZip.exe`, `azc.exe`)
   - `SHA256SUMS.txt` — 무결성 검증용 해시 목록
 
 ### SHA-256 무결성 검증 (PowerShell)
 ```powershell
-Get-FileHash .\AuraZip-1.21.3-Setup.exe -Algorithm SHA256
-Get-FileHash .\AuraZip-1.21.3-Portable.zip -Algorithm SHA256
+Get-FileHash .\AuraZip-1.21.4-Setup.exe -Algorithm SHA256
+Get-FileHash .\AuraZip-1.21.4-Portable.zip -Algorithm SHA256
 ```
 출력된 해시값이 릴리스에 첨부된 `SHA256SUMS.txt`와 일치하는지 확인하세요. (자체 서명 인증서 안내 및 SmartScreen 관련 내용은 [SECURITY.md](SECURITY.md)를 참고하세요.)
 
