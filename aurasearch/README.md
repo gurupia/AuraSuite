@@ -1,13 +1,13 @@
-# ⚡ Gurupia AuraSearch (v3.6.10)
+# ⚡ Gurupia AuraSearch (v3.7.0)
 
 > **초고속 상주 시스템 파일 검색기 & 윈도우 생산성 올인원 플랫폼**  
 > *(Everything 동급 10ms MFT/USN 검색 + Raycast급 퀵 런처 + 7대 글로벌 AI & DPAPI 키 볼트 + 2열 QuickDiff + TLS 모바일 Web Companion)*
 
-[![Release](https://img.shields.io/badge/Release-v3.6.10-0ea5e9?logo=windows)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.6.10)
+[![Release](https://img.shields.io/badge/Release-v3.7.0-0ea5e9?logo=windows)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.7.0)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?logo=windows)]()
 [![License](https://img.shields.io/badge/License-MIT-green)](#)
 
-- **다운로드**: [AuraSearch v3.6.10 (Setup / Portable / SHA256SUMS.txt)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.6.10)
+- **다운로드**: [AuraSearch v3.7.0 (Setup / Portable / SHA256SUMS.txt)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.7.0)
 - **웹 소개 & 매뉴얼**: [제품 소개 페이지](https://gurupia.github.io/AuraSuite/aurasearch/) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch/manual/)
 - **사용자 매뉴얼 (Markdown)**: [USER_MANUAL.md](USER_MANUAL.md) · **변경 이력**: [CHANGELOG.md](CHANGELOG.md)
 
