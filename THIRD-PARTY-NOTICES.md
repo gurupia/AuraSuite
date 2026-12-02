@@ -25,7 +25,7 @@ Some release artifacts bundle or dynamically load third-party native components.
 
 ## Dependency License Summary
 
-- **Rust external crates (Windows x64)**: 684
+- **Rust external crates (Windows x64)**: 683
 - **Frontend npm packages (AuraSearch)**: 183
 
 | License Expression | Package Count |
@@ -43,10 +43,10 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `MIT OR Apache-2.0 OR Zlib` | 6 |
 | `MPL-2.0` | 5 |
 
-## Rust Crates (684)
+## Rust Crates (683)
 
 <details>
-<summary>Expand full Rust crate inventory (684 crates)</summary>
+<summary>Expand full Rust crate inventory (683 crates)</summary>
 
 | Crate | Version | License | Repository |
 | :--- | :--- | :--- | :--- |
@@ -368,7 +368,6 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `new_debug_unreachable` | `1.0.6` | `MIT` | https://github.com/mbrubeck/rust-debug-unreachable |
 | `no_std_io2` | `0.9.4` | `Apache-2.0 OR MIT` | https://github.com/wcampbell0x2a/no-std-io2 |
 | `nom` | `7.1.3` | `MIT` | https://github.com/Geal/nom |
-| `notify` | `6.1.1` | `CC0-1.0` | https://github.com/notify-rs/notify.git |
 | `nu-ansi-term` | `0.50.3` | `MIT` | https://github.com/nushell/nu-ansi-term |
 | `num_cpus` | `1.17.0` | `MIT OR Apache-2.0` | https://github.com/seanmonstar/num_cpus |
 | `num_enum` | `0.7.6` | `BSD-3-Clause OR MIT OR Apache-2.0` | https://github.com/illicitonion/num_enum |
