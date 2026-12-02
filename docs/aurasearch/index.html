@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AuraSearch — NTFS MFT/USN 10ms 실시간 파일 검색 | Gurupia AuraSuite</title>
-<meta name="description" content="AuraSearch v3.8.0: NTFS MFT/USN 직접 파싱 기반 실시간 파일 검색, 한글 초성, 미리보기·WinRT OCR, 웹 컴패니언, DPAPI 키 볼트, 100% 포터블 데이터. 설치형·포터블·SHA-256 검증 제공." />
+<meta name="description" content="AuraSearch v3.8.1: NTFS MFT/USN 직접 파싱 기반 실시간 파일 검색, 한글 초성, 미리보기·WinRT OCR, 웹 컴패니언, DPAPI 키 볼트, 100% 포터블 데이터. 설치형·포터블·SHA-256 검증 제공." />
 <meta name="keywords" content="AuraSearch, 파일 검색기, NTFS MFT, USN, 한글 초성 검색, Everything 대체, Windows 검색, OCR" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://gurupia.github.io/AuraSuite/aurasearch/" />
@@ -37,14 +37,14 @@
 <main id="main" class="wrap">
   <p class="breadcrumb"><a href="../">AuraSuite</a><span>/</span>AuraSearch</p>
   <section class="hero" style="padding-top:8px">
-    <div class="hero-badge">v3.8.0 · Windows 10/11 x64</div>
+    <div class="hero-badge">v3.8.1 · Windows 10/11 x64</div>
     <h1>AuraSearch</h1>
     <p class="lead">
       NTFS의 MFT와 USN 저널을 직접 읽어, 색인 갱신 지연 없이 <strong>10ms 단위</strong>로 파일을 찾습니다.
       한글 초성·복합 필터·정규식을 지원하고, 미리보기·OCR·웹 컴패니언까지 한 앱에 담았습니다.
     </p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.8.0">v3.8.0 다운로드</a>
+      <a class="btn btn-primary" href="https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.8.1">v3.8.1 다운로드</a>
       <a class="btn" href="manual/">웹 매뉴얼</a>
       <a class="btn btn-ghost" href="https://github.com/gurupia/AuraSuite/blob/main/aurasearch/CHANGELOG.md" target="_blank" rel="noopener">변경 이력</a>
     </div>
@@ -73,8 +73,8 @@
   <section class="section" id="download">
     <div class="section-head"><h2>다운로드</h2><p>설치형과 포터블 중 하나를 선택하세요. 두 배포본 모두 동일 기능입니다.</p></div>
     <ul class="download-list">
-      <li><b>설치형</b><code>AuraSearch_3.8.0_Setup.exe</code><span class="muted">약 8.51MB · 시작 메뉴/제거 항목 등록</span></li>
-      <li><b>포터블</b><code>AuraSearch_3.8.0_portable.zip</code><span class="muted">약 9.15MB · 압축 해제 후 실행, <code>.\UserData\</code>에 설정 저장</span></li>
+      <li><b>설치형</b><code>AuraSearch_3.8.1_Setup.exe</code><span class="muted">약 8.51MB · 시작 메뉴/제거 항목 등록</span></li>
+      <li><b>포터블</b><code>AuraSearch_3.8.1_portable.zip</code><span class="muted">약 9.15MB · 압축 해제 후 실행, <code>.\UserData\</code>에 설정 저장</span></li>
       <li><b>무결성</b><code>SHA256SUMS.txt</code><span class="muted">릴리스에 함께 첨부 · <code>Get-FileHash</code>로 대조</span></li>
     </ul>
     <div class="callout callout-info">
@@ -117,17 +117,17 @@
       </div>
     </div>
     <div class="callout callout-warn">
-      <strong>문서 버전 고지.</strong> 웹 매뉴얼 본문 일부 화면 설명은 2.x 시점 기준입니다(v3.8.0 코어 동작은 동일).
-      3.8.0 변경점은 아래 요약을 먼저 확인하세요.
+      <strong>문서 버전 고지.</strong> 웹 매뉴얼 본문 일부 화면 설명은 2.x 시점 기준입니다(v3.8.1 코어 동작은 동일).
+      3.8.1 변경점은 아래 요약을 먼저 확인하세요.
     </div>
   </section>
 
   <section class="section" id="whatsnew">
-    <div class="section-head"><h2>v3.8.0 변경점</h2><p>릴리스 노트 요약</p></div>
+    <div class="section-head"><h2>v3.8.1 변경점</h2><p>릴리스 노트 요약</p></div>
     <ul>
-      <li><b>볼륨별 독립 인덱스 샤딩 &amp; O(1) 볼륨 스왑.</b> 한 드라이브 재구축 또는 증분 컴팩션 시 다른 드라이브의 색인과 MMap 아레나를 재복사하지 않고 보존하며, <code>drive:</code> 필터 검색은 해당 볼륨만 스캔합니다.</li>
-      <li><b>무-해시맵 MFT 벌크 적재 &amp; 제로-카피 다중 볼륨 MMap 뷰.</b> 백그라운드 재스캔 시 임시 해시맵 할당 없이 24B 컴팩트 엔트리를 직접 적재해 재구축 메모리 피크와 소요 시간을 줄였습니다.</li>
-      <li><b>설치 앱 바로가기 SWR 캐시 (`apps_cache.json`).</b> 기동 직후 직전 앱 목록을 즉시 노출한 뒤 백그라운드 최신화로 차이분만 갱신해 퀵 런처 초기 체감 지연을 단축했습니다.</li>
+      <li><b>볼륨별 직접 캐시 디코딩으로 기동 피크 완화.</b> 기동 시 다중 볼륨 캐시를 전 드라이브 합본 없이 볼륨 섹션별로 바로 적재해 전환 구간 일시 메모리 급증과 잔여 힙 점유를 제거했습니다.</li>
+      <li><b>드라이브 자동 재구축 전 메모리 선회수.</b> 기동 직후 드라이브 자동 재구축이 동반될 때 불필요한 캐시 작업 집합 페이지를 먼저 회수해 피크 메모리를 낮췄습니다.</li>
+      <li><b>볼륨별 독립 샤딩 &amp; 설치 앱 SWR 캐시 유지.</b> 26개 드라이브 독립 샤딩 O(1) 스왑, 무-해시맵 MFT 벌크 적재, 설치 앱 캐시 즉시 복원을 그대로 제공합니다.</li>
     </ul>
   </section>
 
