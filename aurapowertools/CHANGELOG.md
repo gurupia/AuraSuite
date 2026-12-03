@@ -1,5 +1,11 @@
 # AuraPowerTools & AuraTools Suite 변경 이력 (Public Release Notes)
 
+## [0.10.1]
+
+### 복구 · 진단 (장시간 가동 PC 점검 및 안전 복구)
+- **자가 복구 센터 3종 추가**: UAC 권한 상승 서비스(`Appinfo`) 응답 불능 시 단독 `svchost` 호스트 여부를 검증한 뒤 안전하게 복구하는 항목과, 탐색기(`explorer.exe`) · 오디오 서비스(`Audiosrv`) 안전 재시작을 추가했습니다.
+- **건강 점수 엔진 고도화**: `Pending` 상태 고착 서비스 탐지 및 연속 가동 일수(14일 이상 재부팅 권고) 점검을 추가했습니다.
+
 ## [0.10.0]
 - **로컬 파일 로깅 추가**: `%APPDATA%\AuraSuite\logs\aurapowerTools.log`(2 MiB 롤링, 최대 3개). 기존에는 추적 구독자가 없어 로그가 전혀 남지 않았습니다.
 - 기본 WARN, `AURAPOWERTOOLS_LOG=info|debug|trace`로 상세 로그, 네트워크 전송 없음, 시작 시 1줄 헤더 기록
