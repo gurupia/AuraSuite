@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AuraCopy 웹 매뉴얼 — CLI 계약 v1 · 무인 실행 · GUI | Gurupia AuraSuite</title>
+<meta name="description" content="AuraCopy 매뉴얼: 명령줄 옵션, 종료 코드 0/1/2/3, NDJSON 이벤트(started/item_done/error/completed), --job 프로파일/--summary/--log-dir 무인 실행, GUI 단축키와 재개·승격 동작." />
+<meta name="keywords" content="AuraCopy 매뉴얼, AuraCopy CLI, NDJSON, 종료 코드, 무인 실행, job 프로파일, 파일 복사 옵션" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://gurupia.github.io/AuraSuite/auracopy/manual/" />
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="../../assets/site.css" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Gurupia AuraSuite" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="AuraCopy 웹 매뉴얼 — CLI 계약 v1 · 무인 실행" />
+<meta property="og:description" content="옵션·종료 코드·NDJSON·무인 실행·GUI 단축키·재개/승격 동작을 정리한 공식 매뉴얼." />
+<meta property="og:url" content="https://gurupia.github.io/AuraSuite/auracopy/manual/" />
+<meta property="og:image" content="https://gurupia.github.io/AuraSuite/assets/og-aurasuite.png" />
+<meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">A</span><span>Gurupia AuraSuite<br /><small>Windows Native Utilities</small></span></a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../../aurasearch/">AuraSearch</a>
+      <a href="../../aurazip/">AuraZip</a>
+      <a href="../../aurapowertools/">AuraPowerTools</a>
+      <a href="../../auracopy/" aria-current="page">AuraCopy</a>
+      <a href="../../#docs">문서</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <p class="breadcrumb"><a href="../../">AuraSuite</a><span>/</span><a href="../">AuraCopy</a><span>/</span>매뉴얼</p>
+  <h1>AuraCopy 매뉴얼 (v1.0.x)</h1>
+  <p class="lead">GUI와 CLI는 같은 실행 파일입니다. 인자 없이 실행하면 GUI, 인자가 있으면 CLI 모드로 동작합니다.</p>
+
+  <section class="section" id="usage">
+    <h2>기본 사용법</h2>
+    <pre>AuraCopy.exe                                  # GUI
+AuraCopy.exe --gui                            # GUI 명시
+AuraCopy.exe C:\src D:\dst --mode copy        # CLI 복사
+AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 출력</pre>
+  </section>
+
+  <section class="section" id="flags">
+    <h2>주요 옵션</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>옵션</th><th>설명</th></tr></thead>
+        <tbody>
+          <tr><td><code>--gui</code></td><td>GUI 모드로 실행</td></tr>
+          <tr><td><code>--dest &lt;DIR&gt;</code></td><td>대상 폴더</td></tr>
+          <tr><td><code>--mode copy|move|sync</code></td><td>동작 모드</td></tr>
+          <tr><td><code>--dry-run</code></td><td>실제 쓰기 없이 계획만 수행</td></tr>
+          <tr><td><code>--json</code></td><td>NDJSON 이벤트를 stdout으로 출력</td></tr>
+          <tr><td><code>--verify blake3</code></td><td>복사 후 blake3 검증</td></tr>
+          <tr><td><code>--preserve-ads</code> / <code>--no-preserve-ads</code></td><td>ADS 보존(기본 켜짐) / 해제</td></tr>
+          <tr><td><code>--preserve-acl</code></td><td>DACL 보존(선택, 기본 꺼짐)</td></tr>
+          <tr><td><code>--copy-links</code></td><td>심볼릭 링크/정션 엔트리 자체를 복사</td></tr>
+          <tr><td><code>--no-stage-small</code></td><td>소형 파일 스테이징 생략(처리량 우선)</td></tr>
+          <tr><td><code>--job &lt;FILE&gt;</code></td><td>JSON 프로파일로 실행(CLI 플래그가 우선)</td></tr>
+          <tr><td><code>--summary &lt;FILE&gt;</code></td><td>실행 요약 JSON 기록(실패해도 복사는 계속)</td></tr>
+          <tr><td><code>--log-dir &lt;DIR&gt;</code> · <code>--log-keep &lt;N&gt;</code></td><td>NDJSON 로그 미러링·회전(기본 20)</td></tr>
+          <tr><td><code>--notify none|beep</code></td><td>완료 알림(기본 none)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" id="contract">
+    <h2>종료 코드 · NDJSON 계약 (Stable v1)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>종료 코드</th><th>의미</th></tr></thead>
+        <tbody>
+          <tr><td><code>0</code></td><td>성공</td></tr>
+          <tr><td><code>1</code></td><td>부분 실패</td></tr>
+          <tr><td><code>2</code></td><td>사용자 취소</td></tr>
+          <tr><td><code>3</code></td><td>치명적 오류(프로파일 오류 포함)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <pre>{"event":"started","total":2}
+{"event":"item_done","path":"C:\\src\\a.txt","ok":true}
+{"event":"error","path":"C:\\src\\b.txt","code":"access_denied"}
+{"event":"completed","summary":{"copied_items":1,"failed_items":1}}</pre>
+    <p>1.x에서는 이벤트·필드를 <strong>추가</strong>만 하며, 소비자는 알 수 없는 이벤트/필드를 무시해야 합니다.</p>
+  </section>
+
+  <section class="section" id="unattended">
+    <h2>무인 실행</h2>
+    <pre>{
+  "sources": ["C:\\src\\*"],
+  "dest": "D:\\backup",
+  "mode": "copy",
+  "verify": "blake3",
+  "preserve_ads": true
+}</pre>
+    <pre>AuraCopy.exe --job job.json --summary run.json --log-dir logs --notify beep</pre>
+    <p><code>run.json</code>에는 <code>exit_code</code>·<code>copied_items</code>·<code>failed_items</code>·<code>copied_bytes</code>·<code>elapsed_ms</code>·<code>dry_run</code>이 기록됩니다.</p>
+  </section>
+
+  <section class="section" id="gui">
+    <h2>GUI 동작</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>동작</th><th>방법</th></tr></thead>
+        <tbody>
+          <tr><td>파일 추가</td><td><kbd>Ctrl</kbd>+<kbd>O</kbd></td></tr>
+          <tr><td>폴더 추가</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd></td></tr>
+          <tr><td>시작 / 취소</td><td><kbd>F5</kbd> / <kbd>Esc</kbd></td></tr>
+          <tr><td>드래그 앤 드롭</td><td>창 어디에나 드롭 가능(자식 컨트롤 포함). 폴더 1개를 대상 칸에 놓으면 대상으로 설정</td></tr>
+          <tr><td>재개</td><td>중단된 배치가 있으면 기동 시 1회 재개 제안</td></tr>
+          <tr><td>승격</td><td>대상 쓰기 불가 시에만 1회 안내, 승인하면 세션을 복원해 재실행</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" id="verify">
+    <h2>무결성 검증</h2>
+    <pre>Get-FileHash .\AuraCopy.exe -Algorithm SHA256
+Get-Content .\SHA256SUMS.txt</pre>
+    <p>자체 서명 빌드는 SmartScreen 경고가 표시될 수 있습니다. 해시 대조 후 진행하세요.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© Gurupia AuraSuite · <a href="https://github.com/gurupia/AuraSuite" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/gurupia/AuraSuite/releases" target="_blank" rel="noopener">Releases</a> · <a href="https://github.com/gurupia/AuraSuite/blob/main/SECURITY.md" target="_blank" rel="noopener">Security</a></p>
+  </div>
+</footer>
+</body>
+</html>

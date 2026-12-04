@@ -25,28 +25,28 @@ Some release artifacts bundle or dynamically load third-party native components.
 
 ## Dependency License Summary
 
-- **Rust external crates (Windows x64)**: 683
+- **Rust external crates (Windows x64)**: 687
 - **Frontend npm packages (AuraSearch)**: 183
 
 | License Expression | Package Count |
 | :--- | ---: |
 | `MIT OR Apache-2.0` | 316 |
 | `MIT` | 293 |
-| `Apache-2.0 OR MIT` | 82 |
+| `Apache-2.0 OR MIT` | 83 |
 | `Unicode-3.0` | 27 |
 | `Apache-2.0` | 20 |
 | `MIT/Apache-2.0` | 18 |
 | `ISC` | 16 |
 | `GPL-3.0-only OR LicenseRef-Slint-Royalty-free-2.0 OR LicenseRef-Slint-Software-3.0` | 13 |
-| `BSD-3-Clause` | 10 |
+| `BSD-3-Clause` | 12 |
 | `Unlicense OR MIT` | 9 |
 | `MIT OR Apache-2.0 OR Zlib` | 6 |
 | `MPL-2.0` | 5 |
 
-## Rust Crates (683)
+## Rust Crates (687)
 
 <details>
-<summary>Expand full Rust crate inventory (683 crates)</summary>
+<summary>Expand full Rust crate inventory (687 crates)</summary>
 
 | Crate | Version | License | Repository |
 | :--- | :--- | :--- | :--- |
@@ -115,7 +115,7 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `byteorder-lite` | `0.1.0` | `Unlicense OR MIT` | https://github.com/image-rs/byteorder-lite |
 | `bytes` | `1.12.1` | `MIT` | https://github.com/tokio-rs/bytes |
 | `bzip2` | `0.6.1` | `MIT OR Apache-2.0` | https://github.com/trifectatechfoundation/bzip2-rs |
-| `calamine` | `0.36.1` | `MIT` | https://github.com/tafia/calamine |
+| `calamine` | `0.39.0` | `MIT` | https://github.com/tafia/calamine |
 | `camino` | `1.2.6` | `MIT OR Apache-2.0` | https://github.com/camino-rs/camino |
 | `cargo_metadata` | `0.19.2` | `MIT` | https://github.com/oli-obk/cargo_metadata |
 | `cargo_toml` | `1.0.1` | `Apache-2.0 OR MIT` | https://gitlab.com/lib.rs/cargo_toml |
@@ -124,6 +124,7 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `cc` | `1.5.1` | `MIT OR Apache-2.0` | https://github.com/rust-lang/cc-rs |
 | `cexpr` | `0.6.0` | `Apache-2.0/MIT` | https://github.com/jethrogb/rust-cexpr |
 | `cfb` | `0.14.0` | `MIT` | https://github.com/mdsteele/rust-cfb |
+| `cfb` | `0.16.0` | `MIT` | https://github.com/mdsteele/rust-cfb |
 | `cfg_aliases` | `0.2.2` | `MIT` | https://github.com/katharostech/cfg_aliases |
 | `cfg-if` | `1.0.5` | `MIT OR Apache-2.0` | https://github.com/rust-lang/cfg-if |
 | `chacha20` | `0.10.2` | `MIT OR Apache-2.0` | https://github.com/RustCrypto/stream-ciphers |
@@ -142,6 +143,7 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `const-field-offset-macro` | `0.2.1` | `MIT OR Apache-2.0` | https://github.com/slint-ui/slint |
 | `const-oid` | `0.10.1` | `Apache-2.0 OR MIT` | https://github.com/RustCrypto/formats |
 | `constant_time_eq` | `0.4.2` | `CC0-1.0 OR MIT-0 OR Apache-2.0` | https://github.com/cesarb/constant_time_eq |
+| `constant_time_eq` | `0.6.2` | `CC0-1.0 OR MIT-0 OR Apache-2.0` | https://codeberg.org/cesarb/constant_time_eq |
 | `convert_case` | `0.10.0` | `MIT` | https://github.com/rutrum/convert-case |
 | `cookie` | `0.18.3` | `MIT OR Apache-2.0` | https://github.com/SergioBenitez/cookie-rs |
 | `core_detect` | `1.0.0` | `MIT/Apache-2.0` | https://github.com/thomcc/core_detect |
@@ -341,8 +343,8 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `lyon_geom` | `1.0.20` | `MIT OR Apache-2.0` | https://github.com/nical/lyon |
 | `lyon_path` | `1.0.19` | `MIT OR Apache-2.0` | https://github.com/nical/lyon |
 | `lz4_flex` | `0.14.2` | `MIT` | https://github.com/pseitz/lz4_flex |
-| `lzma-rust2` | `0.16.5` | `Apache-2.0` | https://github.com/hasenbanck/lzma-rust2/ |
 | `lzma-rust2` | `0.23.0` | `Apache-2.0` | https://github.com/hasenbanck/lzma-rust2/ |
+| `lzma-rust2` | `0.25.0` | `Apache-2.0` | https://github.com/hasenbanck/lzma-rust2/ |
 | `lzma-sys` | `0.1.20` | `MIT/Apache-2.0` | https://github.com/alexcrichton/xz2-rs |
 | `markup5ever` | `0.39.0` | `MIT OR Apache-2.0` | https://github.com/servo/html5ever |
 | `matchers` | `0.2.0` | `MIT` | https://github.com/hawkw/matchers |
@@ -424,7 +426,6 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `pxfm` | `0.1.30` | `BSD-3-Clause OR Apache-2.0` | https://github.com/awxkee/pxfm |
 | `qrcode` | `0.14.1` | `MIT OR Apache-2.0` | https://github.com/kennytm/qrcode-rust |
 | `quick-error` | `2.0.1` | `MIT/Apache-2.0` | http://github.com/tailhook/quick-error |
-| `quick-xml` | `0.41.0` | `MIT` | https://github.com/tafia/quick-xml |
 | `quick-xml` | `0.42.0` | `MIT` | https://github.com/tafia/quick-xml |
 | `quinn` | `0.11.12` | `MIT OR Apache-2.0` | https://github.com/quinn-rs/quinn |
 | `quinn-proto` | `0.11.19` | `MIT OR Apache-2.0` | https://github.com/quinn-rs/quinn |
@@ -610,7 +611,7 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `try-lock` | `0.2.5` | `MIT` | https://github.com/seanmonstar/try-lock |
 | `twox-hash` | `2.1.5` | `MIT` | https://github.com/shepmaster/twox-hash |
 | `typed-index-collections` | `3.5.0` | `MIT OR Apache-2.0` | https://github.com/zheland/typed-index-collections |
-| `typed-path` | `0.12.3` | `MIT OR Apache-2.0` | https://github.com/chipsenkbeil/typed-path |
+| `typed-path` | `0.13.0` | `MIT OR Apache-2.0` | https://github.com/chipsenkbeil/typed-path |
 | `typeid` | `1.0.3` | `MIT OR Apache-2.0` | https://github.com/dtolnay/typeid |
 | `typenum` | `1.20.1` | `MIT OR Apache-2.0` | https://github.com/paholg/typenum |
 | `unicase` | `2.10.0` | `MIT OR Apache-2.0` | https://github.com/seanmonstar/unicase |
@@ -721,15 +722,18 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `zerofrom` | `0.1.8` | `Unicode-3.0` | https://github.com/unicode-org/icu4x |
 | `zerofrom-derive` | `0.1.8` | `Unicode-3.0` | https://github.com/unicode-org/icu4x |
 | `zeroize` | `1.9.1` | `Apache-2.0 OR MIT` | https://github.com/RustCrypto/utils |
+| `zeroize_derive` | `1.5.0` | `Apache-2.0 OR MIT` | https://github.com/RustCrypto/utils |
 | `zerotrie` | `0.2.5` | `Unicode-3.0` | https://github.com/unicode-org/icu4x |
 | `zerovec` | `0.11.8` | `Unicode-3.0` | https://github.com/unicode-org/icu4x |
 | `zerovec-derive` | `0.11.6` | `Unicode-3.0` | https://github.com/unicode-org/icu4x |
-| `zip` | `8.6.0` | `MIT` | https://github.com/zip-rs/zip2 |
+| `zip` | `9.9.0` | `MIT` | https://github.com/zip-rs/zip2 |
 | `zlib-rs` | `0.6.8` | `Zlib` | https://github.com/trifectatechfoundation/zlib-rs |
 | `zmij` | `1.0.23` | `MIT` | https://github.com/dtolnay/zmij |
 | `zopfli` | `0.8.3` | `Apache-2.0` | https://github.com/zopfli-rs/zopfli |
 | `zstd` | `0.13.6` | `BSD-3-Clause` | https://github.com/gyscos/zstd-rs |
+| `zstd` | `0.14.5` | `BSD-3-Clause` | https://github.com/gyscos/zstd-rs |
 | `zstd-safe` | `7.4.2` | `BSD-3-Clause` | https://github.com/gyscos/zstd-rs |
+| `zstd-safe` | `8.4.0` | `BSD-3-Clause` | https://github.com/gyscos/zstd-rs |
 | `zstd-sys` | `2.2.0+zstd.1.6.0` | `BSD-3-Clause AND BSD-2-Clause` | https://github.com/gyscos/zstd-rs |
 | `zune-core` | `0.5.3` | `MIT OR Apache-2.0 OR Zlib` | https://github.com/etemesi254/zune-image |
 | `zune-jpeg` | `0.5.15` | `MIT OR Apache-2.0 OR Zlib` | https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg |
