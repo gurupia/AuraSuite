@@ -1,5 +1,10 @@
 # AuraCopy CHANGELOG
 
+## v1.0.2 (2026-12-04)
+
+- GUI P0 수정: 모니터 간 DPI 변경 시 재레이아웃, owner-draw 버튼 포커스 표시, Tab 이동(`IsDialogMessageW`) 복원.
+- 계약 v1 변경 없음.
+
 ## v1.0.1 (2026-12-04)
 
 - 소형 파일 대량 복사(500개 이상·평균 1 MiB 미만)에서 ADS 보존 중이면 완료 로그에 `--no-preserve-ads` 안내 1줄 추가(동작 불변).
