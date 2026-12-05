@@ -1,5 +1,12 @@
 # AuraCopy CHANGELOG
 
+## v1.1.0 (2026-12-05)
+
+- GUI 접근성(신규): Windows **고대비 모드**에서 시스템 색으로 전환하고 `WM_SETTINGCHANGE`에서 재평가, 상태줄 변경 8곳에 **스크린 리더 알림**(`NotifyWinEvent`), 진행률을 **10% 단위 값**으로 노출(`EVENT_OBJECT_VALUECHANGE`).
+- 테스트 오버라이드 `AURACOPY_FORCE_HIGH_CONTRAST=1` — 릴리스 하네스가 고대비 렌더를 **수치로 단언**(어두운 배경 >= 50% · 밝은 전경 >= 0.5%).
+- CLI/NDJSON 계약 v1·기본값·재개/저널/세션 파일 스키마 **변경 없음**(표시 계층만 변경, 1.0.x와 상호 호환).
+- 릴리스 도구: `release_auracopy.ps1` 오케스트레이터(패키징 후 재서명 차단·`SHA256SUMS` 재계산 대조), 게시 자산 `.cer` 지문 검증.
+
 ## v1.0.2 (2026-12-04)
 
 - GUI P0 수정: 모니터 간 DPI 변경 시 재레이아웃, owner-draw 버튼 포커스 표시, Tab 이동(`IsDialogMessageW`) 복원.
