@@ -1,5 +1,12 @@
 # AuraCopy CHANGELOG
 
+## v1.2.0 (2026-12-06)
+
+- **수정: `--summary`가 `--json` 없이 0을 기록하던 결함** — 파일은 정상 복사되지만 카운터(`total_items`/`copied_items`/`elapsed_ms`)가 전부 0으로 기록되어 자동화가 "0건"으로 오판했습니다. 이제 출력 모드와 무관하게 실제 값이 기록됩니다([TS-20261206](https://github.com/gurupia/GurupiaAuraSearch/blob/main/docs/troubleshooting/TS-20261206-auracopy-summary-zeros-without-json.md)). **1.1.1 사용자 우회**: `--json`을 함께 지정하거나 종료 코드를 사용하세요.
+- **개선: 크래시 리포트 운영** — 리포트에 실행 인자(`args:`, 최대 512B)를 기록하고, **최신 10개만 보존**해 panic 루프가 사용자 프로필을 채우지 못하게 했습니다.
+- 내부: 장경로(542자) 실사용 하네스 상시 편입, 릴리스 게이트 739,000 B.
+- 계약: CLI/NDJSON v1 **추가·수정(버그)** 만 포함, 제거·의미 변경 없음.
+
 ## v1.1.1 (2026-12-05)
 
 - **치명 오류(panic) 계약 정합**: 처리되지 않은 panic이 이제 **종료 코드 3**(치명 오류)으로 종료되고 `%LOCALAPPDATA%\Gurupia\AuraCopy\crash-<unix>-<pid>.txt`(버전·UTC·PID·위치·메시지)를 남깁니다. 이전에는 Windows 예외 코드(`0xC0000409`)로 끝나 계약 v1과 달랐고 진단 파일이 없었습니다.

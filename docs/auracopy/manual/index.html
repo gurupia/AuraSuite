@@ -143,7 +143,7 @@ AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 �
     <h2>문제 해결 · 진단</h2>
     <p>치명 오류(예기치 않은 내부 오류)가 발생하면 AuraCopy는 <strong>종료 코드 3</strong>으로 종료하고 진단 파일을 남깁니다.</p>
     <pre>%LOCALAPPDATA%\Gurupia\AuraCopy\crash-&lt;unix&gt;-&lt;pid&gt;.txt</pre>
-    <p>파일에는 버전, UTC 시각, PID, 오류 위치(소스 파일:줄:열), 메시지가 기록됩니다. 지원 요청 시 이 파일과 실행한 명령(또는 GUI에서 하던 동작)을 함께 알려 주세요.</p>
+    <p>파일에는 버전, UTC 시각, PID, 오류 위치(소스 파일:줄:열), 실행 인자, 메시지가 기록됩니다. 리포트는 <strong>최신 10개</strong>만 유지됩니다. 지원 요청 시 가장 최근 파일과 실행한 명령(또는 GUI에서 하던 동작)을 함께 알려 주세요.</p>
     <p>종료 코드: <code>0</code> 성공 · <code>1</code> 부분 실패 · <code>2</code> 사용자 취소 · <code>3</code> 치명 오류.</p>
   </section>
 
