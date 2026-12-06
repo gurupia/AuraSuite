@@ -122,6 +122,34 @@ AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 �
     </div>
   </section>
 
+  <section class="section" id="settings">
+    <h2>환경 설정 저장과 기본값</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>항목</th><th>동작</th></tr></thead>
+        <tbody>
+          <tr><td>저장 위치</td><td><code>%LOCALAPPDATA%\Gurupia\AuraCopy\settings.json</code> (key=value UTF-8)</td></tr>
+          <tr><td>기록 시점</td><td>설정 대화상자의 <strong>저장</strong>을 눌렀을 때만 — 앱 실행·종료만으로는 파일을 만들지 않음</td></tr>
+          <tr><td>적용 시점</td><td>다음 시작 시 메인 화면의 초기값. 준비된 세션이 있으면 <strong>세션 값이 우선</strong></td></tr>
+          <tr><td>세션 동기화</td><td>설정을 저장하면 저장된 세션의 옵션 필드도 함께 갱신(소스·대상·속도는 보존)</td></tr>
+          <tr><td>기본값 복원</td><td>대화상자의 <strong>기본값</strong> → <strong>저장</strong>. 저장 전에는 파일을 바꾸지 않음</td></tr>
+          <tr><td>완전 초기화</td><td><code>settings.json</code> 삭제 — 다음 실행은 기본값으로 시작</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" id="shell-menu">
+    <h2>탐색기에서 바로 열기 (옵트인)</h2>
+    <ol>
+      <li><strong>옵션 → 탐색기 오른쪽 버튼 메뉴</strong>를 켭니다(또는 <code>AuraCopy.exe --install-shell-menu</code>).</li>
+      <li>파일/폴더 오른쪽 버튼 → <strong>AuraCopy로 열기</strong>: 원본 목록에 추가됩니다(복사는 자동 시작하지 않음).</li>
+      <li>폴더 배경 오른쪽 버튼 → <strong>여기에 AuraCopy 대상 지정</strong>: 대상 폴더가 채워집니다.</li>
+      <li>끄기: 같은 메뉴 체크 해제 또는 <code>--remove-shell-menu</code>. 상태 확인은 <code>--shell-menu-status</code>.</li>
+    </ol>
+    <p><small><code>HKCU\Software\Classes</code>의 3개 키만 사용하며 관리자 권한이 필요 없습니다. Windows 11에서는 <strong>더 많은 옵션 표시</strong> 아래에 나타납니다. 다중 선택은 항목당 1회 실행되므로 대량 작업에는 드래그 앤 드롭을 권장합니다.</small></p>
+  </section>
+
   <section class="section" id="a11y">
     <h2>접근성</h2>
     <div class="table-wrap">

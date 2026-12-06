@@ -1,5 +1,14 @@
 # AuraCopy CHANGELOG
 
+## v1.3.0 (2026-12-07)
+
+- **추가: 탐색기 오른쪽 버튼 메뉴(옵트인)** — 파일/폴더에서 "AuraCopy로 열기", 폴더 배경에서 "여기에 AuraCopy 대상 지정". 기본값은 꺼짐이며 `HKCU`에만 등록합니다(관리자 권한 불필요). `--install-shell-menu`/`--remove-shell-menu`/`--shell-menu-status`로 제어하며, `stale`(EXE 이동)은 기동 시 자기치유합니다.
+- **추가: 환경 설정 저장** — 설정 대화상자의 "저장" 시 `%LOCALAPPDATA%\Gurupia\AuraCopy\settings.json`에 기록되고 재시작 후 유지됩니다. 그동안 효과가 없던 **기본 작업/충돌/I-O/검증/필터 6종**이 이제 실제로 적용됩니다.
+- **추가: "기본값" 버튼** — 설정 항목을 기본값으로 되돌립니다(저장 전에는 파일을 바꾸지 않음).
+- **변경: `--threads` 최대 64** — 오타·잘못된 설정으로 인한 스레드 폭주를 차단합니다. 종료 코드·NDJSON 계약은 그대로입니다.
+- **변경: 설정 저장 시 세션 옵션 동기화** — 이어서 하던 작업이 있어도 새 기본값이 다음 시작에 반영됩니다(소스·대상은 보존).
+- 계약: CLI/NDJSON v1 **추가만**. 제거·의미 변경 없음.
+
 ## v1.2.0 (2026-12-06)
 
 - **수정: `--summary`가 `--json` 없이 0을 기록하던 결함** — 파일은 정상 복사되지만 카운터(`total_items`/`copied_items`/`elapsed_ms`)가 전부 0으로 기록되어 자동화가 "0건"으로 오판했습니다. 이제 출력 모드와 무관하게 실제 값이 기록됩니다([TS-20261206](https://github.com/gurupia/GurupiaAuraSearch/blob/main/docs/troubleshooting/TS-20261206-auracopy-summary-zeros-without-json.md)). **1.1.1 사용자 우회**: `--json`을 함께 지정하거나 종료 코드를 사용하세요.
