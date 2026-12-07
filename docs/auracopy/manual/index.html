@@ -134,6 +134,7 @@ AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 �
           <tr><td>세션 동기화</td><td>설정을 저장하면 저장된 세션의 옵션 필드도 함께 갱신(소스·대상·속도는 보존)</td></tr>
           <tr><td>기본값 복원</td><td>대화상자의 <strong>기본값</strong> → <strong>저장</strong>. 저장 전에는 파일을 바꾸지 않음</td></tr>
           <tr><td>완전 초기화</td><td><code>settings.json</code> 삭제 — 다음 실행은 기본값으로 시작</td></tr>
+          <tr><td>크기 상한</td><td>설정·세션·저널·프리셋 파일은 <strong>32 MiB</strong>까지만 읽습니다(초과 시 기본값/빈 목록으로 시작, 파일 삭제 없음)</td></tr>
         </tbody>
       </table>
     </div>
@@ -159,7 +160,8 @@ AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 �
           <tr><td>키보드 이동</td><td><kbd>Tab</kbd>/<kbd>Shift</kbd>+<kbd>Tab</kbd>으로 컨트롤 이동, 현재 포커스에 점선 사각형 표시</td></tr>
           <tr><td>고대비</td><td>Windows 고대비가 켜져 있으면 창·입력·버튼이 <strong>시스템 색</strong>으로 전환되고, 설정 변경 시 즉시 반영됩니다</td></tr>
           <tr><td>화면 읽기</td><td>상태줄 문구가 바뀌면 스크린 리더가 읽습니다(진행·완료·오류 포함)</td></tr>
-          <tr><td>진행률</td><td>진행 값은 <strong>10% 단위</strong>로 갱신됩니다(매 틱 낭독으로 인한 피로 방지)</td></tr>
+          <tr><td>진행률(의미론)</td><td>진행률 위젯이 <strong>ProgressBar</strong>로 노출됩니다 — MSAA <code>ROLE_SYSTEM_PROGRESSBAR</code>+<code>accValue "N%"</code>, UIA <code>ControlType.ProgressBar</code>+<code>RangeValue 0..100</code>(읽기 전용). 값은 항상 최신 정확값입니다</td></tr>
+          <tr><td>진행률 알림</td><td>낭독 알림은 <strong>10% 경계</strong>에서만 발생합니다(매 틱 낭독으로 인한 피로 방지)</td></tr>
           <tr><td>모니터 이동</td><td>배율이 다른 모니터로 옮기면 글꼴·여백·버튼 크기가 자동으로 다시 계산됩니다</td></tr>
         </tbody>
       </table>

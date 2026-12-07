@@ -1,5 +1,11 @@
 # AuraCopy CHANGELOG
 
+## v1.4.0 (2026-12-07)
+
+- **추가: 진행률 접근성** — owner-draw 진행률이 보조기술에 **진행률 위젯**으로 노출됩니다. MSAA는 `ROLE_SYSTEM_PROGRESSBAR`(48)+`accValue "N%"`, UIA(내레이터·Inspect)는 `ControlType.ProgressBar`(50012)+`RangeValue 0..100`(읽기 전용)입니다. 값은 항상 최신 정확값이고 알림만 10% 단위로 스로틀합니다.
+- **수정: 초장경로 셸 메뉴 명령 읽기** — 고정 2 KB 버퍼로 인해 긴 command가 `not-installed`로 오판되던 문제를 고쳤습니다(크기 조회 후 읽기). `stale` 자기치유가 초장경로에서도 동작합니다.
+- **강화: 로컬 상태 파일 상한** — `settings`/`session`/`journal`/`jobs` 파일을 **32 MiB 상한**으로 읽어, 거대 파일이 메모리 압박으로 이어지지 않습니다(초과 시 기본값 폴백, 데이터 삭제 없음).
+- 계약: CLI/NDJSON v1 **변경 없음**. 상태 파일 스키마 변경 없음(다운그레이드 안전).
 ## v1.3.0 (2026-12-07)
 
 - **추가: 탐색기 오른쪽 버튼 메뉴(옵트인)** — 파일/폴더에서 "AuraCopy로 열기", 폴더 배경에서 "여기에 AuraCopy 대상 지정". 기본값은 꺼짐이며 `HKCU`에만 등록합니다(관리자 권한 불필요). `--install-shell-menu`/`--remove-shell-menu`/`--shell-menu-status`로 제어하며, `stale`(EXE 이동)은 기동 시 자기치유합니다.
