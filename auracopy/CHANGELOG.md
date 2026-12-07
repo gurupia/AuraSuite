@@ -1,5 +1,10 @@
 # AuraCopy CHANGELOG
 
+## v1.4.1 (2026-12-07)
+
+- **수정: 화면 낭독기 진행률 이벤트가 전달되지 않던 문제** — UIA 속성 변경 이벤트를 `VT_I4` VARIANT로 발생시켜 `E_INVALIDARG`로 조용히 폐기되던 결함을 고쳤습니다(`VT_R8` + WM_GETOBJECT가 반환한 동일 provider 인스턴스). 1.4.0은 값 조회는 정상이지만 내레이터 진행 안내가 0건이었습니다.
+- **개선: `RangeValue` 속성 노출** — `GetPropertyValue(30047)`도 double로 반환해 패턴과 타입을 일치시켰습니다.
+- 계약: CLI/NDJSON v1 **변경 없음**. 상태 파일 스키마 변경 없음.
 ## v1.4.0 (2026-12-07)
 
 - **추가: 진행률 접근성** — owner-draw 진행률이 보조기술에 **진행률 위젯**으로 노출됩니다. MSAA는 `ROLE_SYSTEM_PROGRESSBAR`(48)+`accValue "N%"`, UIA(내레이터·Inspect)는 `ControlType.ProgressBar`(50012)+`RangeValue 0..100`(읽기 전용)입니다. 값은 항상 최신 정확값이고 알림만 10% 단위로 스로틀합니다.
