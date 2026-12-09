@@ -1,5 +1,9 @@
 # AuraPowerTools & AuraTools Suite 변경 이력 (Public Release Notes)
 
+## [0.11.0]
+- **자가 복구 센터에 DISM 복구 추가(8종 → 9종)**: `dism /Online /Cleanup-Image /RestoreHealth`로 손상된 구성 요소 저장소를 복구합니다. 관리자 전용 · dry-run 미리보기(소요 5~20분) · 실행 중 UI 비차단.
+- **레지스트리 키 검색(읽기 전용)**: Windows 관리 도구 카드에서 HKCU/HKLM의 키 이름을 검색하고 [점프]로 Regedit을 엽니다. 깊이 3·노드 20,000·결과 최대 20건, 쓰기/삭제 없음.
+- 계약(25 불변식)·롤백 원장·보안 가드 변경 없음.
 ## [0.10.1]
 
 ### 복구 · 진단 (장시간 가동 PC 점검 및 안전 복구)
