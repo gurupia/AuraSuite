@@ -1,12 +1,12 @@
-# 🛠️ Gurupia AuraPowerTools & AuraTools Suite (v0.11.2)
+# 🛠️ Gurupia AuraPowerTools & AuraTools Suite (v0.11.3)
 
 > **Slint 네이티브 시스템 트윅·롤백 허브 + 14종 독립 Win32 Native 진단 도구 모음**  
 > *(WebView2 미사용 ~22MB 초경량 유휴 RAM · 원자적 롤백 원장 · NirSoft급 단기 실행 독립 진단 툴킷)*
 
-[![Release](https://img.shields.io/badge/Release-v0.11.2-f59e0b?logo=windows)](https://github.com/gurupia/AuraSuite/releases/tag/aurapowertools-v0.11.2)
+[![Release](https://img.shields.io/badge/Release-v0.11.3-f59e0b?logo=windows)](https://github.com/gurupia/AuraSuite/releases/tag/aurapowertools-v0.11.3)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?logo=windows)]()
 
-- **다운로드**: [AuraPowerTools & AuraTools Suite v0.10.1](https://github.com/gurupia/AuraSuite/releases/tag/aurapowertools-v0.11.2)
+- **다운로드**: [AuraPowerTools & AuraTools Suite v0.10.1](https://github.com/gurupia/AuraSuite/releases/tag/aurapowertools-v0.11.3)
 - **웹 소개 & 매뉴얼**: [제품 소개 페이지](https://gurupia.github.io/AuraSuite/aurapowertools/) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurapowertools/manual/)
 - **사용자 매뉴얼 (Markdown)**: [USER_MANUAL.md](USER_MANUAL.md) · **변경 이력**: [CHANGELOG.md](CHANGELOG.md)
 
