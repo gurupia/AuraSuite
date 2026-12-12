@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>AuraZip — Zstd·AuraZ 자가치유 압축 유틸리티 (v1.21.4) | Gurupia AuraSuite</title>
-<meta name="description" content="AuraZip v1.21.4: Zstd·7z·AuraZ 자가치유 압축, 손상 아카이브 복구, .avif/.heic EXIF 뷰어, F9 Diff 패치, Defender 검사. 설치형·포터블·SHA-256 검증 제공." />
+<title>AuraZip — Zstd·AuraZ 자가치유 압축 유틸리티 (v1.21.5) | Gurupia AuraSuite</title>
+<meta name="description" content="AuraZip v1.21.5: Zstd·7z·AuraZ 자가치유 압축, 손상 아카이브 복구, .avif/.heic EXIF 뷰어, F9 Diff 패치, Defender 검사. 설치형·포터블·SHA-256 검증 제공." />
 <meta name="keywords" content="AuraZip, 압축 프로그램, Zstd, 7z, AuraZ, 자가치유, 압축 복구, AVIF, HEIC, Diff 패치, SFX, Windows 압축 유틸리티" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://gurupia.github.io/AuraSuite/aurazip/" />
@@ -42,7 +42,7 @@
   <p class="breadcrumb"><a href="../">AuraSuite</a><span>/</span>AuraZip</p>
 
   <section class="hero">
-    <div class="hero-badge">v1.21.4 · Windows 10/11 x64</div>
+    <div class="hero-badge">v1.21.5 · Windows 10/11 x64</div>
     <h1>AuraZip</h1>
     <p class="lead">
       Zstd·7z(LZMA2)·AuraZ 자가치유 엔진을 한 앱에 담은 Windows 아카이브 유틸리티입니다.
@@ -50,7 +50,7 @@
       <kbd>F9</kbd>로 두 아카이브를 비교해 <strong>차이분 패치</strong>만 주고받을 수 있습니다.
     </p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.21.4" target="_blank" rel="noopener">v1.21.4 다운로드</a>
+      <a class="btn btn-primary" href="https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.21.5" target="_blank" rel="noopener">v1.21.5 다운로드</a>
       <a class="btn" href="manual/">웹 매뉴얼</a>
       <a class="btn btn-ghost" href="https://github.com/gurupia/AuraSuite/releases" target="_blank" rel="noopener">변경 이력</a>
     </div>
@@ -107,7 +107,7 @@
       <li><b>포터블</b><code>AuraZip-1.21.4-Portable.zip</code><span class="muted">약 14.12MB · 압축 해제 후 <code>AuraZip.exe</code> 실행, <code>azc.exe</code> 포함</span></li>
       <li><b>무결성</b><code>SHA256SUMS.txt</code><span class="muted">릴리스에 함께 첨부 · <code>Get-FileHash</code>로 대조</span></li>
     </ul>
-    <p class="small muted">릴리스 페이지: <a href="https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.21.4" target="_blank" rel="noopener">aurazip-v1.21.4</a></p>
+    <p class="small muted">릴리스 페이지: <a href="https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.21.5" target="_blank" rel="noopener">aurazip-v1.21.5</a></p>
     <pre><code>Get-FileHash .\AuraZip-1.21.4-Setup.exe -Algorithm SHA256
 Get-FileHash .\AuraZip-1.21.4-Portable.zip -Algorithm SHA256</code></pre>
     <div class="callout callout-info">
@@ -157,7 +157,7 @@ Get-FileHash .\AuraZip-1.21.4-Portable.zip -Algorithm SHA256</code></pre>
   </section>
 
   <section class="section" id="whatsnew">
-    <div class="section-head"><h2>v1.21.4 변경점</h2><p>릴리스 노트 요약</p></div>
+    <div class="section-head"><h2>v1.21.5 변경점</h2><p>릴리스 노트 요약</p></div>
     <ul>
       <li><b>수정(중요):</b> <b>256 MiB를 넘는 AuraZ(<code>.auraz</code>) 아카이브를 읽지 못하던 문제</b>를 고쳤습니다. 이전 버전에서는 256 MiB 초과 파일을 압축하면 &quot;성공&quot;으로 보였지만 검증·해제가 실패했습니다.</li>
       <li><b>검증:</b> 256 / 320 / 512 / 1024 MiB 아카이브에서 생성·검증 통과, 320 MiB는 해제 후 <b>SHA-256 일치</b>를 확인했습니다.</li>
