@@ -1,8 +1,10 @@
-# AuraZip v1.14.0 사용자 매뉴얼
+# AuraZip v1.21.6 사용자 매뉴얼
+
+> 이 문서는 누적 매뉴얼로, 본문 일부 절차·화면 설명은 이전 버전 기준을 포함합니다. 최신 변경점은 [CHANGELOG](CHANGELOG.md)를 확인하세요.
 
 ## 1. 설치 및 검증
-- **설치본**: `AuraZip-1.14.0-Setup.exe` 실행 (자체 서명 인증서로 배포되므로 첫 실행 시 Windows SmartScreen 경고가 표시될 수 있습니다).
-- **포터블**: `AuraZip-1.14.0-Portable.zip` 압축 해제 후 `AuraZip.exe` 실행.
+- **설치본**: `AuraZip-1.21.6-Setup.exe` 실행 (자체 서명 인증서로 배포되므로 첫 실행 시 Windows SmartScreen 경고가 표시될 수 있습니다).
+- **포터블**: `AuraZip-1.21.6-Portable.zip` 압축 해제 후 `AuraZip.exe` 실행.
 - **무결성 검증**: `SHA256SUMS.txt` 해시와 `Get-FileHash` 결과를 대조해 변조 여부를 확인하세요.
 - **설정 저장 위치**: 설치 폴더에 쓰기 권한이 있으면 `<설치 폴더>\settings.json`, 그렇지 않으면 `%APPDATA%\com.gurupia.aurazip\settings.json`에 저장됩니다.
 
