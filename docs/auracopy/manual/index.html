@@ -37,7 +37,18 @@
 <main id="main" class="wrap">
   <p class="breadcrumb"><a href="../../">AuraSuite</a><span>/</span><a href="../">AuraCopy</a><span>/</span>매뉴얼</p>
   <h1>AuraCopy 매뉴얼 (v1.6.3)</h1>
+  <p class="doc-meta">v1.6.3 · Windows 10/11 x64 · 누적 문서(2026-12-13 개정)</p>
   <p class="lead">GUI와 CLI는 같은 실행 파일입니다. 인자 없이 실행하면 GUI, 인자가 있으면 CLI 모드로 동작합니다.</p>
+
+  <div class="callout callout-info">
+    <strong>최근 변경 (1.6.x).</strong>
+    1.6.0은 16 MiB 이상 단일 스트림을 <strong>커널 CopyFileEx</strong>로 복사해 2.1~2.8× 빠르게 했습니다.
+    1.6.1은 PE 버전 메타데이터·전용 아이콘과 PerMonitorV2 DPI/Common-Controls v6 매니페스트를 추가했고,
+    1.6.2는 <code>--gui</code> 새 창에서 이전 세션 원본이 섞이지 않도록 격리하고 UIA 완료 이벤트를 보완했습니다.
+    1.6.3은 다크 테마 체크박스 가독성을 복구했습니다.
+    전체 이력은
+    <a href="https://github.com/gurupia/AuraSuite/blob/main/auracopy/CHANGELOG.md" target="_blank" rel="noopener">CHANGELOG</a>를 참고하세요.
+  </div>
 
   <figure class="shot shot-inline">
     <img src="../../assets/shots/auracopy.png" width="1280" height="800" loading="lazy" alt="AuraCopy 실행 화면 — 원본·대상 경로, 작업·충돌·I/O·속도 옵션, 진행 로그" />
