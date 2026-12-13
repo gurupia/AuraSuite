@@ -65,8 +65,15 @@
     <div class="doc-main">
       <p class="breadcrumb"><a href="../../">AuraSuite</a><span>/</span><a href="../../aurazip/">AuraZip</a><span>/</span>매뉴얼</p>
       <h1>AuraZip 웹 매뉴얼</h1>
-      <p class="doc-meta">v1.21.6 · Windows 10/11 x64 · 누적 문서(2026-11-28 개정)</p>
+      <p class="doc-meta">v1.21.6 · Windows 10/11 x64 · 누적 문서(2026-12-13 개정)</p>
       <p class="doc-lead">설치, 압축·해제, 포맷 변환, AuraZ 자가치유, 손상 복구, Diff 패치, 이미지 뷰어, 보안, 단축키, 문제 해결을 정리했습니다. 메뉴 이름은 한국어 UI 기준입니다.</p>
+
+      <div class="callout callout-info">
+        <strong>최근 변경 (1.21.5–1.21.6).</strong>
+        1.21.6은 SFX 제작 시 <strong>원본 포맷 유지(기본)</strong>와 <strong>7z 재압축</strong>을 선택할 수 있습니다(암호 사용 시 7z 재압축으로 자동 전환).
+        1.21.5는 <code>.auraz</code> SFX 해제 실패를 수정했습니다. 전체 이력은
+        <a href="https://github.com/gurupia/AuraSuite/blob/main/aurazip/CHANGELOG.md" target="_blank" rel="noopener">CHANGELOG</a>를 참고하세요.
+      </div>
 
       <figure class="shot shot-inline">
         <img src="../../assets/shots/aurazip.png" width="1280" height="800" loading="lazy" alt="AuraZip 실행 화면 — 아카이브 목록, 압축 방식, 파일별 원본·압축 크기" />
@@ -122,7 +129,7 @@ Get-FileHash .\AuraZip-1.14.0-Portable.zip -Algorithm SHA256</code></pre>
           <li><strong>압축</strong>을 누르고 진행 창에서 완료를 확인합니다.</li>
         </ol>
         <p><strong>암호.</strong> ZIP·ZIPX는 ZipCrypto/AES-256, AuraZ는 AES-256-GCM/ChaCha20-Poly1305를 지원합니다. 7z·SFX·AuraZ는 파일 이름 암호화를 따로 켤 수 있습니다.</p>
-        <p><strong>SFX.</strong> 포맷 <code>exe</code>는 자동 풀림 실행 파일입니다.</p>
+        <p><strong>SFX.</strong> 포맷 <code>exe</code>는 자동 풀림 실행 파일입니다. 1.21.6부터 <strong>SFX 페이로드</strong>를 고를 수 있습니다 — <strong>원본 포맷 유지(기본, 빠름)</strong>는 재압축 없이 스텁만 결합하고, <strong>7z 재압축(최대 압축)</strong>은 기존 방식입니다. 암호를 사용하면 7z 재압축으로 자동 전환됩니다(모던 스텁은 암호화 페이로드를 지원하지 않음).</p>
         <div class="callout callout-warn">
           <strong>AuraZ는 최대 압축 포맷이 아닙니다.</strong> 가장 작은 결과가 필요하면 7z(LZMA2)를 선택하세요.
         </div>
@@ -137,6 +144,7 @@ Get-FileHash .\AuraZip-1.14.0-Portable.zip -Algorithm SHA256</code></pre>
         <p>아카이브 안의 파일을 탐색기나 바탕화면으로 직접 끌어다 놓으면 <code>%TEMP%</code> 중간 쓰기 없이 대상 폴더로 스트리밍 해제합니다.</p>
         <p><strong>충돌·부분 복구.</strong> 같은 경로가 있으면 건너뛰기·덮어쓰기·이름 변경을 고르고, <strong>모든 파일에 적용</strong>으로 일괄 처리합니다. 설정에서 부분 복구를 켜면 정상 파일을 먼저 풀고 실패 목록을 보여줍니다. 암호 오류는 전체 실패로 처리됩니다.</p>
         <p><strong>편집.</strong> 암호화되지 않은 ZIP·7z는 복사·붙여넣기·삭제·되돌리기가 가능합니다. 분할·암호 아카이브는 읽기 전용입니다.</p>
+        <p><strong>분할 볼륨.</strong> EGG(<code>.vol1.egg</code>, <code>.vol2.egg</code> …)와 ALZ(<code>.alz</code> + <code>.a00</code>, 100볼륨마다 <code>b00</code>/<code>c00</code> 롤오버)는 첫 볼륨을 열면 세트로 연결해 읽습니다. 볼륨이 결번이면 <code>missing_volume</code>으로 안내하며, 분할 세트는 편집할 수 없습니다.</p>
       </section>
 
       <section>
