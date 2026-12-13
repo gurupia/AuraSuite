@@ -669,7 +669,7 @@
           </div>
           <span class="brand-name">AuraSearch</span>
         </a>
-        <span class="manual-badge">AuraSearch v3.8.3 · 누적 문서(2026-11-28 개정)</span>
+        <span class="manual-badge">AuraSearch v3.8.3 · 누적 문서(2026-12-13 개정)</span>
       </div>
 
       <div class="header-search">
@@ -777,6 +777,19 @@
       </div>
     </div>
 
+    <div class="callout info" style="margin:0 0 18px">
+      <div class="callout-icon">🆕</div>
+      <div class="callout-content">
+        <strong>최근 변경 (3.7–3.8).</strong>
+        3.8.0은 Per-Volume 샤딩과 AUR5 컴팩트 캐시로 기동 메모리를 크게 줄였고,
+        3.8.2는 자주 찾는 파일 퀵 바(기본 꺼짐)와 추천 기록 초기화를 추가했습니다.
+        3.8.3은 바이너리 코드 서명과 기동 피크 트림을 포함합니다.
+        3.7.x는 재구축 진행 배지·고아 진단 리포트와 WebView2 재기동 안정화를 제공합니다.
+        전체 이력은
+        <a href="https://github.com/gurupia/AuraSuite/blob/main/aurasearch/CHANGELOG.md" target="_blank" rel="noopener">CHANGELOG</a>를 참고하세요.
+      </div>
+    </div>
+
 
       <!-- 1. 시작하기 -->
       <section id="intro" class="doc-section">
@@ -870,7 +883,7 @@
         <div class="callout tip">
           <div class="callout-icon">🧪</div>
           <div class="callout-content">
-            <strong>Public Beta:</strong> 현재 배포는 <strong>Inno Setup 듀얼 모드(사용자/Program Files)</strong>입니다.
+            <strong>배포 형태:</strong> 현재 배포는 <strong>Inno Setup 듀얼 모드(사용자/Program Files)</strong>입니다.
             자체 서명(고정 PFX)이라 Windows SmartScreen 경고가 표시될 수 있으며, SHA-256 해시로 무결성을 확인한 뒤 설치하세요.
           </div>
         </div>
@@ -883,7 +896,7 @@
             있지만, 셸 확장/시작 메뉴 등록은 수동입니다. <strong>포터블 모드는 반드시 <code>aurasearch_portable.exe</code>로 실행</strong>해야 하며,
             <code>aurasearch.exe</code>는 설치형 데이터 경로를 사용합니다.</li>
         </ul>
-        <p style="color:#94a3b8;font-size:13px;">MSI 패키지는 공식 베타 배포에 포함하지 않습니다.</p>
+        <p style="color:#94a3b8;font-size:13px;">MSI 패키지는 현재 배포에 포함하지 않습니다.</p>
 
         <div class="callout tip">
           <div class="callout-icon">💡</div>
@@ -921,7 +934,7 @@
       <!-- 아카이브 탐색기 & AuraZip -->
       <section id="archive-explorer" class="doc-section">
         <div class="section-header">
-          <span class="section-tag">Archive Suite / AuraZip Public Beta</span>
+          <span class="section-tag">Archive Suite / AuraZip</span>
           <h2 class="section-title">📦 아카이브 탐색기 & AuraZip</h2>
           <p class="section-desc">압축을 풀지 않고 내부를 탐색하고, 미리보기·복사·붙여넣기·Undo까지 수행합니다.</p>
         </div>
@@ -929,7 +942,7 @@
         <div class="callout tip">
           <div class="callout-icon">🧪</div>
           <div class="callout-content">
-            <strong>Public Beta:</strong> AuraZip은 ZIP/7z/RAR 등 7z.dll 지원 포맷을 열람·해제하고, AuraZ·SFX·포맷 변환까지
+            <strong>AuraZip 연동:</strong> AuraZip은 ZIP/7z/RAR 등 7z.dll 지원 포맷을 열람·해제하고, AuraZ·SFX·포맷 변환까지
             제공합니다. 단, <strong>아카이브 편집은 ZIP만</strong> 지원하며 Undo는 1회입니다.
             7z/RAR/암호화 ZIP은 열람·해제 전용입니다. 중요한 아카이브는 원본을 별도 보관하세요.
           </div>
@@ -1036,7 +1049,7 @@
           </table>
         </div>
 
-        <h3>5. AuraZip 독립 실행 (1.10.10 공개 베타)</h3>
+        <h3>5. AuraZip 독립 실행</h3>
         <ul>
           <li>AuraSearch와 별도 프로세스로 실행되는 Tauri 아카이브 관리자입니다. 설치본은 Inno Setup 듀얼 모드(사용자/Program Files)이며,
             Windows 11 네이티브 메뉴는 실험적 sparse MSIX PoC입니다.</li>
