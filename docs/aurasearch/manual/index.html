@@ -1180,6 +1180,30 @@
           <div class="code-header"><span>예시: 'Final Report 2026.xlsx' 정확한 매칭</span><button class="copy-btn"
               onclick="copyCode(this)">복사</button></div>
           <pre><code>"Final Report 2026"</code></pre>
+
+        <h3>5. 고급 연산자 (파서 회귀 테스트로 검증)</h3>
+        <p>아래 접두어는 검색어 어디에서나 조합할 수 있으며, 여러 개를 함께 쓰면 AND로 결합됩니다. 각 문법은 <code>verify_query_parser.mjs</code>(15 checks)로 회귀 검증됩니다.</p>
+        <div class="doc-table-wrap">
+        <table class="doc-table">
+        <thead>
+        <tr><th>연산자</th><th>예시</th><th>동작</th></tr>
+        </thead>
+        <tbody>
+        <tr><td><span class="code-inline">ext:</span></td><td><span class="code-inline">ext:rs,ts main</span></td><td>쉼표로 여러 확장자를 동시에 지정</td></tr>
+        <tr><td><span class="code-inline">.확장자군</span></td><td><span class="code-inline">.web</span></td><td>점 확장자는 web·webp·webm처럼 관련 확장자군으로 확장</td></tr>
+        <tr><td><span class="code-inline">size:</span></td><td><span class="code-inline">size:&gt;100mb</span></td><td>크기 비교(&gt;, &lt;, 구간). 단위 b/kb/mb/gb</td></tr>
+        <tr><td><span class="code-inline">dm:</span></td><td><span class="code-inline">dm:today</span> · <span class="code-inline">dm:7d</span></td><td>수정일 기준(today, 어제, N일/N주/N개월)</td></tr>
+        <tr><td><span class="code-inline">content:</span></td><td><span class="code-inline">content:&quot;hello world&quot; report</span></td><td>파일 이름이 아니라 본문 내용으로 검색(따옴표 권장)</td></tr>
+        <tr><td><span class="code-inline">empty:</span></td><td><span class="code-inline">empty:</span></td><td>0바이트 빈 파일만 표시</td></tr>
+        <tr><td><span class="code-inline">dupe:</span></td><td><span class="code-inline">dupe:</span> · <span class="code-inline">dupe:size</span></td><td>이름 중복 / 크기 중복 그룹만 표시</td></tr>
+        <tr><td><span class="code-inline">attrib:</span></td><td><span class="code-inline">attrib:hs</span> · <span class="code-inline">!attrib:h</span></td><td>속성 비트 포함(h 숨김, s 시스템) / 제외</td></tr>
+        <tr><td><span class="code-inline">app:</span></td><td><span class="code-inline">app:chrome</span></td><td>설치 앱 목록에서만 검색</td></tr>
+        <tr><td><span class="code-inline">win:</span></td><td><span class="code-inline">win:vscode</span></td><td>현재 열린 창에서만 검색</td></tr>
+        <tr><td><span class="code-inline">regex:</span></td><td><span class="code-inline">regex:^foo.*\.rs$</span></td><td>정규식 모드로 즉시 전환(정규식 토글과 동일)</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p class="muted">팁: 자연어도 그대로 인식합니다. 예를 들어 <span class="code-inline">어제 수정한 hwp 파일 찾아줘</span>는 카테고리·기간·불용어 제거를 거쳐 검색어로 변환됩니다.</p>
         </div>
       </section>
 
