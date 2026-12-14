@@ -130,7 +130,8 @@ AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 �
     <pre>{
   "sources": ["C:\\src\\*"],
   "dest": "D:\\backup",
-  "mode": "copy",
+  "operation": "copy",
+  "mode": "diff",
   "verify": "blake3",
   "preserve_ads": true
 }</pre>
