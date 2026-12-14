@@ -102,13 +102,13 @@
       <section>
         <h2 id="install">2. 설치(설치형·포터블)</h2>
         <h3>설치형</h3>
-        <p><code>AuraZip-1.14.0-Setup.exe</code>를 실행합니다. 자체 서명이라 SmartScreen 경고가 표시될 수 있으며, 해시 확인 후 진행합니다.</p>
+        <p><code>AuraZip-&lt;버전&gt;-Setup.exe</code>를 실행합니다. 자체 서명이라 SmartScreen 경고가 표시될 수 있으며, 해시 확인 후 진행합니다.</p>
         <h3>포터블</h3>
-        <p><code>AuraZip-1.14.0-Portable.zip</code>을 풀고 <code>AuraZip.exe</code>를 실행합니다.</p>
+        <p><code>AuraZip-&lt;버전&gt;-Portable.zip</code>을 풀고 <code>AuraZip.exe</code>를 실행합니다.</p>
         <h3>검증과 설정 위치</h3>
         <p><code>SHA256SUMS.txt</code>와 해시를 대조합니다. 설정은 설치 폴더의 <code>settings.json</code>, 쓰기 권한이 없으면 <code>%APPDATA%\com.gurupia.aurazip\settings.json</code>에 저장됩니다.</p>
-        <pre><code>Get-FileHash .\AuraZip-1.14.0-Setup.exe -Algorithm SHA256
-Get-FileHash .\AuraZip-1.14.0-Portable.zip -Algorithm SHA256</code></pre>
+        <pre><code>Get-FileHash .\AuraZip-&lt;버전&gt;-Setup.exe -Algorithm SHA256
+Get-FileHash .\AuraZip-&lt;버전&gt;-Portable.zip -Algorithm SHA256</code></pre>
         <div class="callout callout-warn">
           <strong>SmartScreen 경고는 서명 방식 때문입니다.</strong> 경고만으로 악성 여부를 판단하지 말고 SHA-256 해시를 먼저 대조하세요.
         </div>
