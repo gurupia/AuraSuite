@@ -71,7 +71,22 @@ AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 �
         <tbody>
           <tr><td><code>--gui</code></td><td>GUI 모드로 실행</td></tr>
           <tr><td><code>--dest &lt;DIR&gt;</code></td><td>대상 폴더</td></tr>
-          <tr><td><code>--mode copy|move|sync</code></td><td>동작 모드</td></tr>
+          <tr><td><code>--op copy|move|sync</code></td><td>동작(기본 copy)</td></tr>
+<tr><td><code>--mode skip|diff|newer-only|overwrite|rename</code></td><td>충돌 정책(기본 diff)</td></tr>
+<tr><td><code>--manifest &lt;PATH|-&gt;</code></td><td>줄바꿈 구분 원본 목록(UTF-8)</td></tr>
+<tr><td><code>--io-mode auto|same|diff</code></td><td>I/O 스케줄(기본 auto)</td></tr>
+<tr><td><code>--direct-io auto|always|off</code></td><td>Direct I/O 전략(기본 auto)</td></tr>
+<tr><td><code>--threads &lt;N&gt;</code></td><td>워커 스레드 상한(최대 64)</td></tr>
+<tr><td><code>--speed-limit &lt;MB/s&gt;</code></td><td>속도 제한(0=무제한)</td></tr>
+<tr><td><code>--include</code> / <code>--exclude</code> &lt;GLOB&gt;</td><td>포함·제외 필터(반복 가능)</td></tr>
+<tr><td><code>--min-size</code> / <code>--max-size</code></td><td>크기 필터(예: 10K, 5M, 1G)</td></tr>
+<tr><td><code>--from-date</code> / <code>--to-date</code></td><td>수정일 범위(YYYY-MM-DD, UTC)</td></tr>
+<tr><td><code>--contents-only</code></td><td>폴더 구조 없이 파일 내용만 복사</td></tr>
+<tr><td><code>--auto-slow</code></td><td>전송 중 프로세스 우선순위를 낮춤</td></tr>
+<tr><td><code>--prevent-sleep</code> / <code>--no-prevent-sleep</code></td><td>전송 중 절전 방지(기본 켜짐) / 해제</td></tr>
+<tr><td><code>--post-action &lt;ACT&gt;</code> / <code>--post-on-error</code></td><td>완료 후 동작(none|beep|standby|hibernate|shutdown) · 오류 시에도 실행</td></tr>
+<tr><td><code>--install-shell-menu</code> · <code>--remove-shell-menu</code> · <code>--shell-menu-status</code></td><td>탐색기 메뉴 등록·제거·상태(Experimental)</td></tr>
+<tr><td><code>--help</code> / <code>-h</code> · <code>--version</code> / <code>-V</code></td><td>도움말·버전(종료 코드 0)</td></tr>
           <tr><td><code>--dry-run</code></td><td>실제 쓰기 없이 계획만 수행</td></tr>
           <tr><td><code>--json</code></td><td>NDJSON 이벤트를 stdout으로 출력</td></tr>
           <tr><td><code>--verify blake3</code></td><td>복사 후 blake3 검증</td></tr>
