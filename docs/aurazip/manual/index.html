@@ -59,6 +59,7 @@
         <li><a href="#troubleshooting">14. 문제 해결</a></li>
         <li><a href="#uninstall-data">15. 제거·데이터</a></li>
         <li><a href="#faq">16. FAQ</a></li>
+<li><a href="#azc-cli">17. azc 명령줄</a></li>
       </ol>
     </aside>
 
@@ -304,7 +305,30 @@ Get-FileHash .\AuraZip-&lt;버전&gt;-Portable.zip -Algorithm SHA256</code></pre
         </details>
       </section>
 
-      <nav class="doc-nav" aria-label="이전·다음 문서">
+      <section id="azc-cli">
+<h2>17. azc 명령줄</h2>
+<p><code>azc.exe</code>는 AuraZip의 헤드리스 CLI입니다. GUI 없이 목록 확인·해제·생성·검사·복구·해시를 자동화할 수 있으며, 전체 인자는 <code>azc --help</code>로 확인합니다.</p>
+<div class="doc-table-wrap">
+<table class="doc-table">
+<thead><tr><th>연산(<code>--op</code>)</th><th>설명</th></tr></thead>
+<tbody>
+<tr><td><code>inspect</code></td><td>아카이브 목록·메타데이터 JSON/텍스트 출력</td></tr>
+<tr><td><code>extract</code></td><td>해제(<code>--dest</code>, <code>--selected</code>, <code>--overwrite</code>, <code>--flat</code>, <code>--best-effort</code>)</td></tr>
+<tr><td><code>create</code></td><td>생성(<code>--inputs</code>/<code>--output</code>, <code>--format</code>, <code>--level</code>, <code>--method</code>, <code>--dictionary</code>, <code>--solid</code>, <code>--threads</code>, <code>--recovery</code>, <code>--volume</code>, <code>--encrypt-names</code>, <code>--crypto</code>)</td></tr>
+<tr><td><code>test</code></td><td>전체 CRC/무결성 검사</td></tr>
+<tr><td><code>recovery</code></td><td>AuraZ 복구 여력(패리티) 진단 — 0 정상, 2 저하, 1 복구 불가</td></tr>
+<tr><td><code>convert</code></td><td>포맷 변환(추출 후 재생성)</td></tr>
+<tr><td><code>batch-convert</code></td><td>여러 아카이브 일괄 변환(<code>--inputs</code>, <code>--dest</code>, <code>--format</code>, <code>--overwrite</code>)</td></tr>
+<tr><td><code>repair</code></td><td>손상 복구 — AuraZ는 Reed-Solomon 스트리밍, 그 외 ZIP 재구축</td></tr>
+<tr><td><code>hash</code></td><td>해시 생성(<code>--format sha256|blake3|sfv|all</code>, <code>--save</code>)</td></tr>
+<tr><td><code>pack-installer</code></td><td>설치 프로그램 생성(<code>--manifest</code>, <code>--stub</code>, <code>--output</code>)</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>공통 스위치:</strong> <code>--json</code>(JSON Lines 출력), <code>--quiet</code>(진행 이벤트 억제), <code>--password-stdin</code>(표준 입력에서 암호), <code>--sevenzip-dll</code>(7z.dll 경로), <code>-h</code>/<code>--help</code>, <code>-v</code>/<code>--version</code>. 암호를 인자에 직접 쓰지 말고 자동화에서는 <code>--password-stdin</code>을 사용하세요.</p>
+<p><strong>종료 코드:</strong> 0 성공, 1 오류, 2 경고/누락, 3 취소, 64 사용법 오류.</p>
+</section>
+<nav class="doc-nav" aria-label="이전·다음 문서">
         <a href="../../aurazip/">← AuraZip 제품 페이지</a>
         <a href="https://github.com/gurupia/AuraSuite/releases/tag/aurazip-v1.21.6" target="_blank" rel="noopener">v1.21.6 다운로드 →</a>
       </nav>
