@@ -135,6 +135,36 @@ AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 �
   "verify": "blake3",
   "preserve_ads": true
 }</pre>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>필드</th><th>값/타입</th><th>기본</th><th>비고</th></tr></thead>
+        <tbody>
+          <tr><td><code>sources</code></td><td>문자열 배열</td><td><code>[]</code></td><td>원본 경로 목록</td></tr>
+          <tr><td><code>dest</code></td><td>문자열</td><td>필수</td><td>대상 폴더</td></tr>
+          <tr><td><code>manifest</code></td><td>문자열</td><td>없음</td><td>줄바꿈 구분 원본 목록</td></tr>
+          <tr><td><code>operation</code></td><td>copy|move|sync</td><td><code>copy</code></td><td>동작</td></tr>
+          <tr><td><code>mode</code></td><td>skip|diff|newer-only|overwrite|rename</td><td><code>diff</code></td><td>충돌 정책</td></tr>
+          <tr><td><code>io_mode</code></td><td>auto|same|diff</td><td><code>auto</code></td><td>I/O 스케줄</td></tr>
+          <tr><td><code>direct_io</code></td><td>auto|always|off</td><td><code>auto</code></td><td>Direct I/O 전략</td></tr>
+          <tr><td><code>no_stage_small</code></td><td>bool</td><td><code>false</code></td><td>소형 파일 스테이징 생략</td></tr>
+          <tr><td><code>verify</code></td><td>none|blake3</td><td><code>none</code></td><td>사후 무결성 검증</td></tr>
+          <tr><td><code>threads</code></td><td>정수</td><td>자동</td><td>워커 상한(최대 64)</td></tr>
+          <tr><td><code>include</code> / <code>exclude</code></td><td>문자열 배열</td><td><code>[]</code></td><td>GLOB 포함/제외</td></tr>
+          <tr><td><code>min_size</code> / <code>max_size</code></td><td>크기</td><td>없음</td><td>크기 범위(예: 10K·5M·1G)</td></tr>
+          <tr><td><code>from_date</code> / <code>to_date</code></td><td>날짜</td><td>없음</td><td>수정일 범위(UTC)</td></tr>
+          <tr><td><code>contents_only</code></td><td>bool</td><td><code>false</code></td><td>폴더 구조 없이 내용만</td></tr>
+          <tr><td><code>speed_limit</code></td><td>MB/s</td><td>없음</td><td>0/생략=무제한</td></tr>
+          <tr><td><code>auto_slow</code></td><td>bool</td><td><code>false</code></td><td>전송 중 우선순위 낮춤</td></tr>
+          <tr><td><code>prevent_sleep</code></td><td>bool(옵션)</td><td>설정 기본</td><td>절전 방지</td></tr>
+          <tr><td><code>copy_links</code></td><td>bool</td><td><code>false</code></td><td>링크 자체 복사</td></tr>
+          <tr><td><code>preserve_ads</code> / <code>preserve_acl</code></td><td>bool(옵션)</td><td>설정 기본</td><td>ADS/DACL 보존</td></tr>
+          <tr><td><code>post_action</code></td><td>none|beep|standby|hibernate|shutdown</td><td><code>none</code></td><td>완료 후 동작</td></tr>
+          <tr><td><code>post_on_error</code></td><td>bool</td><td><code>false</code></td><td>오류 시에도 post_action 실행</td></tr>
+          <tr><td><code>dry_run</code></td><td>bool</td><td><code>false</code></td><td>계획만 수행</td></tr>
+          <tr><td><code>json</code></td><td>bool</td><td><code>false</code></td><td>NDJSON 출력</td></tr>
+        </tbody>
+      </table>
+    </div>
     <pre>AuraCopy.exe --job job.json --summary run.json --log-dir logs --notify beep</pre>
     <p><code>run.json</code>에는 <code>exit_code</code>·<code>copied_items</code>·<code>failed_items</code>·<code>copied_bytes</code>·<code>elapsed_ms</code>·<code>dry_run</code>이 기록됩니다.</p>
   </section>
