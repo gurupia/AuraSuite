@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AuraCopy 웹 매뉴얼 — CLI 계약 v1 · 무인 실행 · GUI | Gurupia AuraSuite</title>
-<meta name="description" content="AuraCopy 매뉴얼: 명령줄 옵션, 종료 코드 0/1/2/3, NDJSON 이벤트(started/item_done/error/completed), --job 프로파일/--summary/--log-dir 무인 실행, GUI 단축키와 재개·승격 동작." />
+<meta name="description" content="AuraCopy 매뉴얼: 명령줄 옵션, 종료 코드 0/1/2/3, NDJSON 이벤트(started/progress/item_done/item_error/completed), --job 프로파일/--summary/--log-dir 무인 실행, GUI 단축키와 재개·승격 동작." />
 <meta name="keywords" content="AuraCopy 매뉴얼, AuraCopy CLI, NDJSON, 종료 코드, 무인 실행, job 프로파일, 파일 복사 옵션" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://gurupia.github.io/AuraSuite/auracopy/manual/" />
@@ -116,10 +116,12 @@ AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 �
         </tbody>
       </table>
     </div>
-    <pre>{"event":"started","total":2}
-{"event":"item_done","path":"C:\\src\\a.txt","ok":true}
-{"event":"error","path":"C:\\src\\b.txt","code":"access_denied"}
-{"event":"completed","summary":{"copied_items":1,"failed_items":1}}</pre>
+    <pre>{"event":"started","tool":"auracopy","version":"1.6.3","dry_run":false,"total_items":2,"total_bytes":240000}
+{"event":"progress","completed_items":1,"total_items":2,"copied_bytes":120000,"total_bytes":240000,"current_path":"C:\\src\\a.txt"}
+{"event":"item_done","path":"C:\\src\\a.txt","action":"copied","bytes":120000}
+{"event":"item_error","error":{"path":"C:\\src\\b.txt","code":"access_denied","message":"..."}}
+{"event":"completed","summary":{"total_items":2,"copied_items":1,"failed_items":1},"exit_code":1}</pre>
+    <p>이벤트는 <code>started</code> → (<code>progress</code>·<code>item_done</code>·<code>item_error</code> 반복) → <code>completed</code> 순서이며, <code>completed</code>가 종료 신호입니다. <code>progress</code>는 선택적이며 전송 빈도는 보장되지 않습니다.</p>
     <p>1.x에서는 이벤트·필드를 <strong>추가</strong>만 하며, 소비자는 알 수 없는 이벤트/필드를 무시해야 합니다.</p>
   </section>
 
