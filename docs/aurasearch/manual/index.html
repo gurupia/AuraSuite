@@ -761,7 +761,7 @@
         <div class="sidebar-title">레퍼런스 & 문제 해결</div>
         <ul class="sidebar-links">
           <li><a href="#shortcuts-cheat-sheet" class="sidebar-link">전체 단축키 치트시트</a></li>
-          <li><a href="#rest-api" class="sidebar-link">로컬 REST API & 플러그인 연동</a></li>
+          <li><a href="#rest-api" class="sidebar-link">로컬 REST API & 웹 컴패니언</a></li>
           <li><a href="#troubleshooting" class="sidebar-link">트러블슈팅 및 FAQ</a></li>
         </ul>
       </div>
@@ -2468,14 +2468,14 @@
         </div>
 
         <p>
-          AuraSearch는 백그라운드 구동 시 초경량 로컬 데몬(Axum, 포트 <code>28282</code>)을 실행합니다.
+          AuraSearch는 백그라운드 구동 시 초경량 로컬 데몬(Axum, 기본 포트 <code>28282</code>)을 실행합니다. 서버는 <strong>자체 서명 TLS(HTTPS)</strong>로 동작하므로 예시는 <code>https://</code>이며, curl에서는 <code>-k</code>로 인증서 검증을 건너뜁니다.
           외부 프로그램이나 파이썬/PowerShell 스크립트에서 HTTP GET 요청으로 10ms 만에 검색 결과를 받아올 수 있습니다.
         </p>
 
         <div class="code-wrapper">
           <div class="code-header"><span>REST API 엔드포인트 호출 예시 (cURL)</span><button class="copy-btn"
               onclick="copyCode(this)">복사</button></div>
-          <pre><code>curl "http://127.0.0.1:28282/api/search?q=보고서&limit=20"</code></pre>
+          <pre><code>curl -k "https://127.0.0.1:28282/api/search?q=보고서&limit=20"</code></pre>
         </div>
 
         <div class="code-wrapper">
@@ -2496,6 +2496,15 @@
   ]
 }</code></pre>
         </div>
+
+        <h3>원격 웹 컴패니언 (Web Companion · Beta)</h3>
+        <p>설정의 <strong>[원격 웹 컴패니언]</strong> 탭에서 사용을 켜면 같은 네트워크의 휴대폰·다른 PC에서 <code>https://&lt;PC IP&gt;:28282</code>로 접속할 수 있습니다. 기본값은 <strong>꺼짐(로컬 전용)</strong>이며, 끈 상태에서는 <code>127.0.0.1</code>에서만 응답합니다.</p>
+        <ul>
+          <li><strong>6자리 PIN</strong> 인증. PIN은 DPAPI로 암호화해 저장되며, <strong>PIN 재발급 시 기존 세션이 모두 무효화</strong>됩니다.</li>
+          <li>기본 허용: 다운로드·미리보기·업로드(탭에서 각각 끌 수 있고, 업로드 저장 폴더도 지정 가능).</li>
+          <li>자체 서명 인증서라 첫 접속 시 브라우저 경고가 표시됩니다. 신뢰 후 진행하면 되고, QR 코드로 주소를 바로 열 수 있습니다.</li>
+        </ul>
+        <p class="muted">보안: 원격 웹을 쓰지 않을 때는 꺼 두세요. 켜져 있으면 같은 LAN의 기기도 PIN을 알아야 접근할 수 있지만, 공용 네트워크에서는 노출을 피하는 것이 좋습니다.</p>
       </section>
 
       <!-- 트러블슈팅 및 FAQ -->
