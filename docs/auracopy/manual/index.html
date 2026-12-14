@@ -166,7 +166,7 @@ AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 �
       </table>
     </div>
     <pre>AuraCopy.exe --job job.json --summary run.json --log-dir logs --notify beep</pre>
-    <p><code>run.json</code>에는 <code>exit_code</code>·<code>copied_items</code>·<code>failed_items</code>·<code>copied_bytes</code>·<code>elapsed_ms</code>·<code>dry_run</code>이 기록됩니다.</p>
+    <p><code>run.json</code>에는 <code>exit_code</code>·<code>dest</code>·<code>sources</code>·<code>total_items</code>·<code>copied_items</code>·<code>skipped_items</code>·<code>failed_items</code>·<code>copied_bytes</code>·<code>elapsed_ms</code>·<code>dry_run</code> 10개 필드가 기록됩니다.</p>
   </section>
 
   <section class="section" id="gui">
