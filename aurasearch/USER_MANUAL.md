@@ -1,12 +1,12 @@
-# AuraSearch v3.8.3 사용자 매뉴얼
+# AuraSearch v3.8.6 사용자 매뉴얼
 
 > 이 문서는 누적 매뉴얼로, 본문 일부 절차·화면 설명은 이전 버전 기준을 포함합니다. 최신 변경점은 [CHANGELOG](CHANGELOG.md)를 확인하세요.
 
 > 전체 인터랙티브 웹 매뉴얼은 **[AuraSearch 웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch/manual/)**에서도 바로 열람할 수 있습니다.
 
 ## 1. 설치 및 실행 모드
-- **설치본 (`AuraSearch_3.8.3_Setup.exe`)**: 일반 설치 실행 시 `%APPDATA%\com.gurupia.aurasearch\`에 설정과 인덱스를 저장합니다.
-- **포터블 (`AuraSearch_3.8.3_portable.zip`)**: 압축 해제 후 실행하면 실행 파일 기준 `.\UserData\`에 설정·북마크·태그·인덱스 캐시(`.\UserData\cache\aura_index.cache`)를 저장해 호스트 PC를 오염시키지 않습니다.
+- **설치본 (`AuraSearch_3.8.6_Setup.exe`)**: 일반 설치 실행 시 `%APPDATA%\com.gurupia.aurasearch\`에 설정과 인덱스를 저장합니다.
+- **포터블 (`AuraSearch_3.8.6_portable.zip`)**: 압축 해제 후 실행하면 실행 파일 기준 `.\UserData\`에 설정·북마크·태그·인덱스 캐시(`.\UserData\cache\aura_index.cache`)를 저장해 호스트 PC를 오염시키지 않습니다.
 - **SmartScreen 안내**: 코드 서명 상태에 따라 첫 실행 시 Windows SmartScreen 경고가 표시될 수 있으며, `추가 정보 -> 실행`으로 진행할 수 있습니다. (반드시 `SHA256SUMS.txt` 해시를 대조하세요.)
 
 ## 2. Everything 호환 검색 문법 & 팁
