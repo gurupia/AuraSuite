@@ -1,5 +1,10 @@
 # AuraPowerTools & AuraTools Suite 변경 이력 (Public Release Notes)
 
+## [0.12.0]
+- **15번째 독립 Win32 Native 도구 `AuraHashView` 추가**: 64 KiB 단일 패스 스트리밍 I/O로 `SHA-256`, `BLAKE3`, `MD5`, `CRC32` 다중 해시를 동시 계산하고 `SHA256SUMS.txt` 매니페스트 검증(`MATCH`/`MISMATCH`/`MISSING`/`UNLISTED`, 경로 탈출 거부 가드 포함), `WM_DROPFILES` 드래그 앤 드롭, `--export-csv` UTF-8 BOM CLI를 제공합니다.
+- **허브 대시보드 4×4 16버튼 런처 개편**: 대시보드 빠른 실행 카드를 5×3에서 4×4 대칭 그리드로 재배치하고 `해시 검증` 버튼을 연결했습니다.
+- **15종 Suite 무결성 가드**: 포터블/Suite ZIP `LICENSE`·`THIRD-PARTY-NOTICES.txt` 동봉 검증 및 `AuraToolsSuite` 17엔트리 이상 무결성 검증을 적용했습니다.
+
 ## [0.11.4]
 - **이벤트 로그 UTF-8 경계 패닉 수정 배포**: 한글 등 멀티바이트 이벤트 로그 미리보기 절단 시 문자 경계 어긋남으로 패닉하던 문제를 수정한 빌드를 `AuraPowerTools` 및 `AuraEventView`에 정식 반영했습니다.
 - **라이선스·제3자 고지 동봉 및 `AboutSlint` 귀속**: 포터블 ZIP 및 Suite ZIP에 루트 `LICENSE`와 생성 `THIRD-PARTY-NOTICES.txt`를 동봉하고 About 탭에 `AboutSlint` 위젯을 표시합니다.

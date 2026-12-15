@@ -6,7 +6,7 @@
 This repository distributes the following Gurupia products:
 
 - **AuraSearch** - licensed under MIT.
-- **AuraPowerTools / AuraTools Suite** - AuraPowerTools is licensed under MIT; the 14 Native Tools are dual-licensed under **MIT OR Apache-2.0** in their manifests. This repository distributes the suite under the MIT option.
+- **AuraPowerTools / AuraTools Suite** - AuraPowerTools is licensed under MIT; the 15 Native Tools are dual-licensed under **MIT OR Apache-2.0** in their manifests. This repository distributes the suite under the MIT option.
 - **AuraZip** - dual-licensed under **MIT OR Apache-2.0** (per its Cargo manifest). This repository distributes it under the MIT option.
 - **AuraCopy** - dual-licensed under **MIT OR Apache-2.0** (per its Cargo manifest). This repository distributes it under the MIT option.
 - **AuraConvert** - dual-licensed under **MIT OR Apache-2.0** (per its Cargo manifest). This repository distributes it under the MIT option.
