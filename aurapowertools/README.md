@@ -19,3 +19,9 @@
    - 시스템 트윅(Win11 클래식 우클릭 메뉴, 메뉴 딜레이, 전원 프로필 등), DNS 프리셋, 포트/프로세스/서비스 제어, K-보안 잠재우기/깨우기, 파일 잠금 해제(Unlocker), 환경변수/Hosts 안전 편집.
 2. **14종 독립 Win32 Native 진단 도구 (`AuraTools Suite`)**:
    - 설치 없이 단독 실행 가능한 250~470 KB대 순수 Win32 Native 유틸리티군 (`AuraDeviceView`, `AuraProcessView`, `AuraNetView`, `AuraUSBView`, `AuraServiceView`, `AuraHealthMonitor`, `AuraAutoruns`, `AuraDiskInspector`, `AuraPrivacyInspector`, `AuraEventView`, `AuraTweaksAdvisor`, `AuraStartupAnalyzer`, `AuraCrashView`, `AuraUpdateInspector`).
+
+## 라이선스
+
+- **AuraPowerTools**: MIT License — [LICENSE](../LICENSE) · [THIRD-PARTY-NOTICES.md](../THIRD-PARTY-NOTICES.md)
+- **AuraTools Suite**: 14개 Native Tools는 소스에서 이중 라이선스(**MIT OR Apache-2.0**)이며, 본 배포에서는 MIT 옵션을 적용합니다.
+- 다음 릴리스부터 AuraPowerTools About 탭은 Slint Royalty-free 2.0 귀속용 `AboutSlint` 위젯을 표시합니다.

@@ -1,10 +1,10 @@
 # AuraZip Third-Party Notices
 
-AuraZip includes or uses the following third-party components.
+AuraZip, AuraSearch and AuraConvert include or use the following third-party components.
 
 ## 7-Zip (7z.dll)
 
-- **Component:** 7-Zip DLL (`7z.dll`) v26.05 (2026-10-21)
+- **Component:** 7-Zip DLL (`7z.dll`) v26.06
 - **Author:** Igor Pavlov
 - **License:** GNU LGPL v2.1 or later, with the unRAR restriction
 - **Project:** https://www.7-zip.org/
@@ -13,10 +13,10 @@ AuraZip includes or uses the following third-party components.
 
 The unRAR restriction applies to the RAR decompression code:
 the code cannot be used to develop a RAR-compatible compressor.
-AuraZip uses 7z.dll for reading/extracting/creating archives and does **not**
+AuraZip, AuraSearch and AuraConvert use 7z.dll for reading/extracting/creating archives and do **not**
 implement or ship a RAR compressor/editor.
 
-AuraZip dynamically loads the unmodified `7z.dll` distributed with 7-Zip.
+These products dynamically load the unmodified `7z.dll` distributed with 7-Zip.
 For LGPL compliance, the corresponding 7-Zip source is available from the
 official project link above.
 
@@ -31,11 +31,11 @@ official project link above.
 - **Project:** Gurupia AuraSearch / AuraZip
 - **License:** MIT OR Apache-2.0
 
-If you redistribute AuraZip, keep this notice with the application and
+If you redistribute AuraZip, AuraSearch or AuraConvert, keep this notice with the application and
 comply with the 7-Zip license terms.
 ## sevenz-rust2
 
-- **Component:** Pure-Rust 7z decoder (`sevenz-rust2`) used by AuraZip SFX stubs
+- **Component:** Pure-Rust 7z decoder (`sevenz-rust2`) used by the shared archive engine and AuraZip SFX stubs
 - **License:** Apache-2.0
 - **Project:** https://github.com/hasenbanck/sevenz-rust
 

@@ -6,22 +6,26 @@
 This repository distributes the following Gurupia products:
 
 - **AuraSearch** - licensed under MIT.
-- **AuraPowerTools / AuraTools Suite** - licensed under MIT.
+- **AuraPowerTools / AuraTools Suite** - AuraPowerTools is licensed under MIT; the 14 Native Tools are dual-licensed under **MIT OR Apache-2.0** in their manifests. This repository distributes the suite under the MIT option.
 - **AuraZip** - dual-licensed under **MIT OR Apache-2.0** (per its Cargo manifest). This repository distributes it under the MIT option.
+- **AuraCopy** - dual-licensed under **MIT OR Apache-2.0** (per its Cargo manifest). This repository distributes it under the MIT option.
+- **AuraConvert** - dual-licensed under **MIT OR Apache-2.0** (per its Cargo manifest). This repository distributes it under the MIT option.
 
 The project-level license text is in [LICENSE](LICENSE).
 
+AuraPowerTools, AuraCopy, AuraConvert and AuraTools Suite release bundles include this notice as `THIRD-PARTY-NOTICES.txt` alongside `LICENSE`. Releases published before this packaging change are legacy and may not contain these files.
+
 ## Bundled Third-Party Components
 
-Some release artifacts bundle or dynamically load third-party native components. The detailed per-component notice for AuraZip (including 7-Zip / `7z.dll` LGPL-2.1 + unRAR restriction and `sevenz-rust2` Apache-2.0) is maintained in:
+Some release artifacts bundle or dynamically load third-party native components. The detailed per-component notice for AuraSearch, AuraZip and AuraConvert (including 7-Zip / `7z.dll` LGPL-2.1 + unRAR restriction and `sevenz-rust2` Apache-2.0) is maintained at:
 
-- [AuraZip third-party notices](aurazip/THIRD-PARTY-NOTICES.md)
+- <https://github.com/gurupia/AuraSuite/blob/main/aurazip/THIRD-PARTY-NOTICES.md>
 
 | Component | Used by | License | Notes |
 | :--- | :--- | :--- | :--- |
-| 7-Zip (`7z.dll`) | AuraZip | GNU LGPL v2.1+ with unRAR restriction | Loaded unmodified as a DLL; source available at <https://www.7-zip.org/> |
+| 7-Zip (`7z.dll`) | AuraSearch, AuraZip, AuraConvert | GNU LGPL v2.1+ with unRAR restriction | Loaded unmodified as a DLL; bundled beside the EXE in portable packages; source available at <https://www.7-zip.org/> |
 | Windows / WebView2 APIs | AuraSearch, AuraZip | Microsoft terms | Provided by the OS, not redistributed |
-| Slint UI Toolkit | AuraPowerTools | GPL-3.0 / Royalty-free Desktop | Compiled into AuraPowerTools native UI |
+| Slint UI Toolkit | AuraPowerTools / AuraTools Suite | GPL-3.0-only OR Slint Royalty-free 2.0 OR Slint Software 3.0 (distributed under Slint Royalty-free 2.0) | Compiled into the native UI; the About screen displays the AboutSlint attribution widget |
 
 ## Dependency License Summary
 

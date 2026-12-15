@@ -25,3 +25,8 @@ Windows 10/11 x64용 **FastCopy 스타일 고속 복사·동기화** 도구입�
 
 - 1.0.x는 **24개월 LTS**(보안·회귀 패치 중심)입니다.
 - 문제 보고: <https://github.com/gurupia/AuraSuite/issues>
+
+## 라이선스
+
+- **AuraCopy**: MIT License — [LICENSE](../LICENSE) · [THIRD-PARTY-NOTICES.md](../THIRD-PARTY-NOTICES.md)
+- `Cargo.toml`의 `MIT OR Apache-2.0`은 소스 라이선스 메타데이터이며, 공개 배포본은 MIT 옵션으로 제공됩니다.
