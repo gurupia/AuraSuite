@@ -1,5 +1,10 @@
 # AuraSearch 변경 이력 (Public Release Notes)
 
+## [3.9.0]
+
+- **USN 재구축 Working Set 즉시 회수 · `index_queries.rs` 분리**: 드라이브 재구축 및 캐시 스냅샷 저장 직후 메인 프로세스 단독 Working Set 회수를 적용해 재구축 메모리 스파이크를 억제하고 검색 코어 모듈을 경량화했습니다.
+- **썸네일 뷰포트 우선 취소 · 병렬 IPC**: 고속 스크롤 중 지나친 뷰포트 배치의 뒤늦은 커밋을 `viewportGenRef` 세대 가드로 차단하고 `Promise.all` 병렬 조회 및 미커밋 경로 정리를 적용했습니다.
+
 ## [3.8.8]
 
 - **제3자 라이선스 고지(`THIRD-PARTY-NOTICES.txt`) 동봉 첫 적용**: 포터블 ZIP 루트 및 Inno Setup 설치본(`{app}\THIRD-PARTY-NOTICES.txt`)에 `LICENSE`와 함께 제3자 라이선스 고지를 동봉하고 릴리스 게이트에서 SHA-256 일치를 검증합니다.

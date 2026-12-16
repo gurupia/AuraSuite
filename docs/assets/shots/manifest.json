@@ -4,10 +4,10 @@
   "apps": {
     "aurazip": {
       "file": "aurazip.png",
-      "version": "1.21.6",
-      "bytes": 86538,
-      "sha256": "2133cad54589d13a730e67759eb5140aaf9983af0d8aac55696667c5eea30958",
-      "captured_at": "2026-12-13T10:54:54+09:00"
+      "version": "1.21.7",
+      "bytes": 13779,
+      "sha256": "d0546ae912e9908b773130506ad4622818dca220d850afac981e25cf1afd6bf9",
+      "captured_at": "2026-12-17T02:12:02+09:00"
     },
     "aurapowertools": {
       "file": "aurapowertools.png",
@@ -25,10 +25,10 @@
     },
     "aurasearch": {
       "file": "aurasearch.png",
-      "version": "3.8.8",
-      "bytes": 132568,
-      "sha256": "63439efa217fc7d37a3535fdb4a080bda871aebcdf0f35c99032f62a6b9f3f59",
-      "captured_at": "2026-12-16T13:52:17+09:00"
+      "version": "3.9.0",
+      "bytes": 132382,
+      "sha256": "b73a7e52247c180d926e0c0967b2c9263f09e95ca624717d56b596577d895371",
+      "captured_at": "2026-12-16T20:36:28+09:00"
     }
   }
 }
