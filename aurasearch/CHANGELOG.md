@@ -1,5 +1,10 @@
 # AuraSearch 변경 이력 (Public Release Notes)
 
+## [3.8.8]
+
+- **제3자 라이선스 고지(`THIRD-PARTY-NOTICES.txt`) 동봉 첫 적용**: 포터블 ZIP 루트 및 Inno Setup 설치본(`{app}\THIRD-PARTY-NOTICES.txt`)에 `LICENSE`와 함께 제3자 라이선스 고지를 동봉하고 릴리스 게이트에서 SHA-256 일치를 검증합니다.
+- **R65 썸네일 캐시 WebView2 실메모리 하네스**: 300/600/1200 상한별 WebView2 실메모리 증가량을 정량 계측합니다.
+
 ## [3.8.7]
 
 ### 배포 · 안정성 (공식 태그 자동 업데이터 정합 · 포터블 LICENSE 동봉)
