@@ -4,10 +4,10 @@
   "apps": {
     "aurazip": {
       "file": "aurazip.png",
-      "version": "1.21.8",
-      "bytes": 85288,
-      "sha256": "fcce496da7fb24b6b6a1ea5e73f60fc9453e7608e17c79c20cc5dea846ec3fa6",
-      "captured_at": "2026-12-18T09:05:13+09:00"
+      "version": "1.21.9",
+      "bytes": 85061,
+      "sha256": "b63ece321484c003b344c190afd7eb30a4df56fae9ddb018a8b4ef9ccc8c12c1",
+      "captured_at": "2026-12-19T13:59:42+09:00"
     },
     "aurapowertools": {
       "file": "aurapowertools.png",
