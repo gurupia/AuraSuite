@@ -404,7 +404,7 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `pico-args` | `0.5.0` | `MIT` | https://github.com/RazrFalcon/pico-args |
 | `pin-project` | `1.1.13` | `Apache-2.0 OR MIT` | https://github.com/taiki-e/pin-project |
 | `pin-project-internal` | `1.1.13` | `Apache-2.0 OR MIT` | https://github.com/taiki-e/pin-project |
-| `pin-project-lite` | `0.2.17` | `Apache-2.0 OR MIT` | https://github.com/taiki-e/pin-project-lite |
+| `pin-project-lite` | `0.2.19` | `Apache-2.0 OR MIT` | https://github.com/taiki-e/pin-project-lite |
 | `pin-utils` | `0.1.1` | `MIT OR Apache-2.0` | https://github.com/rust-lang/pin-utils |
 | `pin-weak` | `1.1.0` | `MIT` | https://github.com/sixtyfpsui/pin-weak |
 | `pkg-config` | `0.3.34` | `MIT OR Apache-2.0` | https://github.com/rust-lang/pkg-config-rs |
@@ -483,9 +483,9 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `seahash` | `4.1.0` | `MIT` | https://gitlab.redox-os.org/redox-os/seahash |
 | `selectors` | `0.38.0` | `MPL-2.0` | https://github.com/servo/stylo |
 | `semver` | `1.0.28` | `MIT OR Apache-2.0` | https://github.com/dtolnay/semver |
-| `serde` | `1.0.229` | `MIT OR Apache-2.0` | https://github.com/serde-rs/serde |
-| `serde_core` | `1.0.229` | `MIT OR Apache-2.0` | https://github.com/serde-rs/serde |
-| `serde_derive` | `1.0.229` | `MIT OR Apache-2.0` | https://github.com/serde-rs/serde |
+| `serde` | `1.0.230` | `MIT OR Apache-2.0` | https://github.com/serde-rs/serde |
+| `serde_core` | `1.0.230` | `MIT OR Apache-2.0` | https://github.com/serde-rs/serde |
+| `serde_derive` | `1.0.230` | `MIT OR Apache-2.0` | https://github.com/serde-rs/serde |
 | `serde_derive_internals` | `0.29.1` | `MIT OR Apache-2.0` | https://github.com/serde-rs/serde |
 | `serde_json` | `1.0.157` | `MIT OR Apache-2.0` | https://github.com/serde-rs/json |
 | `serde_path_to_error` | `0.1.20` | `MIT OR Apache-2.0` | https://github.com/dtolnay/path-to-error |
