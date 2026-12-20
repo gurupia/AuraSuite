@@ -1,5 +1,10 @@
 # AuraCopy CHANGELOG
 
+## v1.7.1 (2026-12-20)
+
+- **수정: 설정/정보 모달 재오픈 시 배경색이 흰색으로 변하는 버그 수정** — `RegisterClassW.hbrBackground`에 모달별 `HBRUSH`를 캐시하던 GDI 수명 결함을 수정해 저장 후 다시 열 때도 다크 테마 배경이 일관되게 유지됩니다.
+- **패키징**: `AuraCopy.exe` `789,640 B` (`c1ee9bb6…`, Authenticode `Valid`), CLI/NDJSON v1·상태 파일 스키마 **변경 없음**.
+
 ## v1.7.0 (2026-12-20)
 
 - **성능: 동일 볼륨 `MoveFileExW` 즉시 원자 이동** — 동일 드라이브 `--op move`에서 복사+삭제 대신 `MoveFileExW`(`MOVEFILE_COPY_ALLOWED` 미사용)로 즉시 원자 이동합니다(512 MiB **`11 ms` / `57.7×`**, 쓰기 `0 B`). `--verify blake3`나 `--no-preserve-ads`(ADS 보유 파일) 지정 시 기존 복사+삭제 경로를 유지합니다.

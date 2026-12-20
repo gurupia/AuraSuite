@@ -36,12 +36,13 @@
 
 <main id="main" class="wrap">
   <p class="breadcrumb"><a href="../../">AuraSuite</a><span>/</span><a href="../">AuraCopy</a><span>/</span>매뉴얼</p>
-  <h1>AuraCopy 매뉴얼 (v1.7.0)</h1>
-  <p class="doc-meta">v1.7.0 · Windows 10/11 x64 · 누적 문서(2026-12-20 개정)</p>
+  <h1>AuraCopy 매뉴얼 (v1.7.1)</h1>
+  <p class="doc-meta">v1.7.1 · Windows 10/11 x64 · 누적 문서(2026-12-20 개정)</p>
   <p class="lead">GUI와 CLI는 같은 실행 파일입니다. 인자 없이 실행하면 GUI, 인자가 있으면 CLI 모드로 동작합니다.</p>
 
   <div class="callout callout-info">
-    <strong>최근 변경 (1.6.x → 1.7.0).</strong>
+    <strong>최근 변경 (1.7.0 → 1.7.1).</strong>
+    1.7.1은 설정/정보 모달을 저장 후 다시 열 때 배경색이 흰색으로 변하던 GDI 핸들 수명 버그를 수정했습니다.
     1.7.0은 동일 볼륨 <code>Move</code>에 <strong><code>MoveFileExW</code> 즉시 원자 이동</strong>(512 MiB 11 ms · 쓰기 0 B)과
     일시 잠금 자동 재시도(<code>--retries</code>/<code>--retry-wait</code>)·<code>--on-error skip|abort</code> 정책을 추가했습니다.
     1.6.4는 기본 ADS 보존 모드(<code>preserve_ads=true</code>)의 대용량 MotW 파일 커널 복사(2.47×)와 <code>--verify blake3</code> 커널+사전 커밋 병렬 검증(2.12×)을 추가했습니다.
@@ -118,7 +119,7 @@ AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 �
         </tbody>
       </table>
     </div>
-    <pre>{"event":"started","tool":"auracopy","version":"1.7.0","dry_run":false,"total_items":2,"total_bytes":240000}
+    <pre>{"event":"started","tool":"auracopy","version":"1.7.1","dry_run":false,"total_items":2,"total_bytes":240000}
 {"event":"progress","completed_items":1,"total_items":2,"copied_bytes":120000,"total_bytes":240000,"current_path":"C:\\src\\a.txt"}
 {"event":"item_done","path":"C:\\src\\a.txt","action":"copied","bytes":120000}
 {"event":"item_error","error":{"path":"C:\\src\\b.txt","code":"access_denied","message":"..."}}
