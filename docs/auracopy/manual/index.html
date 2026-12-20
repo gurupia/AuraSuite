@@ -36,12 +36,13 @@
 
 <main id="main" class="wrap">
   <p class="breadcrumb"><a href="../../">AuraSuite</a><span>/</span><a href="../">AuraCopy</a><span>/</span>매뉴얼</p>
-  <h1>AuraCopy 매뉴얼 (v1.9.0)</h1>
-  <p class="doc-meta">v1.9.0 · Windows 10/11 x64 · 누적 문서(2026-12-20 개정)</p>
+  <h1>AuraCopy 매뉴얼 (v1.9.1)</h1>
+  <p class="doc-meta">v1.9.1 · Windows 10/11 x64 · 누적 문서(2026-12-20 개정)</p>
   <p class="lead">GUI와 CLI는 같은 실행 파일입니다. 인자 없이 실행하면 GUI, 인자가 있으면 CLI 모드로 동작합니다.</p>
 
   <div class="callout callout-info">
-    <strong>최근 변경 (1.8.0 → 1.9.0).</strong>
+    <strong>최근 변경 (1.9.0 → 1.9.1).</strong>
+    1.9.1은 <strong>Win32 네이티브 다크 툴팁(24개 컨트롤)</strong>과 <strong>충돌 정책 콤보 라벨 친절화</strong>(<code>Diff (크기/시각)</code> 등)를 적용했습니다.
     1.9.0은 <strong>사전 디스크 여유 공간 검사</strong>, <strong>실패 항목 1클릭 <code>재시도 (N)</code></strong>,
     <strong>복사 중 원본 크기 변경 감지</strong>, <strong>디렉터리 <code>mtime</code> 역순 보존</strong>을 추가했습니다.
     1.8.0은 <strong>FastCopy 스타일 멀티라인 소스 편집</strong>, <strong>대상 폴더 드롭다운 히스토리(15개)·<code>★ 고정</code>(30개)</strong>,
@@ -123,7 +124,7 @@ AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 �
         </tbody>
       </table>
     </div>
-    <pre>{"event":"started","tool":"auracopy","version":"1.9.0","dry_run":false,"total_items":2,"total_bytes":240000}
+    <pre>{"event":"started","tool":"auracopy","version":"1.9.1","dry_run":false,"total_items":2,"total_bytes":240000}
 {"event":"progress","completed_items":1,"total_items":2,"copied_bytes":120000,"total_bytes":240000,"current_path":"C:\\src\\a.txt"}
 {"event":"item_done","path":"C:\\src\\a.txt","action":"copied","bytes":120000}
 {"event":"item_error","error":{"path":"C:\\src\\b.txt","code":"access_denied","message":"..."}}
