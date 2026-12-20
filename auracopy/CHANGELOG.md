@@ -1,5 +1,12 @@
 # AuraCopy CHANGELOG
 
+## v1.6.4 (2026-12-20)
+
+- **성능: 기본 ADS 보존 모드 대용량 파일 커널 복사 허용** — 브라우저 다운로드 파일(`:Zone.Identifier` MotW 보유) 등 16 MiB+ ADS 보유 파일도 기본 모드(`preserve_ads=true`)에서 `CopyFileExW` 경로를 사용해 512 MiB 복사 속도를 **`854.4 → 2,110.1 MB/s (2.47×)`** 높였습니다(`--no-preserve-ads`는 스트립 계약 유지를 위해 기존 버퍼 경로 사용).
+- **성능: 대용량 `--verify blake3` 커널 복사 + 사전 커밋 병렬 검증** — `CopyFileExW(src → .tmp)` 완료 후 교체 전에 `src`와 `.tmp`를 병렬 해싱·대조해 512 MiB 검증 복사를 **`549.6 → 1,167.5 MB/s (2.12×)`** 가속했습니다(물리 캐시 우회 시 `--direct-io always`).
+- **법적 고지 및 패키징**: About 대화상자 문구를 MIT 표기로 정합하고, 포터블 ZIP에 루트 `LICENSE`와 생성 `THIRD-PARTY-NOTICES.txt`를 동봉했습니다.
+- **패키징**: `AuraCopy.exe` `778,376 B` (`ba5e4efb…`, Authenticode `Valid`), CLI/NDJSON v1·상태 파일 스키마 **변경 없음**.
+
 ## v1.6.3 (2026-12-13)
 
 - **수정: 다크 테마 체크박스 가독성 복구** — `Common-Controls v6` 환경에서 체크박스 레이블(`내용만 복사`, `BLAKE3 검증`, 설정 창 체크박스)이 검은색 글자로 표시되던 문제를 수정해 밝은 전경색으로 선명하게 표시합니다.
