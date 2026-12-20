@@ -18,10 +18,10 @@
     },
     "auracopy": {
       "file": "auracopy.png",
-      "version": "1.6.4",
-      "bytes": 32081,
-      "sha256": "f2baf122dbc45d6e805a951c0037de92cfd061cb4cf11ecba2ff328c30374c81",
-      "captured_at": "2026-12-20T12:16:04+09:00"
+      "version": "1.7.0",
+      "bytes": 32033,
+      "sha256": "f6be12b8eb6eb0f02f38eb1270f598c608970e04d8c03e0f0576faab27ae0d15",
+      "captured_at": "2026-12-20T16:32:12+09:00"
     },
     "aurasearch": {
       "file": "aurasearch.png",

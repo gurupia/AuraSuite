@@ -1,5 +1,11 @@
 # AuraCopy CHANGELOG
 
+## v1.7.0 (2026-12-20)
+
+- **성능: 동일 볼륨 `MoveFileExW` 즉시 원자 이동** — 동일 드라이브 `--op move`에서 복사+삭제 대신 `MoveFileExW`(`MOVEFILE_COPY_ALLOWED` 미사용)로 즉시 원자 이동합니다(512 MiB **`11 ms` / `57.7×`**, 쓰기 `0 B`). `--verify blake3`나 `--no-preserve-ads`(ADS 보유 파일) 지정 시 기존 복사+삭제 경로를 유지합니다.
+- **추가: 일시 잠금 자동 재시도 & 오류 중단 정책** — `--retries <0..=100>`(기본 `0`), `--retry-wait <0..=60000>`(기본 `500` ms), `--on-error skip|abort`(기본 `skip`) 및 `--job` 필드(`retries`, `retry_wait_ms`, `on_error`)를 추가했습니다(Win32 잠금 `32`/`33`/`36`/`170` 한정, `abort` 종료 코드 `1` 보존, Sync `prune` 보호).
+- **패키징**: `AuraCopy.exe` `789,640 B` (`c77aed39…`, Authenticode `Valid`), CLI/NDJSON v1 하위 호환(추가만).
+
 ## v1.6.4 (2026-12-20)
 
 - **성능: 기본 ADS 보존 모드 대용량 파일 커널 복사 허용** — 브라우저 다운로드 파일(`:Zone.Identifier` MotW 보유) 등 16 MiB+ ADS 보유 파일도 기본 모드(`preserve_ads=true`)에서 `CopyFileExW` 경로를 사용해 512 MiB 복사 속도를 **`854.4 → 2,110.1 MB/s (2.47×)`** 높였습니다(`--no-preserve-ads`는 스트립 계약 유지를 위해 기존 버퍼 경로 사용).

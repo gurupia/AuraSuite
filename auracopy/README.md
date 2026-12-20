@@ -2,7 +2,7 @@
 
 Windows 10/11 x64용 **FastCopy 스타일 고속 복사·동기화** 도구입니다. GUI와 CLI를 하나의 포터블 EXE로 제공합니다.
 
-- **다운로드**: [AuraCopy v1.6.4](https://github.com/gurupia/AuraSuite/releases/tag/auracopy-v1.6.4)
+- **다운로드**: [AuraCopy v1.7.0](https://github.com/gurupia/AuraSuite/releases/tag/auracopy-v1.7.0)
 - **웹 매뉴얼**: <https://gurupia.github.io/AuraSuite/auracopy/manual/>
 - **제품 소개**: <https://gurupia.github.io/AuraSuite/auracopy/>
 
