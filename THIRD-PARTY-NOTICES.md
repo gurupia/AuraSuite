@@ -918,7 +918,7 @@ Some release artifacts bundle or dynamically load third-party native components.
 | `require-main-filename` | `2.0.0` | `ISC` |
 | `rollup` | `4.63.5` | `MIT` |
 | `scheduler` | `0.28.0` | `MIT` |
-| `semver` | `6.3.1` | `ISC` |
+| `semver` | `6.3.2` | `ISC` |
 | `set-blocking` | `2.0.0` | `ISC` |
 | `source-map-js` | `1.2.2` | `BSD-3-Clause` |
 | `string-width` | `4.2.3` | `MIT` |

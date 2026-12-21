@@ -1,5 +1,12 @@
 # AuraCopy CHANGELOG
 
+## v1.10.0 (2026-12-21)
+
+- **추가: AuraSuite 공용 다중 선반 연동** — `%LOCALAPPDATA%\Gurupia\AuraSuite\shelf.json` v1 공용 저장소(최대 10선반·2,000건/선반, `shelf.lock` 배타 락·원자 저장, 사전 진단)를 `AuraCopy`/`AuraSearch`/`AuraZip` 간 공유합니다.
+- **추가: 선반 CLI 7종 · GUI 3메뉴** — `--shelf`, `--shelf-add`, `--shelf-list`, `--shelf-clear`, `--install-shelf-menu`, `--remove-shelf-menu`, `--status-shelf-menu` 및 GUI `선반에서 불러오기`·`원본을 선반에 담기`·옵션 토글을 지원합니다(총 49플래그 계약).
+- **추가: Windows 탐색기 우클릭 `'AuraSuite 선반에 담기(&S)'` 옵트인 2-verb 메뉴** — 기존 3개 `VERBS` 불변, HKCU 옵트인 등록/해제를 지원합니다.
+- **패키징**: `AuraCopy.exe` `841,352 B` (`7d687867…`, 예산 `862,000 B` 여유 `20,648 B`, Authenticode `Valid`).
+
 ## v1.9.1 (2026-12-20)
 
 - **추가: Win32 네이티브 다크 툴팁** — 툴바 버튼, 체크박스(`내용만 복사`, `BLAKE3 검증`, `ADS 보존`, `ACL 보존`), `★ 고정`, 옵션 콤보박스 등 24개 컨트롤에 마우스 호버 안내를 제공합니다.

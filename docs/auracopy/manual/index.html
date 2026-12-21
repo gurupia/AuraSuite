@@ -36,12 +36,14 @@
 
 <main id="main" class="wrap">
   <p class="breadcrumb"><a href="../../">AuraSuite</a><span>/</span><a href="../">AuraCopy</a><span>/</span>매뉴얼</p>
-  <h1>AuraCopy 매뉴얼 (v1.9.1)</h1>
-  <p class="doc-meta">v1.9.1 · Windows 10/11 x64 · 누적 문서(2026-12-20 개정)</p>
+  <h1>AuraCopy 매뉴얼 (v1.10.0)</h1>
+  <p class="doc-meta">v1.10.0 · Windows 10/11 x64 · 누적 문서(2026-12-21 개정)</p>
   <p class="lead">GUI와 CLI는 같은 실행 파일입니다. 인자 없이 실행하면 GUI, 인자가 있으면 CLI 모드로 동작합니다.</p>
 
   <div class="callout callout-info">
-    <strong>최근 변경 (1.9.0 → 1.9.1).</strong>
+    <strong>최근 변경 (1.9.1 → 1.10.0).</strong>
+    1.10.0은 <strong>AuraSuite 공용 다중 선반 연동</strong>(CLI 7종·GUI 3메뉴)과
+    <strong>Windows 탐색기 우클릭 <code>'AuraSuite 선반에 담기(&amp;S)'</code> 옵트인 2-verb 메뉴</strong>를 추가했습니다.
     1.9.1은 <strong>Win32 네이티브 다크 툴팁(24개 컨트롤)</strong>과 <strong>충돌 정책 콤보 라벨 친절화</strong>(<code>Diff (크기/시각)</code> 등)를 적용했습니다.
     1.9.0은 <strong>사전 디스크 여유 공간 검사</strong>, <strong>실패 항목 1클릭 <code>재시도 (N)</code></strong>,
     <strong>복사 중 원본 크기 변경 감지</strong>, <strong>디렉터리 <code>mtime</code> 역순 보존</strong>을 추가했습니다.
@@ -91,6 +93,8 @@ AuraCopy.exe C:\src D:\dst --dry-run --json   # 실행 계획만 NDJSON으로 �
 <tr><td><code>--prevent-sleep</code> / <code>--no-prevent-sleep</code></td><td>전송 중 절전 방지(기본 켜짐) / 해제</td></tr>
 <tr><td><code>--post-action &lt;ACT&gt;</code> / <code>--post-on-error</code></td><td>완료 후 동작(none|beep|standby|hibernate|shutdown) · 오류 시에도 실행</td></tr>
 <tr><td><code>--install-shell-menu</code> · <code>--remove-shell-menu</code> · <code>--shell-menu-status</code></td><td>탐색기 메뉴 등록·제거·상태(Experimental)</td></tr>
+<tr><td><code>--shelf &lt;ID|NAME&gt;</code> · <code>--shelf-add</code> · <code>--shelf-list</code> · <code>--shelf-clear</code></td><td>공용 선반(<code>shelf.json</code>) 대상 지정·담기·조회(<code>--json</code> 지원)·비우기(Experimental)</td></tr>
+<tr><td><code>--install-shelf-menu</code> · <code>--remove-shelf-menu</code> · <code>--shelf-menu-status</code></td><td>탐색기 <code>AuraSuite 선반에 담기</code> 메뉴 등록·제거·상태(Experimental, HKCU)</td></tr>
 <tr><td><code>--help</code> / <code>-h</code> · <code>--version</code> / <code>-V</code></td><td>도움말·버전(종료 코드 0)</td></tr>
           <tr><td><code>--dry-run</code></td><td>실제 쓰기 없이 계획만 수행</td></tr>
           <tr><td><code>--json</code></td><td>NDJSON 이벤트를 stdout으로 출력</td></tr>

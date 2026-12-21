@@ -1,5 +1,10 @@
 # AuraSearch 변경 이력 (Public Release Notes)
 
+## [3.10.0]
+
+- **우측 슬라이드 `선반 (N)` 다중 선반 패널**: `AuraCopy`/`AuraZip`과 공유하는 다중 선반 관리·사전 진단·원클릭 전달 및 보호 폴더 차단 휴지통 삭제 가드를 추가했습니다.
+- **UI 모듈 경량화 & 공급망 보안 정리**: `AuraSearch.tsx` 모듈 분리 및 `semver` ReDoS 해소(`npm audit` 0 vulnerabilities).
+
 ## [3.9.0]
 
 - **USN 재구축 Working Set 즉시 회수 · `index_queries.rs` 분리**: 드라이브 재구축 및 캐시 스냅샷 저장 직후 메인 프로세스 단독 Working Set 회수를 적용해 재구축 메모리 스파이크를 억제하고 검색 코어 모듈을 경량화했습니다.
