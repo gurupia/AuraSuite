@@ -1,17 +1,17 @@
-# ⚡ Gurupia AuraSearch (v3.10.1)
+# ⚡ Gurupia AuraSearch (v3.10.2)
 
 > **초고속 상주 시스템 파일 검색기 & 윈도우 생산성 올인원 플랫폼**  
 > *(Everything 동급 10ms MFT/USN 검색 + Raycast급 퀵 런처 + 7대 글로벌 AI & DPAPI 키 볼트 + 2열 QuickDiff + TLS 모바일 Web Companion)*
 
-[![Release](https://img.shields.io/badge/Release-v3.10.1-0ea5e9?logo=windows)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.10.1)
+[![Release](https://img.shields.io/badge/Release-v3.10.2-0ea5e9?logo=windows)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.10.2)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?logo=windows)]()
 [![License](https://img.shields.io/badge/License-MIT-green)](#)
 
-- **다운로드**: [AuraSearch v3.10.1 (Setup / Portable / SHA256SUMS.txt)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.10.1)
+- **다운로드**: [AuraSearch v3.10.2 (Setup / Portable / SHA256SUMS.txt)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.10.2)
 - **웹 소개 & 매뉴얼**: [제품 소개 페이지](https://gurupia.github.io/AuraSuite/aurasearch/) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch/manual/)
 - **사용자 매뉴얼 (Markdown)**: [USER_MANUAL.md](USER_MANUAL.md) · **변경 이력**: [CHANGELOG.md](CHANGELOG.md)
 
-> **최신 변경(v3.10.1)**: 설치형(`Setup.exe`) & 포터블 ZIP에 `AuraCopy.exe` 서명 정본 동봉(`선반 → 복사/이동` 즉시 연동, 재서명 금지·SHA-256 동일성 가드). 전체 이력은 [CHANGELOG.md](CHANGELOG.md).
+> **최신 변경(v3.10.2)**: 증분 재스캔 `verify_count_mismatch` 오탐 수정 — 하드링크 FRN 별칭은 고유 FRN 수로 검증하고, 다시 붙은 이전 고아 잔재는 인덱스에서 정리해 불필요한 전체 볼륨 재구축을 줄였습니다. 전체 이력은 [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
