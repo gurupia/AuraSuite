@@ -1,5 +1,10 @@
 # AuraSearch 변경 이력 (Public Release Notes)
 
+## [3.10.5]
+
+- **CAD/DWF 미리보기 파서 실결함 4건 차단**: DWG 연산자 우선순위 과다 할당·`$INSUNITS` EOF 인접 OOB 슬라이스 패닉·R13–R2004+ BMP checked 슬라이싱을 수정하고, DWF/DWFx ZIP 썸네일 16 MiB 폭탄·4,096 엔트리 상한 및 UTF-8/레거시 헤더 슬라이스 패닉을 제거했습니다.
+- **검색 엔진·공유 크레이트 보안 하드닝**: `aura-search-engine` 0 prod `.unwrap()`/`.expect()`(`UsnWorker::start` 오류 전파), PE `VersionInfo` 4 MiB 상한, `asar.rs`·`aura-archive-service`·`aura-auraz-engine`(Zstd 256 MiB 폭탄·Zip-Slip·복구 헤더 검증) 보안 하드닝을 반영했습니다.
+
 ## [3.10.4]
 
 - **쿼리 파서 오버플로/래핑 차단 및 패닉 하드닝**: 자연어 상대 기간(`korean_intent.rs`) 및 공용 검색 문법(`query_syntax.rs`)의 극단적 숫자 입력 오버플로·언더플로·`f64::INFINITY` 포화를 상한 클램핑·포화 연산·유한성 검증으로 차단했습니다.

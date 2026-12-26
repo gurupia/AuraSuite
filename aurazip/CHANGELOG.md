@@ -1,5 +1,12 @@
 # AuraZip 변경 이력 (Public Release Notes)
 
+## [1.22.1] - 2026-12-27
+
+### 🔒 보안 · 안정성 · 모듈화 패치
+- **`aura-auraz-engine` 비신뢰 아카이브 하드닝**: Zstd 256 MiB 해제 상한, Zip-Slip 차단, `RecoveryHeader::validate`, 오버플로/루프 가드, prod `.unwrap()`/`.expect()` 0건(Invariant #100).
+- **공유 아카이브 3크레이트 0 prod unwrap · ASAR · PE 상한**: ASAR 재귀 깊이(128)·증분 상한·`resolve_under` 추출 경로 가드 및 PE `VersionInfo` 4 MiB 상한(Invariant #101).
+- **UI/백엔드 모듈 경량화**: `commands/diff_patch.rs` 분리 및 `ui/main.js` `182.4 → 149.0 KB` 정리.
+
 ## [1.22.0] - 2026-12-21
 
 ### ✨ AuraSuite 공용 다중 선반 연동
