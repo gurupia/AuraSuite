@@ -1,5 +1,10 @@
 # AuraSearch 변경 이력 (Public Release Notes)
 
+## [3.10.4]
+
+- **쿼리 파서 오버플로/래핑 차단 및 패닉 하드닝**: 자연어 상대 기간(`korean_intent.rs`) 및 공용 검색 문법(`query_syntax.rs`)의 극단적 숫자 입력 오버플로·언더플로·`f64::INFINITY` 포화를 상한 클램핑·포화 연산·유한성 검증으로 차단했습니다.
+- **프로덕션 `.unwrap()` 제거 & 모듈 경량화**: `aura-search-core` 0 prod `.unwrap()`, `aurasearch` 0 비-`Infallible` prod `.unwrap()`을 달성하고 비NTFS 웜업 선행 가드 및 UI/백엔드 모듈 분리를 반영했습니다.
+
 ## [3.10.3]
 
 - **비NTFS 볼륨 USN 가드 & 클립보드 로그 프라이버시 위생**: FAT32/exFAT 등 비NTFS 드라이브의 반복 기동 재구축·전체 캐시 재저장·300 ms 좀비 USN 워커를 차단하고, 클립보드 로그에서 평문 프리뷰를 제거했습니다(메타데이터 `bytes`/`chars`만 기록).
