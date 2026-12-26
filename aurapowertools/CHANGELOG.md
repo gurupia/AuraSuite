@@ -1,5 +1,10 @@
 # AuraPowerTools & AuraTools Suite 변경 이력 (Public Release Notes)
 
+## [0.12.1]
+- **안정성 하드닝**: 허브 컨트롤러 내부의 프로덕션 `.lock().unwrap()` **17곳**을 포이즌 안전 `lock_or_recover`로 교체해 연쇄 패닉 위험을 제거했습니다.
+- **다크 체크박스 가독성 & 15도구 메뉴 패리티**: 12개 Win32 진단 도구의 다크 모드 체크박스 대비를 자동 동기화(`Ctrl+T` 라이트 복원 포함)하고 공통 도구 메뉴를 15종(`AuraHashView` 포함)으로 통일했습니다.
+- **모달 재진입 차단**: 15종 진단 도구를 포함한 Win32 Native 앱에서 모달 대화상자 재진입 경로를 상태 차용 밖으로 분리하고 정적 회귀 가드(35 불변식)를 강화했습니다.
+
 ## [0.12.0]
 - **15번째 독립 Win32 Native 도구 `AuraHashView` 추가**: 64 KiB 단일 패스 스트리밍 I/O로 `SHA-256`, `BLAKE3`, `MD5`, `CRC32` 다중 해시를 동시 계산하고 `SHA256SUMS.txt` 매니페스트 검증(`MATCH`/`MISMATCH`/`MISSING`/`UNLISTED`, 경로 탈출 거부 가드 포함), `WM_DROPFILES` 드래그 앤 드롭, `--export-csv` UTF-8 BOM CLI를 제공합니다.
 - **허브 대시보드 4×4 16버튼 런처 개편**: 대시보드 빠른 실행 카드를 5×3에서 4×4 대칭 그리드로 재배치하고 `해시 검증` 버튼을 연결했습니다.

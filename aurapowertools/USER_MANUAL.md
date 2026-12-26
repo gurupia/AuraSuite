@@ -1,9 +1,9 @@
-# AuraPowerTools & AuraTools Suite v0.12.0 사용자 매뉴얼
+# AuraPowerTools & AuraTools Suite v0.12.1 사용자 매뉴얼
 
 > 이 문서는 누적 매뉴얼로, 본문 일부 절차·화면 설명은 이전 버전 기준을 포함합니다. 최신 변경점은 [CHANGELOG](CHANGELOG.md)를 확인하세요.
 
 ## 1. 설치 및 실행
-- **통합 포터블 (`AuraPowerTools_v0.12.0_win64_portable.zip`)** 또는 **스위트 (`AuraToolsSuite-v0.12.0-win64-portable.zip`)** 압축을 해제한 뒤 `AuraPowerTools.exe` 또는 각 개별 도구를 실행합니다.
+- **통합 포터블 (`AuraPowerTools_v0.12.1_win64_portable.zip`)** 또는 **스위트 (`AuraToolsSuite-v0.12.1-win64-portable.zip`)** 압축을 해제한 뒤 `AuraPowerTools.exe` 또는 각 개별 도구를 실행합니다.
 - 시스템 서비스 제어, Hosts 편집, BSOD 덤프·이벤트 로그 심층 진단 시 관리자 권한(UAC)이 필요할 수 있습니다.
 - 실행 전 `SHA256SUMS.txt`와 `Get-FileHash` 결과를 대조해 파일 무결성을 검증하세요.
 

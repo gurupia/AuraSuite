@@ -11,10 +11,10 @@
     },
     "aurapowertools": {
       "file": "aurapowertools.png",
-      "version": "0.12.0",
-      "bytes": 124725,
-      "sha256": "df58a4690402acdfa5b7b3092d9cedd9c2158cf1a0af91f0400754d34aaee483",
-      "captured_at": "2026-12-15T23:33:23+09:00"
+      "version": "0.12.1",
+      "bytes": 112551,
+      "sha256": "ed5e7bc94e4adf684410049cd7f65ac59e5b53b6758bd5641bd8b782b7de9420",
+      "captured_at": "2026-12-26T12:23:57+09:00"
     },
     "auracopy": {
       "file": "auracopy.png",

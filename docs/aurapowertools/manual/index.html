@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>AuraPowerTools &amp; AuraTools Suite 웹 매뉴얼 (v0.12.0) | Gurupia AuraSuite</title>
-<meta name="description" content="AuraPowerTools v0.12.0 사용 매뉴얼: 설치와 첫 실행, 허브 사용법, 시스템 트윅과 원자적 롤백, 시스템 진단, 15종 독립 도구 사용법, CSV 내보내기, 보안·복원 정책, 문제 해결과 제거." />
+<title>AuraPowerTools &amp; AuraTools Suite 웹 매뉴얼 (v0.12.1) | Gurupia AuraSuite</title>
+<meta name="description" content="AuraPowerTools v0.12.1 사용 매뉴얼: 설치와 첫 실행, 허브 사용법, 시스템 트윅과 원자적 롤백, 시스템 진단, 15종 독립 도구 사용법, CSV 내보내기, 보안·복원 정책, 문제 해결과 제거." />
 <meta name="keywords" content="AuraPowerTools 매뉴얼, AuraTools Suite 사용법, 시스템 트윅, 롤백 원장, 진단 도구, CSV 내보내기, Windows 유틸리티" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://gurupia.github.io/AuraSuite/aurapowertools/manual/" />
@@ -13,7 +13,7 @@
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Gurupia AuraSuite" />
 <meta property="og:locale" content="ko_KR" />
-<meta property="og:title" content="AuraPowerTools &amp; AuraTools Suite 웹 매뉴얼 (v0.12.0)" />
+<meta property="og:title" content="AuraPowerTools &amp; AuraTools Suite 웹 매뉴얼 (v0.12.1)" />
 <meta property="og:description" content="설치, 허브 사용법, 트윅 롤백, 진단 기능, 15종 도구, CSV 내보내기, 보안 정책과 제거까지 정리한 공식 매뉴얼." />
 <meta property="og:url" content="https://gurupia.github.io/AuraSuite/aurapowertools/manual/" />
 <meta property="og:image" content="https://gurupia.github.io/AuraSuite/assets/og-aurapowertools.png" />
@@ -58,19 +58,20 @@
   <div class="doc-main">
     <p class="breadcrumb"><a href="../../">AuraSuite</a><span>/</span><a href="../">AuraPowerTools</a><span>/</span>매뉴얼</p>
     <h1>AuraPowerTools &amp; AuraTools Suite 웹 매뉴얼</h1>
-    <p class="doc-meta">v0.12.0 · Windows 10/11 x64 · 누적 문서(2026-12-15 개정 · 포터블 배포 기준)</p>
+    <p class="doc-meta">v0.12.1 · Windows 10/11 x64 · 누적 문서(2026-12-26 개정 · 포터블 배포 기준)</p>
     <p class="doc-lead">
       기능 소개보다 “어떤 화면에서 무엇을 누르고, 무엇이 바뀌며, 어떻게 되돌리는가”를 순서대로 정리한 문서입니다.
     </p>
 
     <div class="callout callout-info">
-      <strong>최근 변경 (0.11.0–0.12.0).</strong>
+      <strong>최근 변경 (0.11.0–0.12.1).</strong>
       0.11.0은 읽기 전용 <strong>레지스트리 키 검색</strong>과 <strong>DISM 구성 요소 저장소 복구</strong>(자가 복구 9종)를 추가했습니다.
       0.11.1은 정리 중에도 앱을 계속 쓸 수 있게 하고 진행률·취소를 제공하며,
       0.11.2는 TEMP 정리 메타데이터 조회를 1회로 줄였습니다.
       0.11.3은 DeepCleaner 기본값(휴지통 이동 OFF·최근 파일 보호 OFF)을 정렬하고 삭제 실패 시 읽기 전용 해제 후 1회 재시도합니다.
       0.11.4는 이벤트 로그 한글 UTF-8 경계 패닉 수정을 정식 반영하고, 포터블·Suite ZIP에 <code>LICENSE</code>·제3자 고지 동봉 및 About 탭 <code>AboutSlint</code> 귀속을 추가했습니다.
       0.12.0은 15번째 독립 Win32 도구 <strong>AuraHashView</strong>(단일 패스 다중 해시 + <code>SHA256SUMS.txt</code> 검증)와 허브 대시보드 4×4 16버튼 런처를 추가했습니다.
+      0.12.1은 허브 포이즌 안전 Mutex 17곳 하드닝, 12개 진단 도구의 다크 체크박스 대비 자동 동기화, 공통 15도구 메뉴 패리티 및 모달 재진입 차단 가드(35 불변식)를 반영했습니다.
       전체 이력은
       <a href="https://github.com/gurupia/AuraSuite/blob/main/aurapowertools/CHANGELOG.md" target="_blank" rel="noopener">CHANGELOG</a>를 참고하세요.
     </div>
@@ -244,7 +245,7 @@ AuraPowerTools.exe --minimized</code></pre>
     <h2 id="faq">FAQ</h2>
     <div class="faq">
       <details><summary>허브와 스위트 중 무엇을 받나요?</summary><p>트윅·정리·파워 유틸리티만 필요하면 허브로 충분합니다. 프로세스·네트워크·이벤트·해시 검증 같은 전문 진단이 필요하면 15종 도구가 든 스위트를 받으세요. 허브는 두 배포본에서 동일합니다.</p></details>
-      <details><summary>설치형은 없나요?</summary><p>v0.12.0 공개 배포는 포터블 ZIP 두 종류입니다. 데이터는 <code>%APPDATA%\AuraSuite</code>에 저장됩니다.</p></details>
+      <details><summary>설치형은 없나요?</summary><p>v0.12.1 공개 배포는 포터블 ZIP 두 종류입니다. 데이터는 <code>%APPDATA%\AuraSuite</code>에 저장됩니다.</p></details>
       <details><summary>트윅 적용에 재부팅이 필요한가요?</summary><p>대부분 즉시 반영되지만 탐색기가 읽는 설정은 탐색기 재시작이, 서비스·커널 관련 항목은 재부팅이 필요합니다.</p></details>
       <details><summary>보호된 서비스를 꼭 중지해야 한다면요?</summary><p>보호 가드를 우회하는 기능은 제공하지 않습니다. Windows 기능 관리나 공식 제거 절차를 사용하세요.</p></details>
       <details><summary>원장을 다른 PC로 복사해도 되나요?</summary><p>권장하지 않습니다. 원장은 해당 PC 상태를 기록한 파일이라 다른 PC에 없는 값이 섞일 수 있습니다.</p></details>
