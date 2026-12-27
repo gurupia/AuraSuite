@@ -1,17 +1,17 @@
-# ⚡ Gurupia AuraSearch (v3.10.5)
+# ⚡ Gurupia AuraSearch (v3.10.6)
 
 > **초고속 상주 시스템 파일 검색기 & 윈도우 생산성 올인원 플랫폼**  
 > *(Everything 동급 10ms MFT/USN 검색 + Raycast급 퀵 런처 + 7대 글로벌 AI & DPAPI 키 볼트 + 2열 QuickDiff + TLS 모바일 Web Companion)*
 
-[![Release](https://img.shields.io/badge/Release-v3.10.5-0ea5e9?logo=windows)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.10.5)
+[![Release](https://img.shields.io/badge/Release-v3.10.6-0ea5e9?logo=windows)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.10.6)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?logo=windows)]()
 [![License](https://img.shields.io/badge/License-MIT-green)](#)
 
-- **다운로드**: [AuraSearch v3.10.5 (Setup / Portable / SHA256SUMS.txt)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.10.5)
+- **다운로드**: [AuraSearch v3.10.6 (Setup / Portable / SHA256SUMS.txt)](https://github.com/gurupia/AuraSuite/releases/tag/aurasearch-v3.10.6)
 - **웹 소개 & 매뉴얼**: [제품 소개 페이지](https://gurupia.github.io/AuraSuite/aurasearch/) · [웹 매뉴얼](https://gurupia.github.io/AuraSuite/aurasearch/manual/)
 - **사용자 매뉴얼 (Markdown)**: [USER_MANUAL.md](USER_MANUAL.md) · **변경 이력**: [CHANGELOG.md](CHANGELOG.md)
 
-> **최신 변경(v3.10.5)**: CAD/DWF 미리보기 파서(`cad_preview.rs`) 실결함 4건·16 MiB 썸네일 폭탄 차단, `aura-search-engine` 0 prod `.unwrap()`/`.expect()`, PE `VersionInfo` 4 MiB 가드 및 공유 아카이브 크레이트(`asar.rs`·`aura-archive-service`·`aura-auraz-engine`) 보안 하드닝을 적용했습니다. 전체 이력은 [CHANGELOG.md](CHANGELOG.md).
+> **최신 변경(v3.10.6)**: 레거시 문서(HWP/DOC/RTF/PPT) CFB 상한·`\binN` 무한루프 차단, DirectX DDS 차원/OOM 가드, 한글/멀티바이트 EPUB UTF-8 슬라이스 패닉 3곳 수정 및 RAW/CLIP $O(N^2)$ 카빙 DoS 차단을 적용했습니다. 전체 이력은 [CHANGELOG.md](CHANGELOG.md).
 
 ---
 

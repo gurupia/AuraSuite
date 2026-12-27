@@ -1,5 +1,10 @@
 # AuraSearch 변경 이력 (Public Release Notes)
 
+## [3.10.6]
+
+- **레거시 문서(HWP/DOC/RTF/PPT) · DirectX DDS 미리보기 하드닝**: CFB 스트림 상한(`16/2/32/16 MiB`)·`checked_*`/`saturating_*`, RTF `\binN` 정수 오버플로·무한루프 차단, DDS 파일/차원/픽셀(`64 MiB`/`16_384`/`64M`) 선행 가드를 적용했습니다.
+- **한글 EPUB UTF-8 슬라이스 패닉 수정 & RAW/CLIP DoS 차단**: EPUB OPF 멀티바이트 슬라이스 패닉 3곳을 제거하고 ZIP 엔트리 상한(`50_000`)·25 MiB 초과 표지 생략·RAW/CLIP 선형 카빙 상한(`64`)을 적용했습니다.
+
 ## [3.10.5]
 
 - **CAD/DWF 미리보기 파서 실결함 4건 차단**: DWG 연산자 우선순위 과다 할당·`$INSUNITS` EOF 인접 OOB 슬라이스 패닉·R13–R2004+ BMP checked 슬라이싱을 수정하고, DWF/DWFx ZIP 썸네일 16 MiB 폭탄·4,096 엔트리 상한 및 UTF-8/레거시 헤더 슬라이스 패닉을 제거했습니다.
