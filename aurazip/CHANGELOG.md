@@ -1,5 +1,11 @@
 # AuraZip 변경 이력 (Public Release Notes)
 
+## [1.22.2] - 2026-12-28
+
+### 🔒 보안 · OOM 안정성 패치
+- **PE 인스펙터 / MOTW / 설정 바운드 읽기 / 단일 EGG·ALZ mmap**: Optional Header·버전 정보 경계 검증으로 EOF OOB 패닉 및 FFI 정렬 UB를 제거하고, MOTW ADS `64 KiB` 상한/`ZoneId=3` 폴백, TOML(`1 MiB`)·설정/볼트(`4 MiB`) 바운드 읽기, 단일 `.egg`/`.alz` mmap 통합을 적용했습니다(Invariant #102).
+- **WIC HEIC 픽셀 폭탄 & 가상 드래그 상한 가드**: `MAX_WIC_PIXELS = 64M`으로 1 GiB 할당을 차단하고 `dnd_stream` 항목 상한(`65,536`) 및 포화 산술을 적용했습니다(Invariant #103).
+
 ## [1.22.1] - 2026-12-27
 
 ### 🔒 보안 · 안정성 · 모듈화 패치

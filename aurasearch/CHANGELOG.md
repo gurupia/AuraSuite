@@ -1,5 +1,10 @@
 # AuraSearch 변경 이력 (Public Release Notes)
 
+## [3.10.7]
+
+- **다중 루트 증분 재스캔 배치 컴팩션**: 다중 변경 루트를 단일 쓰기 락과 1회 `finalize_drive`로 병합해 예산 초과 전체 볼륨 폴백을 해소했습니다(`incremental_rebuild_tests` 4/4).
+- **PE 인스펙터 · 단일 EGG/ALZ mmap · 바운드 읽기 하드닝**: PE Optional Header/버전 정보 경계 검증으로 EOF OOB 패닉과 FFI 정렬 UB를 제거하고, 공유 아카이브 엔진 mmap 통합 및 HOSTS(`8 MiB` fail-closed)/롤백 원장(`4 MiB`) 바운드 읽기를 적용했습니다.
+
 ## [3.10.6]
 
 - **레거시 문서(HWP/DOC/RTF/PPT) · DirectX DDS 미리보기 하드닝**: CFB 스트림 상한(`16/2/32/16 MiB`)·`checked_*`/`saturating_*`, RTF `\binN` 정수 오버플로·무한루프 차단, DDS 파일/차원/픽셀(`64 MiB`/`16_384`/`64M`) 선행 가드를 적용했습니다.
