@@ -1,5 +1,8 @@
 # AuraPowerTools & AuraTools Suite 변경 이력 (Public Release Notes)
 
+## [0.12.3]
+- **드라이버 PE 버전 FFI 안전화 & `AuraHashView` 바운드 읽기**: 드라이버 버전 정보 파서(`drivers.rs`)의 정렬 위반·범위 초과 위험을 제거하고, `AuraHashView` 해시 매니페스트 읽기에 `4 MiB` 상한을 적용했습니다(계약 **37 불변식**).
+
 ## [0.12.2]
 - **바운드 파일 읽기 & 주석 보호**: HOSTS 파일(`8 MiB`, 저장 시 fail-closed), 트윅 롤백 원장(`4 MiB`), 트윅 프로필 JSON(`1 MiB`)에 크기 상한을 적용해 대용량 파일 OOM과 읽기 실패 시 주석 무음 유실을 차단했습니다(계약 **36 불변식**).
 

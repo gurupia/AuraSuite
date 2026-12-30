@@ -1,5 +1,11 @@
 # AuraSearch 변경 이력 (Public Release Notes)
 
+## [3.10.8]
+
+- **Cloud Files On-Demand 가드 & `IContextMenu2`/`IContextMenu3` 포워딩**: `OFFLINE`/`RECALL_ON_OPEN`/`RECALL_ON_DATA_ACCESS` 클라우드 플레이스홀더 자동 다운로드를 차단하고, 숨김 호스트 `WndProc` 포워딩으로 7-Zip/Git 등 셸 확장 메뉴를 지원합니다.
+- **`FindFirstFileExW`(`LARGE_FETCH`) · `IFileOperation` · `FileIdBothDirectoryInfo` 스캐너**: 비-NTFS 스캐너를 Win32 `FindFirstFileExW` 병렬 순회로, 휴지통 삭제를 `IFileOperation` COM 단일 배치로, 증분 서브트리 스캔을 `FileIdBothDirectoryInfo` 64 KiB 버퍼(`WalkDir` 폴백)로 전환했습니다.
+- **인스톨러 SSOT · PE FFI UB 제거**: `aurasearch.iss` `VersionInfoVersion={#MyAppVersion}.0` 통일 및 공유 `drivers.rs` `4 MiB` 경계 검증(`0 raw cast`).
+
 ## [3.10.7]
 
 - **다중 루트 증분 재스캔 배치 컴팩션**: 다중 변경 루트를 단일 쓰기 락과 1회 `finalize_drive`로 병합해 예산 초과 전체 볼륨 폴백을 해소했습니다(`incremental_rebuild_tests` 4/4).

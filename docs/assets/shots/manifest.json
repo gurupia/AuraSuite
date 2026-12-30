@@ -11,10 +11,10 @@
     },
     "aurapowertools": {
       "file": "aurapowertools.png",
-      "version": "0.12.2",
-      "bytes": 112638,
-      "sha256": "f746b66c864fbcd50f530bb68454c0e879b2f1b10fb38e4e44a91f977fae7014",
-      "captured_at": "2026-12-28T09:38:47+09:00"
+      "version": "0.12.3",
+      "bytes": 112651,
+      "sha256": "d6eb6e2d5350c51808e2e8981b97c8b992743cf446f3f4aa153fe85105b3c1ed",
+      "captured_at": "2026-12-31T04:25:54+09:00"
     },
     "auracopy": {
       "file": "auracopy.png",
@@ -25,10 +25,10 @@
     },
     "aurasearch": {
       "file": "aurasearch.png",
-      "version": "3.10.7",
-      "bytes": 131854,
-      "sha256": "89e7910e568fa1d2f4cdfe987ac5da61874b9c722317eccc30cd10f4fd7a1a03",
-      "captured_at": "2026-12-28T09:56:08+09:00"
+      "version": "3.10.8",
+      "bytes": 131293,
+      "sha256": "142cf36ee6244eef08cbd613c221594e81fee9c8e8d44f30e987eab38695888d",
+      "captured_at": "2026-12-31T04:50:41+09:00"
     }
   }
 }
