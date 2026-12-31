@@ -4,7 +4,7 @@ AuraZip, AuraSearch and AuraConvert include or use the following third-party com
 
 ## 7-Zip (7z.dll)
 
-- **Component:** 7-Zip DLL (`7z.dll`) v26.06
+- **Component:** 7-Zip DLL (`7z.dll`) v26.07
 - **Author:** Igor Pavlov
 - **License:** GNU LGPL v2.1 or later, with the unRAR restriction
 - **Project:** https://www.7-zip.org/

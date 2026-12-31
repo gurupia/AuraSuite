@@ -4,17 +4,17 @@
   "apps": {
     "aurazip": {
       "file": "aurazip.png",
-      "version": "1.22.2",
-      "bytes": 85121,
-      "sha256": "432280e51dc594eefab691392aa637f99d590ec4fb65b96502b924ff61a012db",
-      "captured_at": "2026-12-28T09:46:28+09:00"
+      "version": "1.22.3",
+      "bytes": 85685,
+      "sha256": "b667c411ca89e2f65bfe5267aae89c7eec686b1a725264480522ae67e2756ab3",
+      "captured_at": "2026-12-31T22:38:18+09:00"
     },
     "aurapowertools": {
       "file": "aurapowertools.png",
-      "version": "0.12.3",
-      "bytes": 112651,
-      "sha256": "d6eb6e2d5350c51808e2e8981b97c8b992743cf446f3f4aa153fe85105b3c1ed",
-      "captured_at": "2026-12-31T04:25:54+09:00"
+      "version": "0.12.4",
+      "bytes": 112576,
+      "sha256": "11857f726c1acd2f02a70f4488ed59be1d7762e5027e64fee20942725e0d3467",
+      "captured_at": "2026-12-31T22:26:13+09:00"
     },
     "auracopy": {
       "file": "auracopy.png",
@@ -25,10 +25,10 @@
     },
     "aurasearch": {
       "file": "aurasearch.png",
-      "version": "3.10.8",
-      "bytes": 131293,
-      "sha256": "142cf36ee6244eef08cbd613c221594e81fee9c8e8d44f30e987eab38695888d",
-      "captured_at": "2026-12-31T04:50:41+09:00"
+      "version": "3.10.9",
+      "bytes": 131516,
+      "sha256": "62776db0c62c736292b2bd604889f6aa9032e234011a9b76713460fb2816567a",
+      "captured_at": "2026-12-31T22:51:55+09:00"
     }
   }
 }

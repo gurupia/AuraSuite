@@ -1,5 +1,8 @@
 # AuraPowerTools & AuraTools Suite 변경 이력 (Public Release Notes)
 
+## [0.12.4]
+- **가상 드라이브 사전 필터 & 스토리지 조회 타임아웃**: `QueryDosDeviceW` 기반 `\Device\Harddisk` 사전 필터와 `FILE_FLAG_OVERLAPPED` `300 ms` 타임아웃을 적용해 가상 드라이브/커널 스텁 환경에서의 응답 지연 및 행을 차단했습니다(계약 **38 불변식**).
+
 ## [0.12.3]
 - **드라이버 PE 버전 FFI 안전화 & `AuraHashView` 바운드 읽기**: 드라이버 버전 정보 파서(`drivers.rs`)의 정렬 위반·범위 초과 위험을 제거하고, `AuraHashView` 해시 매니페스트 읽기에 `4 MiB` 상한을 적용했습니다(계약 **37 불변식**).
 

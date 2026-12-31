@@ -1,5 +1,10 @@
 # AuraSearch 변경 이력 (Public Release Notes)
 
+## [3.10.9]
+
+- **스토리지 드라이브 조회 단일화 & 안전성 강화**: `system_inspector.rs`의 중복 스토리지 IOCTL과 비정렬 구조체 캐스트를 제거하고, 가상 드라이브 사전 필터 및 `FILE_FLAG_OVERLAPPED` `300 ms` 타임아웃을 갖춘 공용 조회로 통합했습니다.
+- **동봉 `7z.dll` `26.07` 공식 업그레이드**: 아카이브 처리 엔진(`7z.dll`)을 공식 `26.07` 원본으로 교체해 멀티스레드 레이스 컨디션 수정 및 보안·버그 수정을 반영했습니다.
+
 ## [3.10.8]
 
 - **Cloud Files On-Demand 가드 & `IContextMenu2`/`IContextMenu3` 포워딩**: `OFFLINE`/`RECALL_ON_OPEN`/`RECALL_ON_DATA_ACCESS` 클라우드 플레이스홀더 자동 다운로드를 차단하고, 숨김 호스트 `WndProc` 포워딩으로 7-Zip/Git 등 셸 확장 메뉴를 지원합니다.
